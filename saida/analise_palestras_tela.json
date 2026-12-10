@@ -1,0 +1,1170 @@
+{
+ "n_documentos": 96,
+ "n_tokens": 6609,
+ "cobertura": 0.28125,
+ "categorias": {
+  "autenticacao": 2,
+  "limite_taxa": 2,
+  "paginacao": 0,
+  "duplicidade": 0,
+  "mapeamento": 21,
+  "formato": 2,
+  "ordem": 2,
+  "silenciosa": 1,
+  "rede": 0,
+  "ambiente": 1
+ },
+ "mecanismos": {
+  "forma": 28,
+  "lema": 31
+ },
+ "so_pela_forma": 0,
+ "so_pela_regex": 0,
+ "lemas": [
+  [
+   "bsky",
+   23
+  ],
+  [
+   "description",
+   22
+  ],
+  [
+   "schema",
+   21
+  ],
+  [
+   "type",
+   20
+  ],
+  [
+   "openapi",
+   19
+  ],
+  [
+   "spotify",
+   19
+  ],
+  [
+   "api",
+   17
+  ],
+  [
+   "object",
+   16
+  ],
+  [
+   "playlist",
+   16
+  ],
+  [
+   "json",
+   15
+  ],
+  [
+   "string",
+   15
+  ],
+  [
+   "property",
+   15
+  ],
+  [
+   "response",
+   14
+  ],
+  [
+   "content",
+   14
+  ],
+  [
+   "info",
+   14
+  ],
+  [
+   "asyncapi",
+   14
+  ],
+  [
+   "parameter",
+   12
+  ],
+  [
+   "query",
+   12
+  ],
+  [
+   "track",
+   12
+  ],
+  [
+   "application",
+   12
+  ],
+  [
+   "path",
+   11
+  ],
+  [
+   "item",
+   11
+  ],
+  [
+   "return",
+   11
+  ],
+  [
+   "modify",
+   11
+  ],
+  [
+   "server",
+   10
+  ],
+  [
+   "array",
+   10
+  ],
+  [
+   "action",
+   9
+  ],
+  [
+   "web",
+   9
+  ],
+  [
+   "getplaylist",
+   9
+  ],
+  [
+   "require",
+   9
+  ]
+ ],
+ "sintagmas": [
+  [
+   "spotify id",
+   12
+  ],
+  [
+   "application json",
+   12
+  ],
+  [
+   "playlist description",
+   11
+  ],
+  [
+   "string response",
+   7
+  ],
+  [
+   "verified playlist",
+   7
+  ],
+  [
+   "type query parameter",
+   6
+  ],
+  [
+   "playlist property",
+   5
+  ],
+  [
+   "path schema",
+   5
+  ],
+  [
+   "string description",
+   5
+  ],
+  [
+   "openapi description",
+   4
+  ],
+  [
+   "object description",
+   4
+  ],
+  [
+   "playlist schema",
+   4
+  ],
+  [
+   "playlist response",
+   4
+  ],
+  [
+   "nullable false",
+   4
+  ],
+  [
+   "web api server",
+   4
+  ],
+  [
+   "tool specific extension",
+   3
+  ],
+  [
+   "common use case",
+   3
+  ],
+  [
+   "private internal endpoint",
+   3
+  ],
+  [
+   "delete operation overlay",
+   3
+  ],
+  [
+   "single file",
+   3
+  ],
+  [
+   "multiple destination",
+   3
+  ],
+  [
+   "destination specific transform",
+   3
+  ],
+  [
+   "playlist response content",
+   3
+  ],
+  [
+   "array description",
+   3
+  ],
+  [
+   "playlist type",
+   3
+  ],
+  [
+   "string type",
+   3
+  ],
+  [
+   "true track",
+   3
+  ],
+  [
+   "false property",
+   3
+  ],
+  [
+   "schema query",
+   3
+  ],
+  [
+   "false spotify id",
+   3
+  ]
+ ],
+ "entidades": [
+  [
+   "ORG",
+   118
+  ],
+  [
+   "CARDINAL",
+   99
+  ],
+  [
+   "PERSON",
+   41
+  ],
+  [
+   "DATE",
+   29
+  ],
+  [
+   "PRODUCT",
+   13
+  ],
+  [
+   "NORP",
+   10
+  ],
+  [
+   "GPE",
+   6
+  ],
+  [
+   "WORK_OF_ART",
+   4
+  ],
+  [
+   "TIME",
+   2
+  ],
+  [
+   "LOC",
+   1
+  ],
+  [
+   "QUANTITY",
+   1
+  ],
+  [
+   "EVENT",
+   1
+  ]
+ ],
+ "achados_por_tipo": {},
+ "achados_valores": {
+  "http": [],
+  "erro_plataforma": [],
+  "erro_oauth": [],
+  "campo_custom": [],
+  "excecao": [],
+  "paginacao": [],
+  "identificador": []
+ },
+ "cpf_classes": {},
+ "por_documento": [
+  {
+   "id": "fosdem25-5233:cena-001",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-003",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": [
+    "limite_taxa",
+    "ordem"
+   ]
+  },
+  {
+   "id": "fosdem25-5233:cena-004",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-005",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": [
+    "formato"
+   ]
+  },
+  {
+   "id": "fosdem25-5233:cena-006",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-007",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-009",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-010",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-011",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-012",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-014",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-015",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-017",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-019",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-020",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-021",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": [
+    "limite_taxa",
+    "ordem"
+   ]
+  },
+  {
+   "id": "fosdem25-5233:cena-023",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-026",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-028",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-030",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-031",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-032",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-034",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-035",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5233:cena-036",
+   "fonte": "fosdem25-5233",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-6001:cena-001",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": [
+    "mapeamento"
+   ]
+  },
+  {
+   "id": "fosdem25-6001:cena-002",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-6001:cena-003",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-6001:cena-005",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": [
+    "mapeamento"
+   ]
+  },
+  {
+   "id": "fosdem25-6001:cena-006",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-6001:cena-008",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-6001:cena-011",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-6001:cena-012",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": [
+    "autenticacao"
+   ]
+  },
+  {
+   "id": "fosdem25-6001:cena-013",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": [
+    "autenticacao",
+    "formato"
+   ]
+  },
+  {
+   "id": "fosdem25-6001:cena-014",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": [
+    "mapeamento"
+   ]
+  },
+  {
+   "id": "fosdem25-6001:cena-015",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": [
+    "mapeamento"
+   ]
+  },
+  {
+   "id": "fosdem25-6001:cena-018",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": [
+    "mapeamento"
+   ]
+  },
+  {
+   "id": "fosdem25-6001:cena-019",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": [
+    "mapeamento"
+   ]
+  },
+  {
+   "id": "fosdem25-6001:cena-023",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": [
+    "mapeamento"
+   ]
+  },
+  {
+   "id": "fosdem25-6001:cena-025",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-6001:cena-026",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": [
+    "mapeamento"
+   ]
+  },
+  {
+   "id": "fosdem25-6001:cena-027",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": [
+    "mapeamento"
+   ]
+  },
+  {
+   "id": "fosdem25-6001:cena-034",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": [
+    "mapeamento"
+   ]
+  },
+  {
+   "id": "fosdem25-6001:cena-035",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": [
+    "mapeamento"
+   ]
+  },
+  {
+   "id": "fosdem25-6001:cena-037",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": [
+    "mapeamento"
+   ]
+  },
+  {
+   "id": "fosdem25-6001:cena-038",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": [
+    "mapeamento",
+    "silenciosa"
+   ]
+  },
+  {
+   "id": "fosdem25-6001:cena-040",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": [
+    "mapeamento"
+   ]
+  },
+  {
+   "id": "fosdem25-6001:cena-041",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": [
+    "mapeamento"
+   ]
+  },
+  {
+   "id": "fosdem25-6001:cena-042",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-6001:cena-043",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-6001:cena-044",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-6001:cena-045",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": [
+    "mapeamento"
+   ]
+  },
+  {
+   "id": "fosdem25-6001:cena-046",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": [
+    "mapeamento"
+   ]
+  },
+  {
+   "id": "fosdem25-6001:cena-047",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-6001:cena-048",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-6001:cena-049",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-6001:cena-050",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-6001:cena-052",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-6001:cena-053",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-6001:cena-054",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-6001:cena-055",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-6001:cena-057",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-6001:cena-058",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": [
+    "mapeamento"
+   ]
+  },
+  {
+   "id": "fosdem25-6001:cena-060",
+   "fonte": "fosdem25-6001",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-001",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-002",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-003",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-004",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": [
+    "mapeamento"
+   ]
+  },
+  {
+   "id": "fosdem25-5810:cena-006",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-007",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-008",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-009",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-010",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-011",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": [
+    "ambiente"
+   ]
+  },
+  {
+   "id": "fosdem25-5810:cena-012",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-013",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-014",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": [
+    "mapeamento"
+   ]
+  },
+  {
+   "id": "fosdem25-5810:cena-015",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": [
+    "mapeamento"
+   ]
+  },
+  {
+   "id": "fosdem25-5810:cena-024",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-025",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-026",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-027",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-029",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-030",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-031",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-032",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-033",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-034",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-035",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-037",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-038",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-041",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-054",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-056",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-059",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  },
+  {
+   "id": "fosdem25-5810:cena-061",
+   "fonte": "fosdem25-5810",
+   "data": null,
+   "categorias": []
+  }
+ ],
+ "nomes_de_entidade": [
+  [
+   "The Spotify ID",
+   30
+  ],
+  [
+   "API",
+   14
+  ],
+  [
+   "Spotify",
+   11
+  ],
+  [
+   "GetPlaylist",
+   10
+  ],
+  [
+   "Query",
+   9
+  ],
+  [
+   "AsyncAPI",
+   9
+  ],
+  [
+   "OnePlaylist",
+   7
+  ],
+  [
+   "Signal",
+   4
+  ],
+  [
+   "APOLLO",
+   3
+  ],
+  [
+   "AsyncAPI\n20",
+   3
+  ],
+  [
+   "MIT",
+   2
+  ],
+  [
+   "@Florence Njeri",
+   2
+  ],
+  [
+   "penAPI",
+   1
+  ],
+  [
+   "MartinBonnin",
+   1
+  ],
+  [
+   "ASN",
+   1
+  ],
+  [
+   "Pabli",
+   1
+  ],
+  [
+   "Apollo",
+   1
+  ],
+  [
+   "Jo,</>saptn6 Idv qam<,/saptn6/deqam",
+   1
+  ],
+  [
+   "Spotify for Developers Community",
+   1
+  ],
+  [
+   "Schema\nKotlinmodels",
+   1
+  ],
+  [
+   "OAS",
+   1
+  ],
+  [
+   "Response Object",
+   1
+  ],
+  [
+   "AnobjecttoholdreusableExample",
+   1
+  ],
+  [
+   "SimplifiedAlbumobject",
+   1
+  ],
+  [
+   "AlbumBase",
+   1
+  ],
+  [
+   "Simplifiedlbumobject",
+   1
+  ],
+  [
+   "QueueObject",
+   1
+  ],
+  [
+   "Success",
+   1
+  ],
+  [
+   "CT",
+   1
+  ],
+  [
+   "-Martin Bonnin",
+   1
+  ]
+ ],
+ "exemplos": {
+  "autenticacao": [
+   {
+    "titulo": null,
+    "url": null,
+    "comentarios": 0
+   },
+   {
+    "titulo": null,
+    "url": null,
+    "comentarios": 0
+   }
+  ],
+  "limite_taxa": [
+   {
+    "titulo": null,
+    "url": null,
+    "comentarios": 0
+   },
+   {
+    "titulo": null,
+    "url": null,
+    "comentarios": 0
+   }
+  ],
+  "paginacao": [],
+  "duplicidade": [],
+  "mapeamento": [
+   {
+    "titulo": null,
+    "url": null,
+    "comentarios": 0
+   },
+   {
+    "titulo": null,
+    "url": null,
+    "comentarios": 0
+   },
+   {
+    "titulo": null,
+    "url": null,
+    "comentarios": 0
+   }
+  ],
+  "formato": [
+   {
+    "titulo": null,
+    "url": null,
+    "comentarios": 0
+   },
+   {
+    "titulo": null,
+    "url": null,
+    "comentarios": 0
+   }
+  ],
+  "ordem": [
+   {
+    "titulo": null,
+    "url": null,
+    "comentarios": 0
+   },
+   {
+    "titulo": null,
+    "url": null,
+    "comentarios": 0
+   }
+  ],
+  "silenciosa": [
+   {
+    "titulo": null,
+    "url": null,
+    "comentarios": 0
+   }
+  ],
+  "rede": [],
+  "ambiente": [
+   {
+    "titulo": null,
+    "url": null,
+    "comentarios": 0
+   }
+  ]
+ }
+}

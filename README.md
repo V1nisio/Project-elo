@@ -1,4 +1,4 @@
-# Elo, etapas 1 e 2
+# Elo, etapas 1, 2 e 3
 
 Um analisador do que quebra entre dois sistemas que precisam conversar.
 
@@ -14,6 +14,97 @@ spaCy, sobre dados coletados pela web API do GitHub. Arquivo para o SIGAA:
 pelo RSS, sinal medido com librosa (energia, silêncio, pausas, ritmo), transcrição com
 faster-whisper e o mesmo analisador da etapa 1 sobre a fala. Arquivo para o SIGAA:
 `etapa2-elo.pdf`. Detalhes na seção [Etapa 2: áudio](#etapa-2-áudio).
+
+**Etapa 3 (vídeo):** palestras da FOSDEM 2025 com licença aberta, quadros analisados com
+OpenCV (troca de slide e tipo do quadro: slide, código ou palestrante), texto da tela lido
+com OCR (RapidOCR) e a transcrição e o sinal da etapa 2 sobre o som do vídeo. Um dashboard
+em HTML junta texto, áudio e vídeo. Arquivo para o SIGAA: `etapa3-elo.pdf`. Detalhes na
+seção [Etapa 3: vídeo](#etapa-3-vídeo).
+
+## Etapa 3: vídeo
+
+O que se FALA numa palestra sobre integração de sistemas contra o que APARECE NA TELA,
+com as mesmas 10 categorias de `elo/categorias.py`. Duas perguntas: **H1**, a tela segue a
+mesma ordem de problemas da fala, da escrita (issues do GitHub, etapa 1) e do caso real
+(campo)? **H2**, a tela muda quando a fala é de falha (mais código, mais trocas de slide)?
+
+| integrante | frente | arquivos | comandos |
+|---|---|---|---|
+| Flasio Vinicius | coleta das palestras e dashboard | `elo/coleta_video.py`, `elo/dashboard.py` | `palestras` (`--so-listar`, `--conferir`, `--offline`), `dashboard` |
+| Theo Haiek | vídeo sintético, troca de cena e tipo do quadro | `elo/sintetico_video.py`, `elo/quadros.py` | `sintetico-video`, `quadros` |
+| Belarmino Neto | OCR e comparação das modalidades | `elo/ocr.py`, `elo/comparacao_video.py` | `ocr`, `comparar-video` |
+
+Linhas de código da etapa 3 (sem linha em branco, comentário ou docstring): Flasio 261,
+Theo 269, Belarmino 211. A transcrição (`transcrever --corpus palestras`) e o sinal
+(`sinal --corpus palestras`) reaproveitam os módulos da etapa 2.
+
+```
+python elo.py                  # menu da etapa 3 (11 itens); python elo.py 4 roda o item 4
+python elo.py etapa2           # menu da etapa 2;  python elo.py etapa1: menu da etapa 1
+python elo.py palestras        # agenda da FOSDEM, 3 vídeos (245 MB, fora do git), licença conferida
+python elo.py sintetico-video  # palestra sintética com gabarito, sem internet
+python elo.py quadros --video sintetico     # troca de cena e tipo, contra o gabarito
+python elo.py ocr --video sintetico         # texto da tela, WER contra o gabarito
+python elo.py quadros --video palestras     # as 3 palestras: cerca de 1,5 min de CPU cada
+python elo.py ocr --video palestras         # os quadros-chave das cenas
+python elo.py transcrever --corpus palestras
+python elo.py sinal --corpus palestras
+python elo.py comparar-video   # saida/video_ordens.png, video_janelas.png, relatorio_video.md
+python elo.py dashboard --abrir             # saida/dashboard.html, abre sem internet
+```
+
+**Corpus.** A trilha de APIs da FOSDEM 2025 ("APIs: GraphQL, OpenAPI, AsyncAPI, and friends"),
+escolhida por sistema e não por problema, como nas etapas 1 e 2: das 5 palestras com vídeo,
+as 3 primeiras da agenda, curtas para rodar neste notebook. Fonte, autor e licença de cada
+uma ficam em `dados/palestras.json`. A licença (Creative Commons Attribution 2.0 Belgium) é
+lida na página de cada palestra; sem ela, o vídeo não é baixado.
+
+| palestra | autor | duração |
+|---|---|---|
+| The OpenAPI Standards Landscape: A Year of Innovation | Lorna Mitchell | 25,2 min |
+| Harmonizing APIs: a comparison of OpenAPI and GraphQL using the Spotify schema | Martin Bonnin | 19,7 min |
+| AsyncAPI for Event-Driven World 101 | Lukasz Gornicki | 26,7 min |
+
+O vídeo sintético usa a fala sintética da etapa 2 (`dados/sintetico_falado/limpo.flac`) e
+desenha 15 cenas por cima dela, com gabarito em `dados/sintetico_video/gabarito.json`:
+slides, código e uma "câmera" que balança, com três armadilhas (slide para slide com o mesmo
+fundo, um laser que anda, a câmera com chiado).
+
+Vídeos, som extraído, quadros-chave e texto lido das palestras ficam em `dados/video/` e
+`dados/telas/`, fora do git. Toda tela lida passa por `anonimizar()` antes da análise.
+
+### Resultado da etapa 3
+
+- **Coleta:** 3 palestras, 71,6 min, 245 MB em AV1 (o MP4 da primeira tinha 580 MB);
+  3 de 3 conferem (tamanho e último segundo decodificado).
+- **Sintético:** 14 de 14 trocas de cena achadas, nenhuma falsa (F1 = 1,00); tipo do quadro
+  certo em 117 de 117 amostras; OCR com WER de 0,0% sobre as 314 palavras do gabarito
+  (0,6% antes da correção de "l" por "I" e "1"); categoria do gabarito achada no texto lido
+  em 12 de 12 telas.
+- **Palestras:** 32, 40 e 55 trocas de tela (1,3, 2,0 e 2,1 por minuto), depois de juntar
+  32 trocas de layout com o mesmo texto. Conferência a olho de 72 quadros sorteados (fora dos
+  48 usados para calibrar): tipo certo em 65 (90%); os erros são código em letra miúda lido
+  como slide e imagem de tela cheia lida como câmera (`saida/conferencia_tipos.json`).
+- **Som:** 775 trechos transcritos com o Whisper base e medidos um a um com o `sinal.py` da
+  etapa 2. Fala em 76% a 83% do tempo, 6,4 a 12,1 pausas por minuto, 163 a 199 palavras por
+  minuto, energia de −16,2 a −15,0 dB (`saida/sinal_palestras.json`, `saida/onda_palestra.png`).
+- **H1:** a tela segue a fala das mesmas palestras (ρ = 0,75), pouco a escrita (ρ = 0,35) e
+  nada o caso real (ρ = −0,15). "Mapeamento de campo e esquema" lidera na tela (67,7%) e na
+  fala (55,3%), puxado por "schema": na trilha de APIs, schema é o assunto (OpenAPI, AsyncAPI),
+  não um campo que quebrou. Das 27 telas que citam uma categoria, em 15 (55,6%) a fala dita
+  enquanto a tela está no ar cita a mesma.
+- **H2:** não muda. Em 142 janelas de 30 s, as 47 em que a fala cita falha têm a mesma fração
+  de código na tela (0,09 contra 0,10; p = 0,97) e as mesmas trocas por minuto (1,4 contra 1,6;
+  p = 1,00); |r| < 0,01. Na fala, com as medidas da etapa 2 por trecho: antes de falar de
+  falha a pausa é maior (mediana de 0,20 s contra 0,10 s; p = 0,002) e a voz um pouco mais
+  baixa (−18,0 contra −16,9 dB; p = 0,034); o ritmo não muda (169 contra 177 palavras por
+  minuto; p = 0,39). Efeitos pequenos (|r| de 0,06 a 0,23), em 71 trechos com falha contra
+  cerca de 700 (`saida/video_ritmo.png`).
+- **Limites:** 3 palestras, de uma trilha só; só 27 telas e 71 trechos falados citam uma categoria, e
+  a ordem de categorias tem muito empate (o ρ é frágil). Palestra de conferência mostra mais
+  conceito do que falha.
+
+Relatório completo em `saida/relatorio_video.md`; tudo junto em `saida/dashboard.html`.
 
 ## Etapa 2: áudio
 
@@ -84,7 +175,11 @@ que ele chama.
 
 ## Apresentação
 
-Os slides e as falas ficam só no notebook, fora do repositório:
+Etapa 3: os slides (`etapa3-elo.pptx` e `etapa3-elo.pdf`, 18 slides com notas do
+apresentador) e o guia de estudo (`guia_de_estudo.md`) ficam na pasta `entrega/`, ao lado
+do repositório e fora do git. O `.gitignore` barra vídeo, áudio novo, slides e o guia.
+
+Etapas 1 e 2: os slides e as falas ficam só no notebook, fora do repositório:
 
 - `apresentacao/etapa1-elo.pptx` e `etapa2-elo.pptx`: os 18 slides de cada etapa, editáveis
   no PowerPoint, com notas do apresentador (quem fala e quanto tempo, em cada slide).
@@ -106,9 +201,16 @@ A ordem segue as regras da disciplina, e cada integrante fala cerca de 4 min 45 
 
 ```
 python -m venv .venv
-.venv\Scripts\activate
+.venv\Scripts\activate          # Windows
+source .venv/bin/activate       # Linux
 pip install -r requirements.txt
 ```
+
+Testado com Python 3.13 no Windows (etapas 1 e 2) e 3.12 no Linux (etapa 3). No Linux, a
+voz Zira do sintético falado não existe: `sintetico-audio` mostra os arquivos gravados no
+Windows em vez de regravar (os números da etapa 2 dependem deles). O corpus de campo só
+existe no notebook da integração; sem ele, `campo` e `--corpus campo` param com aviso, e os
+números agregados em `saida/` continuam valendo.
 
 O `requirements.txt` instala também os dois modelos do spaCy (`en_core_web_sm` e
 `pt_core_news_sm`, versão 3.8.0). Testado com Python 3.13.
@@ -217,10 +319,17 @@ elo/sinal.py         etapa 2: RMS, dB, silêncio, pausas, ritmo, gráfico da ond
 elo/sintetico_audio.py  etapa 2: falas sintéticas com gabarito e 4 defeitos
 elo/transcricao.py   etapa 2: faster-whisper com cache por episódio e WER
 elo/comparacao_audio.py  etapa 2: fala x escrita x campo, Mann-Whitney, espectrograma
-tests/               testes das expressões regulares e do áudio (pytest)
+elo/coleta_video.py  etapa 3: agenda da FOSDEM, vídeo AV1, licença, som em FLAC
+elo/sintetico_video.py  etapa 3: palestra sintética com gabarito (cenas, tipo, texto)
+elo/quadros.py       etapa 3: OpenCV, troca de cena, tipo do quadro, quadros-chave
+elo/ocr.py           etapa 3: RapidOCR, WER da tela, código pelo texto, troca de layout
+elo/comparacao_video.py  etapa 3: tela x fala x escrita x campo, janelas, linha do tempo
+elo/dashboard.py     etapa 3: as três modalidades num HTML sem internet
+tests/               testes das expressões regulares, do áudio e do vídeo (pytest)
 dados/               coleta do GitHub e casos sintéticos
 saida/               análises agregadas, gráficos e relatório
-apresentacao/        os slides (.pptx e PDF), só no notebook
+apresentacao/        os slides das etapas 1 e 2 (.pptx e PDF), só no notebook
+../entrega/          etapa 3: etapa3-elo.pptx, etapa3-elo.pdf e guia_de_estudo.md, fora do git
 falas_grupo/         as falas de ensaio de cada integrante e o roteiro completo
 DIARIO.md            diário de bordo: os erros da implementação e os consertos
 ```

@@ -1,0 +1,274 @@
+{
+ "rho": {
+  "tela x fala": 0.7520042663886065,
+  "tela x escrita": 0.3496029493900505,
+  "fala x escrita": 0.39389277113386484,
+  "tela x campo": -0.1461975970176574,
+  "fala x campo": 0.05539117094069976
+ },
+ "categorias": [
+  {
+   "index": "mapeamento",
+   "categoria": "Mapeamento de campo e esquema",
+   "n_tela": 21,
+   "n_fala": 42,
+   "n_escrita": 221,
+   "n_campo": 274,
+   "p_tela": 67.7419,
+   "posicao_tela": 1,
+   "p_fala": 55.2632,
+   "posicao_fala": 1,
+   "p_escrita": 15.9337,
+   "posicao_escrita": 3,
+   "p_campo": 16.368,
+   "posicao_campo": 2
+  },
+  {
+   "index": "autenticacao",
+   "categoria": "Autenticação e acesso",
+   "n_tela": 2,
+   "n_fala": 4,
+   "n_escrita": 305,
+   "n_campo": 144,
+   "p_tela": 6.4516,
+   "posicao_tela": 2,
+   "p_fala": 5.2632,
+   "posicao_fala": 5,
+   "p_escrita": 21.9899,
+   "posicao_escrita": 1,
+   "p_campo": 8.6022,
+   "posicao_campo": 6
+  },
+  {
+   "index": "limite_taxa",
+   "categoria": "Limite de taxa e cota",
+   "n_tela": 2,
+   "n_fala": 11,
+   "n_escrita": 59,
+   "n_campo": 52,
+   "p_tela": 6.4516,
+   "posicao_tela": 2,
+   "p_fala": 14.4737,
+   "posicao_fala": 2,
+   "p_escrita": 4.2538,
+   "posicao_escrita": 9,
+   "p_campo": 3.1063,
+   "posicao_campo": 10
+  },
+  {
+   "index": "formato",
+   "categoria": "Formato de dado",
+   "n_tela": 2,
+   "n_fala": 6,
+   "n_escrita": 154,
+   "n_campo": 73,
+   "p_tela": 6.4516,
+   "posicao_tela": 2,
+   "p_fala": 7.8947,
+   "posicao_fala": 4,
+   "p_escrita": 11.1031,
+   "posicao_escrita": 4,
+   "p_campo": 4.3608,
+   "posicao_campo": 8
+  },
+  {
+   "index": "ordem",
+   "categoria": "Ordem e concorrência",
+   "n_tela": 2,
+   "n_fala": 2,
+   "n_escrita": 71,
+   "n_campo": 107,
+   "p_tela": 6.4516,
+   "posicao_tela": 2,
+   "p_fala": 2.6316,
+   "posicao_fala": 6,
+   "p_escrita": 5.119,
+   "posicao_escrita": 8,
+   "p_campo": 6.3919,
+   "posicao_campo": 7
+  },
+  {
+   "index": "silenciosa",
+   "categoria": "Falha silenciosa e divergência",
+   "n_tela": 1,
+   "n_fala": 0,
+   "n_escrita": 88,
+   "n_campo": 223,
+   "p_tela": 3.2258,
+   "posicao_tela": 6,
+   "p_fala": 0.0,
+   "posicao_fala": 8,
+   "p_escrita": 6.3446,
+   "posicao_escrita": 6,
+   "p_campo": 13.3214,
+   "posicao_campo": 4
+  },
+  {
+   "index": "ambiente",
+   "categoria": "Ambiente e configuração",
+   "n_tela": 1,
+   "n_fala": 9,
+   "n_escrita": 226,
+   "n_campo": 262,
+   "p_tela": 3.2258,
+   "posicao_tela": 6,
+   "p_fala": 11.8421,
+   "posicao_fala": 3,
+   "p_escrita": 16.2942,
+   "posicao_escrita": 2,
+   "p_campo": 15.6511,
+   "posicao_campo": 3
+  },
+  {
+   "index": "duplicidade",
+   "categoria": "Duplicidade e identidade",
+   "n_tela": 0,
+   "n_fala": 2,
+   "n_escrita": 77,
+   "n_campo": 320,
+   "p_tela": 0.0,
+   "posicao_tela": 8,
+   "p_fala": 2.6316,
+   "posicao_fala": 6,
+   "p_escrita": 5.5516,
+   "posicao_escrita": 7,
+   "p_campo": 19.1159,
+   "posicao_campo": 1
+  },
+  {
+   "index": "paginacao",
+   "categoria": "Paginação e leitura em lotes",
+   "n_tela": 0,
+   "n_fala": 0,
+   "n_escrita": 54,
+   "n_campo": 147,
+   "p_tela": 0.0,
+   "posicao_tela": 8,
+   "p_fala": 0.0,
+   "posicao_fala": 8,
+   "p_escrita": 3.8933,
+   "posicao_escrita": 10,
+   "p_campo": 8.7814,
+   "posicao_campo": 5
+  },
+  {
+   "index": "rede",
+   "categoria": "Rede e disponibilidade",
+   "n_tela": 0,
+   "n_fala": 0,
+   "n_escrita": 132,
+   "n_campo": 72,
+   "p_tela": 0.0,
+   "posicao_tela": 8,
+   "p_fala": 0.0,
+   "posicao_fala": 8,
+   "p_escrita": 9.5169,
+   "posicao_escrita": 5,
+   "p_campo": 4.3011,
+   "posicao_campo": 9
+  }
+ ],
+ "coincidencia": {
+  "cenas_com_categoria": 27,
+  "fala_cita_a_mesma": 15,
+  "fracao": 0.556
+ },
+ "tela_muda": [
+  {
+   "medida": "fração de código na tela",
+   "media_com_falha": 0.09432624113475178,
+   "media_sem_falha": 0.09782608695652174,
+   "n_com": 47,
+   "n_sem": 92,
+   "U": 2155.0,
+   "p": 0.9649416442922851,
+   "efeito_r": 0.00323774283071232
+  },
+  {
+   "medida": "trocas de cena por minuto",
+   "media_com_falha": 1.446808510638298,
+   "media_sem_falha": 1.5869565217391304,
+   "n_com": 47,
+   "n_sem": 92,
+   "U": 2162.5,
+   "p": 1.0,
+   "efeito_r": -0.00023126734505085622
+  }
+ ],
+ "janelas": 142,
+ "extras": {
+  "palestras": "3 da FOSDEM 2025, 71,6 min, CC BY 2.0 BE",
+  "tela": "96 telas com texto",
+  "fala": "775 trechos transcritos",
+  "escrita": "1278 issues",
+  "campo": "3107 blocos do diário"
+ },
+ "por_palestra": {
+  "fosdem25-5233": {
+   "minutos": 25.2,
+   "trocas": 32,
+   "trocas_por_minuto": 1.27,
+   "slide": 0.706,
+   "codigo": 0.072,
+   "palestrante": 0.223,
+   "telas_com_texto": 25,
+   "telas_com_categoria": 3
+  },
+  "fosdem25-6001": {
+   "minutos": 19.7,
+   "trocas": 40,
+   "trocas_por_minuto": 2.03,
+   "slide": 0.709,
+   "codigo": 0.249,
+   "palestrante": 0.042,
+   "telas_com_texto": 39,
+   "telas_com_categoria": 20
+  },
+  "fosdem25-5810": {
+   "minutos": 26.7,
+   "trocas": 55,
+   "trocas_por_minuto": 2.06,
+   "slide": 0.751,
+   "codigo": 0.0,
+   "palestrante": 0.249,
+   "telas_com_texto": 32,
+   "telas_com_categoria": 4
+  }
+ },
+ "fala_muda": [
+  {
+   "medida": "palavras por minuto",
+   "mediana_com_falha": 169.4,
+   "mediana_sem_falha": 176.5,
+   "n_com": 70,
+   "n_sem": 676,
+   "U": 22187.5,
+   "p": 0.39107685860868924,
+   "efeito_r": 0.06223584108199498
+  },
+  {
+   "medida": "pausa antes (s)",
+   "mediana_com_falha": 0.2,
+   "mediana_sem_falha": 0.1,
+   "n_com": 71,
+   "n_sem": 701,
+   "U": 30504.0,
+   "p": 0.0016337139673723276,
+   "efeito_r": -0.2257740451266801
+  },
+  {
+   "medida": "energia (dB)",
+   "mediana_com_falha": -18.0,
+   "mediana_sem_falha": -16.9,
+   "n_com": 71,
+   "n_sem": 704,
+   "U": 21190.0,
+   "p": 0.03446704658761871,
+   "efeito_r": 0.15212868117797695
+  }
+ ],
+ "cobertura": {
+  "tela": 0.281,
+  "fala": 0.092
+ }
+}

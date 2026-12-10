@@ -1,0 +1,3920 @@
+{
+ "palestras": {
+  "fosdem25-5233": {
+   "duracao": 1512.3,
+   "fala": 1260.5,
+   "razao_de_fala": 0.834,
+   "pausas": 161,
+   "pausas_por_minuto": 6.4,
+   "pausa_media": 0.55,
+   "energia_db_fala": -16.2,
+   "energia_db_desvio": 8.9,
+   "cruzamentos_por_zero": 0.1129,
+   "palavras": 3433,
+   "palavras_por_minuto": 163.4
+  },
+  "fosdem25-6001": {
+   "duracao": 1182.6,
+   "fala": 926.5,
+   "razao_de_fala": 0.783,
+   "pausas": 238,
+   "pausas_por_minuto": 12.1,
+   "pausa_media": 0.62,
+   "energia_db_fala": -15.0,
+   "energia_db_desvio": 9.2,
+   "cruzamentos_por_zero": 0.0938,
+   "palavras": 2676,
+   "palavras_por_minuto": 173.3
+  },
+  "fosdem25-5810": {
+   "duracao": 1603.3,
+   "fala": 1223.6,
+   "razao_de_fala": 0.763,
+   "pausas": 224,
+   "pausas_por_minuto": 8.4,
+   "pausa_media": 0.56,
+   "energia_db_fala": -15.1,
+   "energia_db_desvio": 9.7,
+   "cruzamentos_por_zero": 0.1097,
+   "palavras": 4052,
+   "palavras_por_minuto": 198.7
+  }
+ },
+ "segmentos": {
+  "fosdem25-5233:0000": {
+   "palavras_por_minuto": null,
+   "pausa_antes": null,
+   "energia_db": -21.0
+  },
+  "fosdem25-5233:0001": {
+   "palavras_por_minuto": 116.3,
+   "pausa_antes": 0.04,
+   "energia_db": -20.3
+  },
+  "fosdem25-5233:0002": {
+   "palavras_por_minuto": 173.9,
+   "pausa_antes": 0.15,
+   "energia_db": -20.2
+  },
+  "fosdem25-5233:0003": {
+   "palavras_por_minuto": 313.4,
+   "pausa_antes": 0.04,
+   "energia_db": -14.5
+  },
+  "fosdem25-5233:0004": {
+   "palavras_por_minuto": 306.1,
+   "pausa_antes": 0.03,
+   "energia_db": -13.8
+  },
+  "fosdem25-5233:0005": {
+   "palavras_por_minuto": 146.3,
+   "pausa_antes": 0.0,
+   "energia_db": -10.7
+  },
+  "fosdem25-5233:0006": {
+   "palavras_por_minuto": 89.6,
+   "pausa_antes": 0.1,
+   "energia_db": -17.6
+  },
+  "fosdem25-5233:0007": {
+   "palavras_por_minuto": 165.1,
+   "pausa_antes": 0.0,
+   "energia_db": -13.1
+  },
+  "fosdem25-5233:0008": {
+   "palavras_por_minuto": 117.6,
+   "pausa_antes": 0.1,
+   "energia_db": -14.9
+  },
+  "fosdem25-5233:0009": {
+   "palavras_por_minuto": 145.6,
+   "pausa_antes": 0.08,
+   "energia_db": -16.9
+  },
+  "fosdem25-5233:0010": {
+   "palavras_por_minuto": 124.0,
+   "pausa_antes": 0.0,
+   "energia_db": -11.6
+  },
+  "fosdem25-5233:0011": {
+   "palavras_por_minuto": 207.5,
+   "pausa_antes": 0.02,
+   "energia_db": -13.7
+  },
+  "fosdem25-5233:0012": {
+   "palavras_por_minuto": 58.7,
+   "pausa_antes": 0.01,
+   "energia_db": -19.7
+  },
+  "fosdem25-5233:0013": {
+   "palavras_por_minuto": 167.6,
+   "pausa_antes": 0.0,
+   "energia_db": -14.9
+  },
+  "fosdem25-5233:0014": {
+   "palavras_por_minuto": 135.0,
+   "pausa_antes": 0.1,
+   "energia_db": -21.4
+  },
+  "fosdem25-5233:0015": {
+   "palavras_por_minuto": 315.8,
+   "pausa_antes": 0.01,
+   "energia_db": -15.3
+  },
+  "fosdem25-5233:0016": {
+   "palavras_por_minuto": 169.5,
+   "pausa_antes": 0.0,
+   "energia_db": -12.8
+  },
+  "fosdem25-5233:0017": {
+   "palavras_por_minuto": 202.1,
+   "pausa_antes": 0.04,
+   "energia_db": -13.5
+  },
+  "fosdem25-5233:0018": {
+   "palavras_por_minuto": 155.2,
+   "pausa_antes": 0.01,
+   "energia_db": -16.6
+  },
+  "fosdem25-5233:0019": {
+   "palavras_por_minuto": 176.5,
+   "pausa_antes": 0.0,
+   "energia_db": -16.2
+  },
+  "fosdem25-5233:0020": {
+   "palavras_por_minuto": 149.2,
+   "pausa_antes": 0.02,
+   "energia_db": -12.6
+  },
+  "fosdem25-5233:0021": {
+   "palavras_por_minuto": 188.7,
+   "pausa_antes": 0.1,
+   "energia_db": -13.9
+  },
+  "fosdem25-5233:0022": {
+   "palavras_por_minuto": 65.2,
+   "pausa_antes": 0.01,
+   "energia_db": -18.6
+  },
+  "fosdem25-5233:0023": {
+   "palavras_por_minuto": 165.0,
+   "pausa_antes": 0.0,
+   "energia_db": -18.3
+  },
+  "fosdem25-5233:0024": {
+   "palavras_por_minuto": 160.0,
+   "pausa_antes": 0.01,
+   "energia_db": -14.6
+  },
+  "fosdem25-5233:0025": {
+   "palavras_por_minuto": 108.4,
+   "pausa_antes": 0.21,
+   "energia_db": -13.7
+  },
+  "fosdem25-5233:0026": {
+   "palavras_por_minuto": 146.7,
+   "pausa_antes": 0.26,
+   "energia_db": -12.8
+  },
+  "fosdem25-5233:0027": {
+   "palavras_por_minuto": 156.2,
+   "pausa_antes": 0.02,
+   "energia_db": -17.2
+  },
+  "fosdem25-5233:0028": {
+   "palavras_por_minuto": 163.0,
+   "pausa_antes": 0.2,
+   "energia_db": -14.1
+  },
+  "fosdem25-5233:0029": {
+   "palavras_por_minuto": 240.0,
+   "pausa_antes": 0.0,
+   "energia_db": -13.6
+  },
+  "fosdem25-5233:0030": {
+   "palavras_por_minuto": 201.7,
+   "pausa_antes": 0.11,
+   "energia_db": -13.4
+  },
+  "fosdem25-5233:0031": {
+   "palavras_por_minuto": 200.0,
+   "pausa_antes": 0.0,
+   "energia_db": -15.2
+  },
+  "fosdem25-5233:0032": {
+   "palavras_por_minuto": 118.0,
+   "pausa_antes": 0.03,
+   "energia_db": -16.9
+  },
+  "fosdem25-5233:0033": {
+   "palavras_por_minuto": 287.7,
+   "pausa_antes": 0.12,
+   "energia_db": -17.4
+  },
+  "fosdem25-5233:0034": {
+   "palavras_por_minuto": 137.9,
+   "pausa_antes": 0.11,
+   "energia_db": -11.5
+  },
+  "fosdem25-5233:0035": {
+   "palavras_por_minuto": 104.6,
+   "pausa_antes": 0.29,
+   "energia_db": -15.4
+  },
+  "fosdem25-5233:0036": {
+   "palavras_por_minuto": 107.6,
+   "pausa_antes": 0.24,
+   "energia_db": -16.9
+  },
+  "fosdem25-5233:0037": {
+   "palavras_por_minuto": 131.4,
+   "pausa_antes": 0.05,
+   "energia_db": -15.9
+  },
+  "fosdem25-5233:0038": {
+   "palavras_por_minuto": 142.9,
+   "pausa_antes": 0.19,
+   "energia_db": -16.1
+  },
+  "fosdem25-5233:0039": {
+   "palavras_por_minuto": 176.5,
+   "pausa_antes": 0.06,
+   "energia_db": -16.8
+  },
+  "fosdem25-5233:0040": {
+   "palavras_por_minuto": 328.8,
+   "pausa_antes": 0.04,
+   "energia_db": -12.2
+  },
+  "fosdem25-5233:0041": {
+   "palavras_por_minuto": 116.5,
+   "pausa_antes": 0.0,
+   "energia_db": -14.8
+  },
+  "fosdem25-5233:0042": {
+   "palavras_por_minuto": 191.6,
+   "pausa_antes": 0.07,
+   "energia_db": -15.2
+  },
+  "fosdem25-5233:0043": {
+   "palavras_por_minuto": 101.7,
+   "pausa_antes": 0.08,
+   "energia_db": -22.9
+  },
+  "fosdem25-5233:0044": {
+   "palavras_por_minuto": 276.3,
+   "pausa_antes": 0.09,
+   "energia_db": -9.8
+  },
+  "fosdem25-5233:0045": {
+   "palavras_por_minuto": 142.9,
+   "pausa_antes": 0.03,
+   "energia_db": -12.2
+  },
+  "fosdem25-5233:0046": {
+   "palavras_por_minuto": 108.1,
+   "pausa_antes": 0.04,
+   "energia_db": -12.0
+  },
+  "fosdem25-5233:0047": {
+   "palavras_por_minuto": 87.2,
+   "pausa_antes": 0.05,
+   "energia_db": -11.8
+  },
+  "fosdem25-5233:0048": {
+   "palavras_por_minuto": 154.3,
+   "pausa_antes": 0.04,
+   "energia_db": -17.5
+  },
+  "fosdem25-5233:0049": {
+   "palavras_por_minuto": 107.1,
+   "pausa_antes": 0.09,
+   "energia_db": -15.7
+  },
+  "fosdem25-5233:0050": {
+   "palavras_por_minuto": 179.1,
+   "pausa_antes": 0.01,
+   "energia_db": -13.8
+  },
+  "fosdem25-5233:0051": {
+   "palavras_por_minuto": 179.6,
+   "pausa_antes": 0.01,
+   "energia_db": -15.0
+  },
+  "fosdem25-5233:0052": {
+   "palavras_por_minuto": 139.5,
+   "pausa_antes": 0.0,
+   "energia_db": -15.1
+  },
+  "fosdem25-5233:0053": {
+   "palavras_por_minuto": 116.5,
+   "pausa_antes": 0.1,
+   "energia_db": -19.8
+  },
+  "fosdem25-5233:0054": {
+   "palavras_por_minuto": 154.2,
+   "pausa_antes": 0.0,
+   "energia_db": -21.5
+  },
+  "fosdem25-5233:0055": {
+   "palavras_por_minuto": 266.7,
+   "pausa_antes": 0.0,
+   "energia_db": -13.4
+  },
+  "fosdem25-5233:0056": {
+   "palavras_por_minuto": 284.5,
+   "pausa_antes": 0.09,
+   "energia_db": -12.3
+  },
+  "fosdem25-5233:0057": {
+   "palavras_por_minuto": 172.4,
+   "pausa_antes": 0.03,
+   "energia_db": -17.5
+  },
+  "fosdem25-5233:0058": {
+   "palavras_por_minuto": 198.7,
+   "pausa_antes": 0.13,
+   "energia_db": -19.2
+  },
+  "fosdem25-5233:0059": {
+   "palavras_por_minuto": 208.9,
+   "pausa_antes": 0.11,
+   "energia_db": -15.8
+  },
+  "fosdem25-5233:0060": {
+   "palavras_por_minuto": 90.7,
+   "pausa_antes": 0.0,
+   "energia_db": -18.6
+  },
+  "fosdem25-5233:0061": {
+   "palavras_por_minuto": 182.4,
+   "pausa_antes": 0.06,
+   "energia_db": -13.9
+  },
+  "fosdem25-5233:0062": {
+   "palavras_por_minuto": 267.9,
+   "pausa_antes": 0.01,
+   "energia_db": -10.4
+  },
+  "fosdem25-5233:0063": {
+   "palavras_por_minuto": 225.8,
+   "pausa_antes": 0.0,
+   "energia_db": -12.8
+  },
+  "fosdem25-5233:0064": {
+   "palavras_por_minuto": 132.5,
+   "pausa_antes": 0.0,
+   "energia_db": -21.2
+  },
+  "fosdem25-5233:0065": {
+   "palavras_por_minuto": 152.9,
+   "pausa_antes": 0.03,
+   "energia_db": -14.7
+  },
+  "fosdem25-5233:0066": {
+   "palavras_por_minuto": 201.0,
+   "pausa_antes": 0.15,
+   "energia_db": -15.1
+  },
+  "fosdem25-5233:0067": {
+   "palavras_por_minuto": 347.8,
+   "pausa_antes": 0.03,
+   "energia_db": -14.0
+  },
+  "fosdem25-5233:0068": {
+   "palavras_por_minuto": 131.9,
+   "pausa_antes": 0.13,
+   "energia_db": -14.3
+  },
+  "fosdem25-5233:0069": {
+   "palavras_por_minuto": 193.5,
+   "pausa_antes": 0.03,
+   "energia_db": -13.4
+  },
+  "fosdem25-5233:0070": {
+   "palavras_por_minuto": 205.7,
+   "pausa_antes": 0.12,
+   "energia_db": -14.4
+  },
+  "fosdem25-5233:0071": {
+   "palavras_por_minuto": 162.2,
+   "pausa_antes": 0.01,
+   "energia_db": -21.8
+  },
+  "fosdem25-5233:0072": {
+   "palavras_por_minuto": 244.2,
+   "pausa_antes": 0.0,
+   "energia_db": -13.6
+  },
+  "fosdem25-5233:0073": {
+   "palavras_por_minuto": 257.8,
+   "pausa_antes": 0.04,
+   "energia_db": -13.1
+  },
+  "fosdem25-5233:0074": {
+   "palavras_por_minuto": 388.9,
+   "pausa_antes": 0.02,
+   "energia_db": -12.1
+  },
+  "fosdem25-5233:0075": {
+   "palavras_por_minuto": 117.4,
+   "pausa_antes": 0.04,
+   "energia_db": -16.5
+  },
+  "fosdem25-5233:0076": {
+   "palavras_por_minuto": 355.9,
+   "pausa_antes": 0.0,
+   "energia_db": -10.6
+  },
+  "fosdem25-5233:0077": {
+   "palavras_por_minuto": 232.4,
+   "pausa_antes": 0.08,
+   "energia_db": -18.2
+  },
+  "fosdem25-5233:0078": {
+   "palavras_por_minuto": 129.0,
+   "pausa_antes": 0.26,
+   "energia_db": -12.1
+  },
+  "fosdem25-5233:0079": {
+   "palavras_por_minuto": 169.2,
+   "pausa_antes": 0.1,
+   "energia_db": -14.6
+  },
+  "fosdem25-5233:0080": {
+   "palavras_por_minuto": 270.3,
+   "pausa_antes": 0.0,
+   "energia_db": -16.1
+  },
+  "fosdem25-5233:0081": {
+   "palavras_por_minuto": 224.6,
+   "pausa_antes": 0.03,
+   "energia_db": -13.2
+  },
+  "fosdem25-5233:0082": {
+   "palavras_por_minuto": 172.1,
+   "pausa_antes": 0.12,
+   "energia_db": -13.8
+  },
+  "fosdem25-5233:0083": {
+   "palavras_por_minuto": 166.7,
+   "pausa_antes": 0.06,
+   "energia_db": -14.3
+  },
+  "fosdem25-5233:0084": {
+   "palavras_por_minuto": 304.3,
+   "pausa_antes": 0.05,
+   "energia_db": -15.3
+  },
+  "fosdem25-5233:0085": {
+   "palavras_por_minuto": 264.7,
+   "pausa_antes": 0.14,
+   "energia_db": -15.9
+  },
+  "fosdem25-5233:0086": {
+   "palavras_por_minuto": 113.5,
+   "pausa_antes": 0.1,
+   "energia_db": -14.1
+  },
+  "fosdem25-5233:0087": {
+   "palavras_por_minuto": 169.2,
+   "pausa_antes": 0.39,
+   "energia_db": -17.5
+  },
+  "fosdem25-5233:0088": {
+   "palavras_por_minuto": 158.7,
+   "pausa_antes": 0.06,
+   "energia_db": -14.3
+  },
+  "fosdem25-5233:0089": {
+   "palavras_por_minuto": 165.4,
+   "pausa_antes": 0.03,
+   "energia_db": -17.0
+  },
+  "fosdem25-5233:0090": {
+   "palavras_por_minuto": 139.2,
+   "pausa_antes": 0.02,
+   "energia_db": -16.7
+  },
+  "fosdem25-5233:0091": {
+   "palavras_por_minuto": 117.3,
+   "pausa_antes": 0.12,
+   "energia_db": -18.9
+  },
+  "fosdem25-5233:0092": {
+   "palavras_por_minuto": 127.3,
+   "pausa_antes": 0.09,
+   "energia_db": -12.7
+  },
+  "fosdem25-5233:0093": {
+   "palavras_por_minuto": 141.7,
+   "pausa_antes": 0.0,
+   "energia_db": -13.6
+  },
+  "fosdem25-5233:0094": {
+   "palavras_por_minuto": 151.5,
+   "pausa_antes": 0.11,
+   "energia_db": -9.5
+  },
+  "fosdem25-5233:0095": {
+   "palavras_por_minuto": 90.9,
+   "pausa_antes": 0.06,
+   "energia_db": -18.0
+  },
+  "fosdem25-5233:0096": {
+   "palavras_por_minuto": 127.7,
+   "pausa_antes": 0.0,
+   "energia_db": -15.0
+  },
+  "fosdem25-5233:0097": {
+   "palavras_por_minuto": 222.2,
+   "pausa_antes": 0.02,
+   "energia_db": -15.6
+  },
+  "fosdem25-5233:0098": {
+   "palavras_por_minuto": null,
+   "pausa_antes": 0.0,
+   "energia_db": -12.0
+  },
+  "fosdem25-5233:0099": {
+   "palavras_por_minuto": 131.9,
+   "pausa_antes": 0.11,
+   "energia_db": -16.2
+  },
+  "fosdem25-5233:0100": {
+   "palavras_por_minuto": 289.5,
+   "pausa_antes": 0.03,
+   "energia_db": -14.4
+  },
+  "fosdem25-5233:0101": {
+   "palavras_por_minuto": 194.4,
+   "pausa_antes": 0.31,
+   "energia_db": -20.9
+  },
+  "fosdem25-5233:0102": {
+   "palavras_por_minuto": 135.7,
+   "pausa_antes": 0.16,
+   "energia_db": -14.8
+  },
+  "fosdem25-5233:0103": {
+   "palavras_por_minuto": 108.6,
+   "pausa_antes": 0.09,
+   "energia_db": -15.0
+  },
+  "fosdem25-5233:0104": {
+   "palavras_por_minuto": 225.6,
+   "pausa_antes": 0.01,
+   "energia_db": -13.1
+  },
+  "fosdem25-5233:0105": {
+   "palavras_por_minuto": 128.8,
+   "pausa_antes": 0.09,
+   "energia_db": -20.2
+  },
+  "fosdem25-5233:0106": {
+   "palavras_por_minuto": 223.6,
+   "pausa_antes": 0.11,
+   "energia_db": -12.8
+  },
+  "fosdem25-5233:0107": {
+   "palavras_por_minuto": 83.8,
+   "pausa_antes": 0.04,
+   "energia_db": -13.9
+  },
+  "fosdem25-5233:0108": {
+   "palavras_por_minuto": 154.3,
+   "pausa_antes": 0.01,
+   "energia_db": -14.8
+  },
+  "fosdem25-5233:0109": {
+   "palavras_por_minuto": 287.0,
+   "pausa_antes": 0.09,
+   "energia_db": -12.5
+  },
+  "fosdem25-5233:0110": {
+   "palavras_por_minuto": 250.0,
+   "pausa_antes": 0.0,
+   "energia_db": -12.2
+  },
+  "fosdem25-5233:0111": {
+   "palavras_por_minuto": 102.7,
+   "pausa_antes": 0.14,
+   "energia_db": -17.6
+  },
+  "fosdem25-5233:0112": {
+   "palavras_por_minuto": 174.4,
+   "pausa_antes": 0.04,
+   "energia_db": -16.2
+  },
+  "fosdem25-5233:0113": {
+   "palavras_por_minuto": 221.3,
+   "pausa_antes": 0.0,
+   "energia_db": -12.6
+  },
+  "fosdem25-5233:0114": {
+   "palavras_por_minuto": 333.3,
+   "pausa_antes": 0.0,
+   "energia_db": -17.2
+  },
+  "fosdem25-5233:0115": {
+   "palavras_por_minuto": 136.4,
+   "pausa_antes": 0.01,
+   "energia_db": -17.2
+  },
+  "fosdem25-5233:0116": {
+   "palavras_por_minuto": 95.2,
+   "pausa_antes": 0.01,
+   "energia_db": -18.8
+  },
+  "fosdem25-5233:0117": {
+   "palavras_por_minuto": 175.5,
+   "pausa_antes": 0.26,
+   "energia_db": -20.7
+  },
+  "fosdem25-5233:0118": {
+   "palavras_por_minuto": 194.4,
+   "pausa_antes": 0.1,
+   "energia_db": -12.1
+  },
+  "fosdem25-5233:0119": {
+   "palavras_por_minuto": 215.7,
+   "pausa_antes": 0.37,
+   "energia_db": -15.2
+  },
+  "fosdem25-5233:0120": {
+   "palavras_por_minuto": 250.0,
+   "pausa_antes": 0.0,
+   "energia_db": -12.9
+  },
+  "fosdem25-5233:0121": {
+   "palavras_por_minuto": 150.8,
+   "pausa_antes": 0.0,
+   "energia_db": -15.0
+  },
+  "fosdem25-5233:0122": {
+   "palavras_por_minuto": 140.4,
+   "pausa_antes": 0.14,
+   "energia_db": -14.0
+  },
+  "fosdem25-5233:0123": {
+   "palavras_por_minuto": 200.0,
+   "pausa_antes": 0.09,
+   "energia_db": -16.0
+  },
+  "fosdem25-5233:0124": {
+   "palavras_por_minuto": 192.9,
+   "pausa_antes": 0.18,
+   "energia_db": -20.1
+  },
+  "fosdem25-5233:0125": {
+   "palavras_por_minuto": 139.1,
+   "pausa_antes": 0.09,
+   "energia_db": -23.0
+  },
+  "fosdem25-5233:0126": {
+   "palavras_por_minuto": 164.4,
+   "pausa_antes": 0.11,
+   "energia_db": -11.5
+  },
+  "fosdem25-5233:0127": {
+   "palavras_por_minuto": 197.1,
+   "pausa_antes": 0.0,
+   "energia_db": -13.2
+  },
+  "fosdem25-5233:0128": {
+   "palavras_por_minuto": 128.4,
+   "pausa_antes": 0.29,
+   "energia_db": -18.9
+  },
+  "fosdem25-5233:0129": {
+   "palavras_por_minuto": 210.9,
+   "pausa_antes": 0.03,
+   "energia_db": -14.6
+  },
+  "fosdem25-5233:0130": {
+   "palavras_por_minuto": 333.3,
+   "pausa_antes": 0.41,
+   "energia_db": -15.6
+  },
+  "fosdem25-5233:0131": {
+   "palavras_por_minuto": 303.0,
+   "pausa_antes": 0.0,
+   "energia_db": -12.5
+  },
+  "fosdem25-5233:0132": {
+   "palavras_por_minuto": 100.0,
+   "pausa_antes": 0.23,
+   "energia_db": -16.5
+  },
+  "fosdem25-5233:0133": {
+   "palavras_por_minuto": 90.2,
+   "pausa_antes": 0.15,
+   "energia_db": -17.1
+  },
+  "fosdem25-5233:0134": {
+   "palavras_por_minuto": 218.2,
+   "pausa_antes": 0.49,
+   "energia_db": -11.3
+  },
+  "fosdem25-5233:0135": {
+   "palavras_por_minuto": 223.9,
+   "pausa_antes": 0.0,
+   "energia_db": -17.3
+  },
+  "fosdem25-5233:0136": {
+   "palavras_por_minuto": 110.0,
+   "pausa_antes": 0.09,
+   "energia_db": -15.4
+  },
+  "fosdem25-5233:0137": {
+   "palavras_por_minuto": 283.0,
+   "pausa_antes": 0.0,
+   "energia_db": -15.5
+  },
+  "fosdem25-5233:0138": {
+   "palavras_por_minuto": 143.5,
+   "pausa_antes": 0.09,
+   "energia_db": -14.2
+  },
+  "fosdem25-5233:0139": {
+   "palavras_por_minuto": 92.0,
+   "pausa_antes": 0.0,
+   "energia_db": -13.9
+  },
+  "fosdem25-5233:0140": {
+   "palavras_por_minuto": 137.5,
+   "pausa_antes": 0.07,
+   "energia_db": -16.0
+  },
+  "fosdem25-5233:0141": {
+   "palavras_por_minuto": 256.1,
+   "pausa_antes": 0.1,
+   "energia_db": -14.0
+  },
+  "fosdem25-5233:0142": {
+   "palavras_por_minuto": 187.5,
+   "pausa_antes": 0.0,
+   "energia_db": -12.0
+  },
+  "fosdem25-5233:0143": {
+   "palavras_por_minuto": 238.6,
+   "pausa_antes": 0.16,
+   "energia_db": -12.9
+  },
+  "fosdem25-5233:0144": {
+   "palavras_por_minuto": 225.0,
+   "pausa_antes": 0.0,
+   "energia_db": -12.8
+  },
+  "fosdem25-5233:0145": {
+   "palavras_por_minuto": 321.4,
+   "pausa_antes": 0.0,
+   "energia_db": -13.2
+  },
+  "fosdem25-5233:0146": {
+   "palavras_por_minuto": 107.1,
+   "pausa_antes": 0.04,
+   "energia_db": -14.8
+  },
+  "fosdem25-5233:0147": {
+   "palavras_por_minuto": 413.8,
+   "pausa_antes": 0.0,
+   "energia_db": -10.4
+  },
+  "fosdem25-5233:0148": {
+   "palavras_por_minuto": 140.6,
+   "pausa_antes": 0.08,
+   "energia_db": -17.4
+  },
+  "fosdem25-5233:0149": {
+   "palavras_por_minuto": 253.0,
+   "pausa_antes": 0.04,
+   "energia_db": -11.8
+  },
+  "fosdem25-5233:0150": {
+   "palavras_por_minuto": 112.3,
+   "pausa_antes": 0.16,
+   "energia_db": -17.7
+  },
+  "fosdem25-5233:0151": {
+   "palavras_por_minuto": 116.9,
+   "pausa_antes": 0.0,
+   "energia_db": -16.9
+  },
+  "fosdem25-5233:0152": {
+   "palavras_por_minuto": 99.2,
+   "pausa_antes": 0.17,
+   "energia_db": -15.5
+  },
+  "fosdem25-5233:0153": {
+   "palavras_por_minuto": 88.0,
+   "pausa_antes": 0.19,
+   "energia_db": -18.9
+  },
+  "fosdem25-5233:0154": {
+   "palavras_por_minuto": 153.8,
+   "pausa_antes": 0.07,
+   "energia_db": -13.9
+  },
+  "fosdem25-5233:0155": {
+   "palavras_por_minuto": 212.4,
+   "pausa_antes": 0.15,
+   "energia_db": -12.1
+  },
+  "fosdem25-5233:0156": {
+   "palavras_por_minuto": 70.4,
+   "pausa_antes": 0.08,
+   "energia_db": -13.2
+  },
+  "fosdem25-5233:0157": {
+   "palavras_por_minuto": 157.9,
+   "pausa_antes": 0.0,
+   "energia_db": -9.7
+  },
+  "fosdem25-5233:0158": {
+   "palavras_por_minuto": 127.7,
+   "pausa_antes": 0.0,
+   "energia_db": -22.2
+  },
+  "fosdem25-5233:0159": {
+   "palavras_por_minuto": 128.0,
+   "pausa_antes": 0.11,
+   "energia_db": -15.4
+  },
+  "fosdem25-5233:0160": {
+   "palavras_por_minuto": 205.9,
+   "pausa_antes": 0.18,
+   "energia_db": -13.8
+  },
+  "fosdem25-5233:0161": {
+   "palavras_por_minuto": 103.4,
+   "pausa_antes": 0.0,
+   "energia_db": -16.7
+  },
+  "fosdem25-5233:0162": {
+   "palavras_por_minuto": 176.5,
+   "pausa_antes": 0.01,
+   "energia_db": -9.5
+  },
+  "fosdem25-5233:0163": {
+   "palavras_por_minuto": 226.4,
+   "pausa_antes": 0.0,
+   "energia_db": -17.2
+  },
+  "fosdem25-5233:0164": {
+   "palavras_por_minuto": 214.3,
+   "pausa_antes": 0.06,
+   "energia_db": -15.1
+  },
+  "fosdem25-5233:0165": {
+   "palavras_por_minuto": 276.3,
+   "pausa_antes": 0.0,
+   "energia_db": -14.6
+  },
+  "fosdem25-5233:0166": {
+   "palavras_por_minuto": 289.2,
+   "pausa_antes": 0.0,
+   "energia_db": -10.3
+  },
+  "fosdem25-5233:0167": {
+   "palavras_por_minuto": 176.5,
+   "pausa_antes": 0.0,
+   "energia_db": -12.4
+  },
+  "fosdem25-5233:0168": {
+   "palavras_por_minuto": 217.7,
+   "pausa_antes": 0.01,
+   "energia_db": -14.5
+  },
+  "fosdem25-5233:0169": {
+   "palavras_por_minuto": 230.8,
+   "pausa_antes": 0.0,
+   "energia_db": -13.1
+  },
+  "fosdem25-5233:0170": {
+   "palavras_por_minuto": 129.9,
+   "pausa_antes": 0.05,
+   "energia_db": -15.2
+  },
+  "fosdem25-5233:0171": {
+   "palavras_por_minuto": 201.9,
+   "pausa_antes": 0.04,
+   "energia_db": -12.3
+  },
+  "fosdem25-5233:0172": {
+   "palavras_por_minuto": 164.6,
+   "pausa_antes": 0.23,
+   "energia_db": -12.6
+  },
+  "fosdem25-5233:0173": {
+   "palavras_por_minuto": 150.9,
+   "pausa_antes": 0.08,
+   "energia_db": -13.7
+  },
+  "fosdem25-5233:0174": {
+   "palavras_por_minuto": 126.3,
+   "pausa_antes": 0.76,
+   "energia_db": -14.3
+  },
+  "fosdem25-5233:0175": {
+   "palavras_por_minuto": 111.9,
+   "pausa_antes": 0.05,
+   "energia_db": -16.5
+  },
+  "fosdem25-5233:0176": {
+   "palavras_por_minuto": 226.0,
+   "pausa_antes": 0.25,
+   "energia_db": -15.7
+  },
+  "fosdem25-5233:0177": {
+   "palavras_por_minuto": 130.4,
+   "pausa_antes": 0.0,
+   "energia_db": -22.2
+  },
+  "fosdem25-5233:0178": {
+   "palavras_por_minuto": 300.0,
+   "pausa_antes": 0.04,
+   "energia_db": -15.0
+  },
+  "fosdem25-5233:0179": {
+   "palavras_por_minuto": 226.4,
+   "pausa_antes": 0.01,
+   "energia_db": -18.6
+  },
+  "fosdem25-5233:0180": {
+   "palavras_por_minuto": 111.1,
+   "pausa_antes": 0.1,
+   "energia_db": -16.1
+  },
+  "fosdem25-5233:0181": {
+   "palavras_por_minuto": 126.3,
+   "pausa_antes": 0.25,
+   "energia_db": -15.0
+  },
+  "fosdem25-5233:0182": {
+   "palavras_por_minuto": 121.9,
+   "pausa_antes": 0.03,
+   "energia_db": -16.2
+  },
+  "fosdem25-5233:0183": {
+   "palavras_por_minuto": 266.7,
+   "pausa_antes": 0.04,
+   "energia_db": -10.4
+  },
+  "fosdem25-5233:0184": {
+   "palavras_por_minuto": 221.1,
+   "pausa_antes": 0.16,
+   "energia_db": -18.7
+  },
+  "fosdem25-5233:0185": {
+   "palavras_por_minuto": 240.0,
+   "pausa_antes": 0.16,
+   "energia_db": -13.4
+  },
+  "fosdem25-5233:0186": {
+   "palavras_por_minuto": 168.5,
+   "pausa_antes": 0.0,
+   "energia_db": -15.9
+  },
+  "fosdem25-5233:0187": {
+   "palavras_por_minuto": 181.8,
+   "pausa_antes": 0.05,
+   "energia_db": -13.0
+  },
+  "fosdem25-5233:0188": {
+   "palavras_por_minuto": 187.5,
+   "pausa_antes": 0.04,
+   "energia_db": -15.2
+  },
+  "fosdem25-5233:0189": {
+   "palavras_por_minuto": 250.0,
+   "pausa_antes": 0.08,
+   "energia_db": -10.6
+  },
+  "fosdem25-5233:0190": {
+   "palavras_por_minuto": 127.7,
+   "pausa_antes": 0.05,
+   "energia_db": -11.1
+  },
+  "fosdem25-5233:0191": {
+   "palavras_por_minuto": 179.1,
+   "pausa_antes": 0.05,
+   "energia_db": -12.8
+  },
+  "fosdem25-5233:0192": {
+   "palavras_por_minuto": 160.0,
+   "pausa_antes": 0.08,
+   "energia_db": -14.2
+  },
+  "fosdem25-5233:0193": {
+   "palavras_por_minuto": 207.9,
+   "pausa_antes": 0.0,
+   "energia_db": -15.9
+  },
+  "fosdem25-5233:0194": {
+   "palavras_por_minuto": 200.0,
+   "pausa_antes": 0.17,
+   "energia_db": -13.2
+  },
+  "fosdem25-5233:0195": {
+   "palavras_por_minuto": 187.5,
+   "pausa_antes": 0.0,
+   "energia_db": -14.3
+  },
+  "fosdem25-5233:0196": {
+   "palavras_por_minuto": 235.3,
+   "pausa_antes": 0.08,
+   "energia_db": -15.4
+  },
+  "fosdem25-5233:0197": {
+   "palavras_por_minuto": 202.7,
+   "pausa_antes": 0.0,
+   "energia_db": -13.6
+  },
+  "fosdem25-5233:0198": {
+   "palavras_por_minuto": 285.7,
+   "pausa_antes": 0.03,
+   "energia_db": -13.7
+  },
+  "fosdem25-5233:0199": {
+   "palavras_por_minuto": 204.5,
+   "pausa_antes": 0.07,
+   "energia_db": -15.6
+  },
+  "fosdem25-5233:0200": {
+   "palavras_por_minuto": 103.4,
+   "pausa_antes": 0.18,
+   "energia_db": -20.9
+  },
+  "fosdem25-5233:0201": {
+   "palavras_por_minuto": 110.1,
+   "pausa_antes": 0.29,
+   "energia_db": -12.3
+  },
+  "fosdem25-5233:0202": {
+   "palavras_por_minuto": 222.2,
+   "pausa_antes": 0.2,
+   "energia_db": -17.6
+  },
+  "fosdem25-5233:0203": {
+   "palavras_por_minuto": 230.8,
+   "pausa_antes": 0.0,
+   "energia_db": -13.8
+  },
+  "fosdem25-5233:0204": {
+   "palavras_por_minuto": 125.7,
+   "pausa_antes": 0.0,
+   "energia_db": -20.4
+  },
+  "fosdem25-5233:0205": {
+   "palavras_por_minuto": 319.1,
+   "pausa_antes": 0.0,
+   "energia_db": -12.2
+  },
+  "fosdem25-5233:0206": {
+   "palavras_por_minuto": 176.5,
+   "pausa_antes": 0.0,
+   "energia_db": -12.7
+  },
+  "fosdem25-5233:0207": {
+   "palavras_por_minuto": 222.2,
+   "pausa_antes": 0.0,
+   "energia_db": -11.8
+  },
+  "fosdem25-5233:0208": {
+   "palavras_por_minuto": 207.9,
+   "pausa_antes": 0.51,
+   "energia_db": -16.4
+  },
+  "fosdem25-5233:0209": {
+   "palavras_por_minuto": 204.5,
+   "pausa_antes": 0.02,
+   "energia_db": -13.5
+  },
+  "fosdem25-5233:0210": {
+   "palavras_por_minuto": 245.9,
+   "pausa_antes": 0.0,
+   "energia_db": -11.4
+  },
+  "fosdem25-5233:0211": {
+   "palavras_por_minuto": 282.4,
+   "pausa_antes": 0.0,
+   "energia_db": -9.7
+  },
+  "fosdem25-5233:0212": {
+   "palavras_por_minuto": 312.5,
+   "pausa_antes": 0.06,
+   "energia_db": -13.2
+  },
+  "fosdem25-5233:0213": {
+   "palavras_por_minuto": 115.4,
+   "pausa_antes": 0.06,
+   "energia_db": -18.9
+  },
+  "fosdem25-5233:0214": {
+   "palavras_por_minuto": 109.8,
+   "pausa_antes": 0.12,
+   "energia_db": -12.9
+  },
+  "fosdem25-5233:0215": {
+   "palavras_por_minuto": 150.0,
+   "pausa_antes": 0.08,
+   "energia_db": -12.1
+  },
+  "fosdem25-5233:0216": {
+   "palavras_por_minuto": 99.3,
+   "pausa_antes": 0.16,
+   "energia_db": -18.8
+  },
+  "fosdem25-5233:0217": {
+   "palavras_por_minuto": 264.7,
+   "pausa_antes": 0.06,
+   "energia_db": -14.4
+  },
+  "fosdem25-5233:0218": {
+   "palavras_por_minuto": 284.5,
+   "pausa_antes": 0.12,
+   "energia_db": -13.5
+  },
+  "fosdem25-5233:0219": {
+   "palavras_por_minuto": 387.1,
+   "pausa_antes": 0.0,
+   "energia_db": -12.5
+  },
+  "fosdem25-5233:0220": {
+   "palavras_por_minuto": 247.1,
+   "pausa_antes": 0.0,
+   "energia_db": -13.1
+  },
+  "fosdem25-5233:0221": {
+   "palavras_por_minuto": 222.2,
+   "pausa_antes": 0.0,
+   "energia_db": -11.4
+  },
+  "fosdem25-5233:0222": {
+   "palavras_por_minuto": 210.0,
+   "pausa_antes": 0.04,
+   "energia_db": -11.7
+  },
+  "fosdem25-5233:0223": {
+   "palavras_por_minuto": 283.0,
+   "pausa_antes": 0.0,
+   "energia_db": -14.3
+  },
+  "fosdem25-5233:0224": {
+   "palavras_por_minuto": 230.8,
+   "pausa_antes": 0.25,
+   "energia_db": -16.7
+  },
+  "fosdem25-5233:0225": {
+   "palavras_por_minuto": 160.7,
+   "pausa_antes": 0.18,
+   "energia_db": -11.8
+  },
+  "fosdem25-5233:0226": {
+   "palavras_por_minuto": 364.9,
+   "pausa_antes": 0.05,
+   "energia_db": -10.1
+  },
+  "fosdem25-5233:0227": {
+   "palavras_por_minuto": 194.8,
+   "pausa_antes": 0.14,
+   "energia_db": -14.7
+  },
+  "fosdem25-5233:0228": {
+   "palavras_por_minuto": 191.5,
+   "pausa_antes": 0.0,
+   "energia_db": -16.6
+  },
+  "fosdem25-5233:0229": {
+   "palavras_por_minuto": 215.7,
+   "pausa_antes": 0.0,
+   "energia_db": -12.4
+  },
+  "fosdem25-5233:0230": {
+   "palavras_por_minuto": 211.3,
+   "pausa_antes": 0.04,
+   "energia_db": -14.6
+  },
+  "fosdem25-5233:0231": {
+   "palavras_por_minuto": 110.1,
+   "pausa_antes": 0.0,
+   "energia_db": -13.6
+  },
+  "fosdem25-5233:0232": {
+   "palavras_por_minuto": 216.9,
+   "pausa_antes": 0.08,
+   "energia_db": -15.4
+  },
+  "fosdem25-5233:0233": {
+   "palavras_por_minuto": 201.5,
+   "pausa_antes": 0.0,
+   "energia_db": -15.6
+  },
+  "fosdem25-5233:0234": {
+   "palavras_por_minuto": 277.8,
+   "pausa_antes": 0.08,
+   "energia_db": -13.3
+  },
+  "fosdem25-5233:0235": {
+   "palavras_por_minuto": 247.4,
+   "pausa_antes": 0.1,
+   "energia_db": -14.3
+  },
+  "fosdem25-5233:0236": {
+   "palavras_por_minuto": 216.2,
+   "pausa_antes": 0.06,
+   "energia_db": -18.8
+  },
+  "fosdem25-5233:0237": {
+   "palavras_por_minuto": null,
+   "pausa_antes": 0.15,
+   "energia_db": -10.0
+  },
+  "fosdem25-5233:0238": {
+   "palavras_por_minuto": null,
+   "pausa_antes": 0.05,
+   "energia_db": -10.9
+  },
+  "fosdem25-5233:0239": {
+   "palavras_por_minuto": 276.9,
+   "pausa_antes": 0.13,
+   "energia_db": -16.0
+  },
+  "fosdem25-5233:0240": {
+   "palavras_por_minuto": 151.3,
+   "pausa_antes": 0.1,
+   "energia_db": -14.6
+  },
+  "fosdem25-5233:0241": {
+   "palavras_por_minuto": 116.3,
+   "pausa_antes": 0.19,
+   "energia_db": -17.3
+  },
+  "fosdem25-5233:0242": {
+   "palavras_por_minuto": 142.0,
+   "pausa_antes": 0.08,
+   "energia_db": -11.0
+  },
+  "fosdem25-5233:0243": {
+   "palavras_por_minuto": 145.6,
+   "pausa_antes": 0.0,
+   "energia_db": -16.1
+  },
+  "fosdem25-5233:0244": {
+   "palavras_por_minuto": 296.3,
+   "pausa_antes": 0.13,
+   "energia_db": -10.2
+  },
+  "fosdem25-5233:0245": {
+   "palavras_por_minuto": 300.0,
+   "pausa_antes": 0.0,
+   "energia_db": -10.6
+  },
+  "fosdem25-5233:0246": {
+   "palavras_por_minuto": null,
+   "pausa_antes": 0.0,
+   "energia_db": -10.6
+  },
+  "fosdem25-5233:0247": {
+   "palavras_por_minuto": 211.5,
+   "pausa_antes": 0.04,
+   "energia_db": -15.6
+  },
+  "fosdem25-5233:0248": {
+   "palavras_por_minuto": 109.1,
+   "pausa_antes": 0.15,
+   "energia_db": -14.8
+  },
+  "fosdem25-5233:0249": {
+   "palavras_por_minuto": 210.0,
+   "pausa_antes": 0.12,
+   "energia_db": -11.7
+  },
+  "fosdem25-5233:0250": {
+   "palavras_por_minuto": 205.9,
+   "pausa_antes": 0.0,
+   "energia_db": -17.8
+  },
+  "fosdem25-5233:0251": {
+   "palavras_por_minuto": 142.9,
+   "pausa_antes": 0.25,
+   "energia_db": -20.3
+  },
+  "fosdem25-5233:0252": {
+   "palavras_por_minuto": 117.9,
+   "pausa_antes": 0.08,
+   "energia_db": -19.2
+  },
+  "fosdem25-5233:0253": {
+   "palavras_por_minuto": 180.7,
+   "pausa_antes": 0.0,
+   "energia_db": -14.2
+  },
+  "fosdem25-5233:0254": {
+   "palavras_por_minuto": 117.6,
+   "pausa_antes": 0.07,
+   "energia_db": -25.2
+  },
+  "fosdem25-5233:0255": {
+   "palavras_por_minuto": 272.7,
+   "pausa_antes": 0.0,
+   "energia_db": -13.5
+  },
+  "fosdem25-5233:0256": {
+   "palavras_por_minuto": 205.5,
+   "pausa_antes": 0.16,
+   "energia_db": -14.0
+  },
+  "fosdem25-5233:0257": {
+   "palavras_por_minuto": 226.0,
+   "pausa_antes": 0.15,
+   "energia_db": -13.9
+  },
+  "fosdem25-5233:0258": {
+   "palavras_por_minuto": 137.1,
+   "pausa_antes": 0.19,
+   "energia_db": -14.5
+  },
+  "fosdem25-5233:0259": {
+   "palavras_por_minuto": 166.7,
+   "pausa_antes": 0.06,
+   "energia_db": -15.2
+  },
+  "fosdem25-5233:0260": {
+   "palavras_por_minuto": 151.9,
+   "pausa_antes": 0.02,
+   "energia_db": -14.6
+  },
+  "fosdem25-5233:0261": {
+   "palavras_por_minuto": 183.3,
+   "pausa_antes": 0.0,
+   "energia_db": -15.8
+  },
+  "fosdem25-5233:0262": {
+   "palavras_por_minuto": 206.1,
+   "pausa_antes": 0.0,
+   "energia_db": -14.3
+  },
+  "fosdem25-5233:0263": {
+   "palavras_por_minuto": 238.6,
+   "pausa_antes": 0.06,
+   "energia_db": -13.8
+  },
+  "fosdem25-5233:0264": {
+   "palavras_por_minuto": 151.7,
+   "pausa_antes": 0.01,
+   "energia_db": -13.9
+  },
+  "fosdem25-5233:0265": {
+   "palavras_por_minuto": 137.0,
+   "pausa_antes": 0.04,
+   "energia_db": -13.9
+  },
+  "fosdem25-5233:0266": {
+   "palavras_por_minuto": 147.1,
+   "pausa_antes": 0.02,
+   "energia_db": -16.5
+  },
+  "fosdem25-5233:0267": {
+   "palavras_por_minuto": 138.3,
+   "pausa_antes": 0.11,
+   "energia_db": -16.3
+  },
+  "fosdem25-5233:0268": {
+   "palavras_por_minuto": 177.5,
+   "pausa_antes": 0.02,
+   "energia_db": -17.5
+  },
+  "fosdem25-5233:0269": {
+   "palavras_por_minuto": 192.9,
+   "pausa_antes": 0.03,
+   "energia_db": -13.0
+  },
+  "fosdem25-5233:0270": {
+   "palavras_por_minuto": 105.3,
+   "pausa_antes": 0.1,
+   "energia_db": -25.0
+  },
+  "fosdem25-5233:0271": {
+   "palavras_por_minuto": null,
+   "pausa_antes": 0.0,
+   "energia_db": -14.8
+  },
+  "fosdem25-5233:0272": {
+   "palavras_por_minuto": 400.0,
+   "pausa_antes": 0.35,
+   "energia_db": -13.8
+  },
+  "fosdem25-5233:0273": {
+   "palavras_por_minuto": 153.8,
+   "pausa_antes": 0.13,
+   "energia_db": -14.0
+  },
+  "fosdem25-5233:0274": {
+   "palavras_por_minuto": 150.8,
+   "pausa_antes": 0.41,
+   "energia_db": -21.4
+  },
+  "fosdem25-5233:0275": {
+   "palavras_por_minuto": 105.0,
+   "pausa_antes": 0.06,
+   "energia_db": -17.5
+  },
+  "fosdem25-5233:0276": {
+   "palavras_por_minuto": 109.9,
+   "pausa_antes": 0.57,
+   "energia_db": -22.5
+  },
+  "fosdem25-5233:0277": {
+   "palavras_por_minuto": 133.2,
+   "pausa_antes": 0.18,
+   "energia_db": -18.4
+  },
+  "fosdem25-5233:0278": {
+   "palavras_por_minuto": 143.7,
+   "pausa_antes": 0.03,
+   "energia_db": -19.7
+  },
+  "fosdem25-5233:0279": {
+   "palavras_por_minuto": 253.5,
+   "pausa_antes": 0.02,
+   "energia_db": -15.0
+  },
+  "fosdem25-5233:0280": {
+   "palavras_por_minuto": 103.8,
+   "pausa_antes": 0.02,
+   "energia_db": -24.9
+  },
+  "fosdem25-5233:0281": {
+   "palavras_por_minuto": 217.4,
+   "pausa_antes": 0.21,
+   "energia_db": -17.8
+  },
+  "fosdem25-5233:0282": {
+   "palavras_por_minuto": 240.0,
+   "pausa_antes": 0.31,
+   "energia_db": -18.2
+  },
+  "fosdem25-5233:0283": {
+   "palavras_por_minuto": 133.9,
+   "pausa_antes": 0.03,
+   "energia_db": -18.6
+  },
+  "fosdem25-5233:0284": {
+   "palavras_por_minuto": 262.5,
+   "pausa_antes": 0.57,
+   "energia_db": -16.6
+  },
+  "fosdem25-5233:0285": {
+   "palavras_por_minuto": 108.4,
+   "pausa_antes": 0.0,
+   "energia_db": -15.6
+  },
+  "fosdem25-5233:0286": {
+   "palavras_por_minuto": 87.1,
+   "pausa_antes": 0.4,
+   "energia_db": -21.2
+  },
+  "fosdem25-5233:0287": {
+   "palavras_por_minuto": 209.8,
+   "pausa_antes": 0.04,
+   "energia_db": -21.5
+  },
+  "fosdem25-5233:0288": {
+   "palavras_por_minuto": 181.0,
+   "pausa_antes": 0.39,
+   "energia_db": -17.9
+  },
+  "fosdem25-5233:0289": {
+   "palavras_por_minuto": 168.2,
+   "pausa_antes": 0.45,
+   "energia_db": -20.3
+  },
+  "fosdem25-5233:0290": {
+   "palavras_por_minuto": 172.4,
+   "pausa_antes": 0.18,
+   "energia_db": -18.1
+  },
+  "fosdem25-5233:0291": {
+   "palavras_por_minuto": 131.4,
+   "pausa_antes": 0.4,
+   "energia_db": -20.3
+  },
+  "fosdem25-5233:0292": {
+   "palavras_por_minuto": 288.5,
+   "pausa_antes": 0.12,
+   "energia_db": -15.9
+  },
+  "fosdem25-5233:0293": {
+   "palavras_por_minuto": 187.5,
+   "pausa_antes": 0.29,
+   "energia_db": -18.3
+  },
+  "fosdem25-5233:0294": {
+   "palavras_por_minuto": 139.7,
+   "pausa_antes": 0.01,
+   "energia_db": -20.4
+  },
+  "fosdem25-5233:0295": {
+   "palavras_por_minuto": 216.9,
+   "pausa_antes": 0.24,
+   "energia_db": -14.8
+  },
+  "fosdem25-5233:0296": {
+   "palavras_por_minuto": 243.2,
+   "pausa_antes": 0.38,
+   "energia_db": -16.8
+  },
+  "fosdem25-5233:0297": {
+   "palavras_por_minuto": 250.0,
+   "pausa_antes": 0.21,
+   "energia_db": -17.3
+  },
+  "fosdem25-5233:0298": {
+   "palavras_por_minuto": 253.2,
+   "pausa_antes": 0.02,
+   "energia_db": -15.7
+  },
+  "fosdem25-5233:0299": {
+   "palavras_por_minuto": 223.0,
+   "pausa_antes": 0.46,
+   "energia_db": -17.9
+  },
+  "fosdem25-5233:0300": {
+   "palavras_por_minuto": 151.1,
+   "pausa_antes": 0.01,
+   "energia_db": -19.3
+  },
+  "fosdem25-5233:0301": {
+   "palavras_por_minuto": 279.1,
+   "pausa_antes": 0.16,
+   "energia_db": -16.1
+  },
+  "fosdem25-5233:0302": {
+   "palavras_por_minuto": 247.6,
+   "pausa_antes": 0.05,
+   "energia_db": -15.7
+  },
+  "fosdem25-5233:0303": {
+   "palavras_por_minuto": 347.8,
+   "pausa_antes": 0.13,
+   "energia_db": -12.0
+  },
+  "fosdem25-5233:0304": {
+   "palavras_por_minuto": 135.7,
+   "pausa_antes": 0.13,
+   "energia_db": -18.6
+  },
+  "fosdem25-5233:0305": {
+   "palavras_por_minuto": 94.5,
+   "pausa_antes": 0.14,
+   "energia_db": -23.6
+  },
+  "fosdem25-5233:0306": {
+   "palavras_por_minuto": 146.3,
+   "pausa_antes": 0.04,
+   "energia_db": -18.7
+  },
+  "fosdem25-5233:0307": {
+   "palavras_por_minuto": 171.8,
+   "pausa_antes": 0.13,
+   "energia_db": -18.9
+  },
+  "fosdem25-5233:0308": {
+   "palavras_por_minuto": 260.9,
+   "pausa_antes": 0.21,
+   "energia_db": -13.5
+  },
+  "fosdem25-5233:0309": {
+   "palavras_por_minuto": 276.9,
+   "pausa_antes": 0.68,
+   "energia_db": -13.9
+  },
+  "fosdem25-5233:0310": {
+   "palavras_por_minuto": 171.4,
+   "pausa_antes": 0.0,
+   "energia_db": -14.1
+  },
+  "fosdem25-5233:0311": {
+   "palavras_por_minuto": 263.2,
+   "pausa_antes": 0.27,
+   "energia_db": -16.7
+  },
+  "fosdem25-5233:0312": {
+   "palavras_por_minuto": 326.4,
+   "pausa_antes": 0.08,
+   "energia_db": -16.4
+  },
+  "fosdem25-5233:0313": {
+   "palavras_por_minuto": 191.5,
+   "pausa_antes": 0.2,
+   "energia_db": -18.1
+  },
+  "fosdem25-5233:0314": {
+   "palavras_por_minuto": 204.2,
+   "pausa_antes": 0.17,
+   "energia_db": -17.5
+  },
+  "fosdem25-5233:0315": {
+   "palavras_por_minuto": 116.9,
+   "pausa_antes": 0.35,
+   "energia_db": -17.7
+  },
+  "fosdem25-5233:0316": {
+   "palavras_por_minuto": 160.9,
+   "pausa_antes": 0.0,
+   "energia_db": -18.0
+  },
+  "fosdem25-5233:0317": {
+   "palavras_por_minuto": 99.3,
+   "pausa_antes": 0.04,
+   "energia_db": -19.1
+  },
+  "fosdem25-5233:0318": {
+   "palavras_por_minuto": 181.0,
+   "pausa_antes": 1.04,
+   "energia_db": -21.0
+  },
+  "fosdem25-5233:0319": {
+   "palavras_por_minuto": 115.4,
+   "pausa_antes": 0.77,
+   "energia_db": -21.0
+  },
+  "fosdem25-5233:0320": {
+   "palavras_por_minuto": 111.6,
+   "pausa_antes": 0.54,
+   "energia_db": -18.7
+  },
+  "fosdem25-5233:0321": {
+   "palavras_por_minuto": 315.8,
+   "pausa_antes": 0.44,
+   "energia_db": -15.4
+  },
+  "fosdem25-5233:0322": {
+   "palavras_por_minuto": 222.9,
+   "pausa_antes": 0.19,
+   "energia_db": -18.0
+  },
+  "fosdem25-5233:0323": {
+   "palavras_por_minuto": 155.8,
+   "pausa_antes": 0.07,
+   "energia_db": -19.7
+  },
+  "fosdem25-5233:0324": {
+   "palavras_por_minuto": 104.3,
+   "pausa_antes": 0.06,
+   "energia_db": -20.9
+  },
+  "fosdem25-5233:0325": {
+   "palavras_por_minuto": 138.2,
+   "pausa_antes": 0.14,
+   "energia_db": -19.9
+  },
+  "fosdem25-5233:0326": {
+   "palavras_por_minuto": 253.5,
+   "pausa_antes": 0.11,
+   "energia_db": -14.6
+  },
+  "fosdem25-5233:0327": {
+   "palavras_por_minuto": 179.3,
+   "pausa_antes": 0.25,
+   "energia_db": -17.6
+  },
+  "fosdem25-5233:0328": {
+   "palavras_por_minuto": 186.9,
+   "pausa_antes": 0.12,
+   "energia_db": -17.5
+  },
+  "fosdem25-5233:0329": {
+   "palavras_por_minuto": 193.5,
+   "pausa_antes": 0.0,
+   "energia_db": -19.4
+  },
+  "fosdem25-5233:0330": {
+   "palavras_por_minuto": 158.7,
+   "pausa_antes": 0.04,
+   "energia_db": -19.2
+  },
+  "fosdem25-5233:0331": {
+   "palavras_por_minuto": 156.6,
+   "pausa_antes": 0.23,
+   "energia_db": -15.5
+  },
+  "fosdem25-5233:0332": {
+   "palavras_por_minuto": 136.7,
+   "pausa_antes": 0.38,
+   "energia_db": -19.2
+  },
+  "fosdem25-5233:0333": {
+   "palavras_por_minuto": 157.9,
+   "pausa_antes": 0.2,
+   "energia_db": -23.6
+  },
+  "fosdem25-5233:0334": {
+   "palavras_por_minuto": 279.1,
+   "pausa_antes": 0.18,
+   "energia_db": -19.4
+  },
+  "fosdem25-5233:0335": {
+   "palavras_por_minuto": 214.3,
+   "pausa_antes": 0.2,
+   "energia_db": -18.4
+  },
+  "fosdem25-5233:0336": {
+   "palavras_por_minuto": 357.8,
+   "pausa_antes": 0.7,
+   "energia_db": -19.0
+  },
+  "fosdem25-5233:0337": {
+   "palavras_por_minuto": 162.4,
+   "pausa_antes": 0.11,
+   "energia_db": -23.2
+  },
+  "fosdem25-5233:0338": {
+   "palavras_por_minuto": 127.1,
+   "pausa_antes": 0.47,
+   "energia_db": -19.3
+  },
+  "fosdem25-5233:0339": {
+   "palavras_por_minuto": 150.8,
+   "pausa_antes": 0.82,
+   "energia_db": -22.7
+  },
+  "fosdem25-5233:0340": {
+   "palavras_por_minuto": 185.6,
+   "pausa_antes": 0.31,
+   "energia_db": -20.5
+  },
+  "fosdem25-5233:0341": {
+   "palavras_por_minuto": 142.5,
+   "pausa_antes": 0.53,
+   "energia_db": -21.4
+  },
+  "fosdem25-5233:0342": {
+   "palavras_por_minuto": 218.4,
+   "pausa_antes": 0.59,
+   "energia_db": -19.3
+  },
+  "fosdem25-5233:0343": {
+   "palavras_por_minuto": 148.1,
+   "pausa_antes": 0.44,
+   "energia_db": -24.1
+  },
+  "fosdem25-5233:0344": {
+   "palavras_por_minuto": 254.2,
+   "pausa_antes": 0.91,
+   "energia_db": -21.4
+  },
+  "fosdem25-5233:0345": {
+   "palavras_por_minuto": 285.7,
+   "pausa_antes": 0.33,
+   "energia_db": -17.9
+  },
+  "fosdem25-5233:0346": {
+   "palavras_por_minuto": 105.5,
+   "pausa_antes": 0.46,
+   "energia_db": -23.8
+  },
+  "fosdem25-5233:0347": {
+   "palavras_por_minuto": 288.5,
+   "pausa_antes": 0.7,
+   "energia_db": -18.2
+  },
+  "fosdem25-5233:0348": {
+   "palavras_por_minuto": 224.1,
+   "pausa_antes": 0.39,
+   "energia_db": -23.4
+  },
+  "fosdem25-5233:0349": {
+   "palavras_por_minuto": 182.9,
+   "pausa_antes": 0.0,
+   "energia_db": -25.7
+  },
+  "fosdem25-5233:0350": {
+   "palavras_por_minuto": 200.8,
+   "pausa_antes": 0.07,
+   "energia_db": -24.8
+  },
+  "fosdem25-5233:0351": {
+   "palavras_por_minuto": 319.1,
+   "pausa_antes": 0.05,
+   "energia_db": -21.7
+  },
+  "fosdem25-5233:0352": {
+   "palavras_por_minuto": 152.5,
+   "pausa_antes": 0.0,
+   "energia_db": -23.3
+  },
+  "fosdem25-5233:0353": {
+   "palavras_por_minuto": 204.2,
+   "pausa_antes": 0.37,
+   "energia_db": -20.2
+  },
+  "fosdem25-5233:0354": {
+   "palavras_por_minuto": 94.2,
+   "pausa_antes": 0.0,
+   "energia_db": -26.1
+  },
+  "fosdem25-5233:0355": {
+   "palavras_por_minuto": 157.9,
+   "pausa_antes": 0.93,
+   "energia_db": -21.4
+  },
+  "fosdem25-5233:0356": {
+   "palavras_por_minuto": 238.6,
+   "pausa_antes": 0.04,
+   "energia_db": -25.2
+  },
+  "fosdem25-5233:0357": {
+   "palavras_por_minuto": 139.1,
+   "pausa_antes": 0.96,
+   "energia_db": -26.8
+  },
+  "fosdem25-5233:0358": {
+   "palavras_por_minuto": 220.2,
+   "pausa_antes": 0.43,
+   "energia_db": -25.0
+  },
+  "fosdem25-5233:0359": {
+   "palavras_por_minuto": 225.0,
+   "pausa_antes": 0.09,
+   "energia_db": -25.6
+  },
+  "fosdem25-5233:0360": {
+   "palavras_por_minuto": 184.6,
+   "pausa_antes": 0.63,
+   "energia_db": -24.3
+  },
+  "fosdem25-5233:0361": {
+   "palavras_por_minuto": 224.0,
+   "pausa_antes": 1.22,
+   "energia_db": -27.0
+  },
+  "fosdem25-5233:0362": {
+   "palavras_por_minuto": 144.6,
+   "pausa_antes": 0.42,
+   "energia_db": -25.3
+  },
+  "fosdem25-5233:0363": {
+   "palavras_por_minuto": 244.2,
+   "pausa_antes": 0.09,
+   "energia_db": -27.1
+  },
+  "fosdem25-5233:0364": {
+   "palavras_por_minuto": 257.1,
+   "pausa_antes": 0.32,
+   "energia_db": -25.0
+  },
+  "fosdem25-5233:0365": {
+   "palavras_por_minuto": 153.4,
+   "pausa_antes": 0.45,
+   "energia_db": -25.8
+  },
+  "fosdem25-5233:0366": {
+   "palavras_por_minuto": 140.2,
+   "pausa_antes": 0.0,
+   "energia_db": -31.4
+  },
+  "fosdem25-5233:0367": {
+   "palavras_por_minuto": 240.7,
+   "pausa_antes": 0.94,
+   "energia_db": -24.8
+  },
+  "fosdem25-5233:0368": {
+   "palavras_por_minuto": 186.1,
+   "pausa_antes": 0.45,
+   "energia_db": -24.7
+  },
+  "fosdem25-5233:0369": {
+   "palavras_por_minuto": 227.3,
+   "pausa_antes": 0.51,
+   "energia_db": -26.9
+  },
+  "fosdem25-5233:0370": {
+   "palavras_por_minuto": 230.8,
+   "pausa_antes": 0.12,
+   "energia_db": -22.0
+  },
+  "fosdem25-5233:0371": {
+   "palavras_por_minuto": 206.9,
+   "pausa_antes": 0.0,
+   "energia_db": -27.7
+  },
+  "fosdem25-5233:0372": {
+   "palavras_por_minuto": 163.0,
+   "pausa_antes": 1.88,
+   "energia_db": -28.7
+  },
+  "fosdem25-5233:0373": {
+   "palavras_por_minuto": 187.5,
+   "pausa_antes": 0.42,
+   "energia_db": -24.3
+  },
+  "fosdem25-5233:0374": {
+   "palavras_por_minuto": 253.0,
+   "pausa_antes": 0.17,
+   "energia_db": -27.5
+  },
+  "fosdem25-5233:0375": {
+   "palavras_por_minuto": 107.1,
+   "pausa_antes": 0.55,
+   "energia_db": -26.2
+  },
+  "fosdem25-5233:0376": {
+   "palavras_por_minuto": 232.8,
+   "pausa_antes": 0.0,
+   "energia_db": -29.5
+  },
+  "fosdem25-5233:0377": {
+   "palavras_por_minuto": 170.5,
+   "pausa_antes": 0.05,
+   "energia_db": -27.3
+  },
+  "fosdem25-5233:0378": {
+   "palavras_por_minuto": 195.0,
+   "pausa_antes": 0.1,
+   "energia_db": -25.9
+  },
+  "fosdem25-5233:0379": {
+   "palavras_por_minuto": 159.8,
+   "pausa_antes": 0.9,
+   "energia_db": -24.6
+  },
+  "fosdem25-5233:0380": {
+   "palavras_por_minuto": 169.4,
+   "pausa_antes": 0.76,
+   "energia_db": -20.6
+  },
+  "fosdem25-5233:0381": {
+   "palavras_por_minuto": 216.0,
+   "pausa_antes": 0.08,
+   "energia_db": -23.8
+  },
+  "fosdem25-5233:0382": {
+   "palavras_por_minuto": 115.4,
+   "pausa_antes": 1.07,
+   "energia_db": -24.7
+  },
+  "fosdem25-5233:0383": {
+   "palavras_por_minuto": null,
+   "pausa_antes": 0.56,
+   "energia_db": -33.1
+  },
+  "fosdem25-5233:0384": {
+   "palavras_por_minuto": 202.2,
+   "pausa_antes": 0.44,
+   "energia_db": -26.1
+  },
+  "fosdem25-5233:0385": {
+   "palavras_por_minuto": 223.1,
+   "pausa_antes": 0.53,
+   "energia_db": -24.6
+  },
+  "fosdem25-5233:0386": {
+   "palavras_por_minuto": 240.0,
+   "pausa_antes": 0.37,
+   "energia_db": -24.8
+  },
+  "fosdem25-5233:0387": {
+   "palavras_por_minuto": 397.1,
+   "pausa_antes": 0.13,
+   "energia_db": -24.4
+  },
+  "fosdem25-5233:0388": {
+   "palavras_por_minuto": 275.0,
+   "pausa_antes": 0.47,
+   "energia_db": -25.4
+  },
+  "fosdem25-6001:0000": {
+   "palavras_por_minuto": 75.0,
+   "pausa_antes": null,
+   "energia_db": -84.4
+  },
+  "fosdem25-6001:0001": {
+   "palavras_por_minuto": 263.7,
+   "pausa_antes": 0.04,
+   "energia_db": -24.3
+  },
+  "fosdem25-6001:0002": {
+   "palavras_por_minuto": null,
+   "pausa_antes": 0.0,
+   "energia_db": -22.7
+  },
+  "fosdem25-6001:0003": {
+   "palavras_por_minuto": 139.5,
+   "pausa_antes": 0.19,
+   "energia_db": -31.5
+  },
+  "fosdem25-6001:0004": {
+   "palavras_por_minuto": null,
+   "pausa_antes": 0.11,
+   "energia_db": -7.6
+  },
+  "fosdem25-6001:0005": {
+   "palavras_por_minuto": 171.4,
+   "pausa_antes": 0.16,
+   "energia_db": -7.1
+  },
+  "fosdem25-6001:0006": {
+   "palavras_por_minuto": 363.6,
+   "pausa_antes": 0.36,
+   "energia_db": -16.6
+  },
+  "fosdem25-6001:0007": {
+   "palavras_por_minuto": 173.1,
+   "pausa_antes": 0.1,
+   "energia_db": -25.0
+  },
+  "fosdem25-6001:0008": {
+   "palavras_por_minuto": 139.5,
+   "pausa_antes": 0.0,
+   "energia_db": -12.3
+  },
+  "fosdem25-6001:0009": {
+   "palavras_por_minuto": 178.3,
+   "pausa_antes": 0.09,
+   "energia_db": -12.8
+  },
+  "fosdem25-6001:0010": {
+   "palavras_por_minuto": 146.3,
+   "pausa_antes": 0.18,
+   "energia_db": -17.8
+  },
+  "fosdem25-6001:0011": {
+   "palavras_por_minuto": 326.1,
+   "pausa_antes": 0.72,
+   "energia_db": -9.3
+  },
+  "fosdem25-6001:0012": {
+   "palavras_por_minuto": 126.1,
+   "pausa_antes": 0.01,
+   "energia_db": -14.4
+  },
+  "fosdem25-6001:0013": {
+   "palavras_por_minuto": 185.2,
+   "pausa_antes": 0.07,
+   "energia_db": -14.1
+  },
+  "fosdem25-6001:0014": {
+   "palavras_por_minuto": 157.9,
+   "pausa_antes": 0.34,
+   "energia_db": -10.9
+  },
+  "fosdem25-6001:0015": {
+   "palavras_por_minuto": 177.8,
+   "pausa_antes": 0.03,
+   "energia_db": -15.9
+  },
+  "fosdem25-6001:0016": {
+   "palavras_por_minuto": 158.4,
+   "pausa_antes": 0.0,
+   "energia_db": -19.5
+  },
+  "fosdem25-6001:0017": {
+   "palavras_por_minuto": 140.6,
+   "pausa_antes": 0.06,
+   "energia_db": -16.4
+  },
+  "fosdem25-6001:0018": {
+   "palavras_por_minuto": 128.3,
+   "pausa_antes": 0.04,
+   "energia_db": -19.7
+  },
+  "fosdem25-6001:0019": {
+   "palavras_por_minuto": 200.0,
+   "pausa_antes": 0.43,
+   "energia_db": -19.5
+  },
+  "fosdem25-6001:0020": {
+   "palavras_por_minuto": 170.6,
+   "pausa_antes": 0.33,
+   "energia_db": -15.9
+  },
+  "fosdem25-6001:0021": {
+   "palavras_por_minuto": 246.3,
+   "pausa_antes": 0.88,
+   "energia_db": -14.0
+  },
+  "fosdem25-6001:0022": {
+   "palavras_por_minuto": 116.4,
+   "pausa_antes": 0.28,
+   "energia_db": -20.6
+  },
+  "fosdem25-6001:0023": {
+   "palavras_por_minuto": 129.6,
+   "pausa_antes": 0.0,
+   "energia_db": -17.2
+  },
+  "fosdem25-6001:0024": {
+   "palavras_por_minuto": 146.9,
+   "pausa_antes": 0.73,
+   "energia_db": -23.4
+  },
+  "fosdem25-6001:0025": {
+   "palavras_por_minuto": 238.1,
+   "pausa_antes": 1.35,
+   "energia_db": -11.8
+  },
+  "fosdem25-6001:0026": {
+   "palavras_por_minuto": 178.6,
+   "pausa_antes": 0.0,
+   "energia_db": -17.2
+  },
+  "fosdem25-6001:0027": {
+   "palavras_por_minuto": 240.0,
+   "pausa_antes": 0.97,
+   "energia_db": -10.8
+  },
+  "fosdem25-6001:0028": {
+   "palavras_por_minuto": 183.2,
+   "pausa_antes": 0.01,
+   "energia_db": -16.5
+  },
+  "fosdem25-6001:0029": {
+   "palavras_por_minuto": 129.6,
+   "pausa_antes": 0.01,
+   "energia_db": -18.2
+  },
+  "fosdem25-6001:0030": {
+   "palavras_por_minuto": 132.9,
+   "pausa_antes": 0.0,
+   "energia_db": -22.4
+  },
+  "fosdem25-6001:0031": {
+   "palavras_por_minuto": 182.6,
+   "pausa_antes": 0.39,
+   "energia_db": -14.4
+  },
+  "fosdem25-6001:0032": {
+   "palavras_por_minuto": 201.2,
+   "pausa_antes": 0.35,
+   "energia_db": -17.5
+  },
+  "fosdem25-6001:0033": {
+   "palavras_por_minuto": 247.3,
+   "pausa_antes": 0.25,
+   "energia_db": -14.0
+  },
+  "fosdem25-6001:0034": {
+   "palavras_por_minuto": 187.5,
+   "pausa_antes": 0.0,
+   "energia_db": -17.3
+  },
+  "fosdem25-6001:0035": {
+   "palavras_por_minuto": 115.7,
+   "pausa_antes": 0.02,
+   "energia_db": -25.6
+  },
+  "fosdem25-6001:0036": {
+   "palavras_por_minuto": 131.6,
+   "pausa_antes": 0.05,
+   "energia_db": -19.5
+  },
+  "fosdem25-6001:0037": {
+   "palavras_por_minuto": 152.9,
+   "pausa_antes": 0.4,
+   "energia_db": -17.7
+  },
+  "fosdem25-6001:0038": {
+   "palavras_por_minuto": 115.4,
+   "pausa_antes": 0.12,
+   "energia_db": -15.6
+  },
+  "fosdem25-6001:0039": {
+   "palavras_por_minuto": 133.2,
+   "pausa_antes": 0.13,
+   "energia_db": -17.2
+  },
+  "fosdem25-6001:0040": {
+   "palavras_por_minuto": 152.5,
+   "pausa_antes": 0.0,
+   "energia_db": -20.7
+  },
+  "fosdem25-6001:0041": {
+   "palavras_por_minuto": 196.3,
+   "pausa_antes": 0.14,
+   "energia_db": -17.1
+  },
+  "fosdem25-6001:0042": {
+   "palavras_por_minuto": 167.6,
+   "pausa_antes": 0.15,
+   "energia_db": -18.2
+  },
+  "fosdem25-6001:0043": {
+   "palavras_por_minuto": 165.4,
+   "pausa_antes": 0.33,
+   "energia_db": -21.4
+  },
+  "fosdem25-6001:0044": {
+   "palavras_por_minuto": 172.8,
+   "pausa_antes": 0.6,
+   "energia_db": -13.0
+  },
+  "fosdem25-6001:0045": {
+   "palavras_por_minuto": 198.1,
+   "pausa_antes": 0.11,
+   "energia_db": -15.0
+  },
+  "fosdem25-6001:0046": {
+   "palavras_por_minuto": 150.7,
+   "pausa_antes": 0.7,
+   "energia_db": -18.1
+  },
+  "fosdem25-6001:0047": {
+   "palavras_por_minuto": 233.8,
+   "pausa_antes": 0.37,
+   "energia_db": -18.3
+  },
+  "fosdem25-6001:0048": {
+   "palavras_por_minuto": 173.3,
+   "pausa_antes": 1.2,
+   "energia_db": -13.4
+  },
+  "fosdem25-6001:0049": {
+   "palavras_por_minuto": 166.0,
+   "pausa_antes": 0.09,
+   "energia_db": -15.2
+  },
+  "fosdem25-6001:0050": {
+   "palavras_por_minuto": 122.4,
+   "pausa_antes": 0.15,
+   "energia_db": -17.6
+  },
+  "fosdem25-6001:0051": {
+   "palavras_por_minuto": 174.0,
+   "pausa_antes": 0.82,
+   "energia_db": -19.4
+  },
+  "fosdem25-6001:0052": {
+   "palavras_por_minuto": 189.0,
+   "pausa_antes": 0.66,
+   "energia_db": -15.6
+  },
+  "fosdem25-6001:0053": {
+   "palavras_por_minuto": 163.0,
+   "pausa_antes": 0.16,
+   "energia_db": -16.4
+  },
+  "fosdem25-6001:0054": {
+   "palavras_por_minuto": 101.8,
+   "pausa_antes": 0.63,
+   "energia_db": -19.9
+  },
+  "fosdem25-6001:0055": {
+   "palavras_por_minuto": 170.3,
+   "pausa_antes": 0.03,
+   "energia_db": -19.2
+  },
+  "fosdem25-6001:0056": {
+   "palavras_por_minuto": 87.2,
+   "pausa_antes": 0.0,
+   "energia_db": -21.1
+  },
+  "fosdem25-6001:0057": {
+   "palavras_por_minuto": 145.7,
+   "pausa_antes": 0.0,
+   "energia_db": -21.5
+  },
+  "fosdem25-6001:0058": {
+   "palavras_por_minuto": 222.2,
+   "pausa_antes": 0.56,
+   "energia_db": -16.2
+  },
+  "fosdem25-6001:0059": {
+   "palavras_por_minuto": 131.8,
+   "pausa_antes": 0.58,
+   "energia_db": -14.3
+  },
+  "fosdem25-6001:0060": {
+   "palavras_por_minuto": 226.0,
+   "pausa_antes": 0.46,
+   "energia_db": -19.7
+  },
+  "fosdem25-6001:0061": {
+   "palavras_por_minuto": 209.1,
+   "pausa_antes": 1.08,
+   "energia_db": -14.4
+  },
+  "fosdem25-6001:0062": {
+   "palavras_por_minuto": 160.8,
+   "pausa_antes": 0.71,
+   "energia_db": -18.6
+  },
+  "fosdem25-6001:0063": {
+   "palavras_por_minuto": 175.8,
+   "pausa_antes": 0.0,
+   "energia_db": -20.1
+  },
+  "fosdem25-6001:0064": {
+   "palavras_por_minuto": 125.7,
+   "pausa_antes": 0.29,
+   "energia_db": -20.2
+  },
+  "fosdem25-6001:0065": {
+   "palavras_por_minuto": 285.7,
+   "pausa_antes": 0.51,
+   "energia_db": -17.9
+  },
+  "fosdem25-6001:0066": {
+   "palavras_por_minuto": 103.4,
+   "pausa_antes": 0.6,
+   "energia_db": -18.9
+  },
+  "fosdem25-6001:0067": {
+   "palavras_por_minuto": 167.9,
+   "pausa_antes": 1.16,
+   "energia_db": -14.7
+  },
+  "fosdem25-6001:0068": {
+   "palavras_por_minuto": 197.0,
+   "pausa_antes": 0.35,
+   "energia_db": -14.5
+  },
+  "fosdem25-6001:0069": {
+   "palavras_por_minuto": 152.5,
+   "pausa_antes": 0.16,
+   "energia_db": -19.4
+  },
+  "fosdem25-6001:0070": {
+   "palavras_por_minuto": 156.1,
+   "pausa_antes": 0.37,
+   "energia_db": -19.0
+  },
+  "fosdem25-6001:0071": {
+   "palavras_por_minuto": 194.9,
+   "pausa_antes": 0.0,
+   "energia_db": -20.9
+  },
+  "fosdem25-6001:0072": {
+   "palavras_por_minuto": 150.0,
+   "pausa_antes": 0.2,
+   "energia_db": -14.1
+  },
+  "fosdem25-6001:0073": {
+   "palavras_por_minuto": 130.8,
+   "pausa_antes": 0.58,
+   "energia_db": -19.9
+  },
+  "fosdem25-6001:0074": {
+   "palavras_por_minuto": 171.1,
+   "pausa_antes": 0.0,
+   "energia_db": -17.6
+  },
+  "fosdem25-6001:0075": {
+   "palavras_por_minuto": 118.3,
+   "pausa_antes": 1.26,
+   "energia_db": -17.8
+  },
+  "fosdem25-6001:0076": {
+   "palavras_por_minuto": 220.9,
+   "pausa_antes": 1.3,
+   "energia_db": -19.4
+  },
+  "fosdem25-6001:0077": {
+   "palavras_por_minuto": 283.0,
+   "pausa_antes": 0.24,
+   "energia_db": -27.1
+  },
+  "fosdem25-6001:0078": {
+   "palavras_por_minuto": 272.7,
+   "pausa_antes": 0.04,
+   "energia_db": -16.4
+  },
+  "fosdem25-6001:0079": {
+   "palavras_por_minuto": 169.0,
+   "pausa_antes": 0.66,
+   "energia_db": -15.1
+  },
+  "fosdem25-6001:0080": {
+   "palavras_por_minuto": 281.2,
+   "pausa_antes": 0.52,
+   "energia_db": -17.3
+  },
+  "fosdem25-6001:0081": {
+   "palavras_por_minuto": 236.2,
+   "pausa_antes": 0.38,
+   "energia_db": -10.8
+  },
+  "fosdem25-6001:0082": {
+   "palavras_por_minuto": 140.3,
+   "pausa_antes": 0.0,
+   "energia_db": -19.7
+  },
+  "fosdem25-6001:0083": {
+   "palavras_por_minuto": 256.7,
+   "pausa_antes": 0.61,
+   "energia_db": -11.8
+  },
+  "fosdem25-6001:0084": {
+   "palavras_por_minuto": 184.3,
+   "pausa_antes": 0.2,
+   "energia_db": -18.5
+  },
+  "fosdem25-6001:0085": {
+   "palavras_por_minuto": 176.5,
+   "pausa_antes": 0.29,
+   "energia_db": -16.7
+  },
+  "fosdem25-6001:0086": {
+   "palavras_por_minuto": 132.2,
+   "pausa_antes": 0.86,
+   "energia_db": -12.4
+  },
+  "fosdem25-6001:0087": {
+   "palavras_por_minuto": 195.7,
+   "pausa_antes": 0.15,
+   "energia_db": -17.2
+  },
+  "fosdem25-6001:0088": {
+   "palavras_por_minuto": 166.1,
+   "pausa_antes": 0.73,
+   "energia_db": -20.4
+  },
+  "fosdem25-6001:0089": {
+   "palavras_por_minuto": 96.8,
+   "pausa_antes": 0.71,
+   "energia_db": -17.7
+  },
+  "fosdem25-6001:0090": {
+   "palavras_por_minuto": 236.8,
+   "pausa_antes": 0.0,
+   "energia_db": -18.5
+  },
+  "fosdem25-6001:0091": {
+   "palavras_por_minuto": 138.9,
+   "pausa_antes": 0.68,
+   "energia_db": -18.7
+  },
+  "fosdem25-6001:0092": {
+   "palavras_por_minuto": 118.2,
+   "pausa_antes": 0.87,
+   "energia_db": -17.0
+  },
+  "fosdem25-6001:0093": {
+   "palavras_por_minuto": 121.4,
+   "pausa_antes": 0.24,
+   "energia_db": -16.5
+  },
+  "fosdem25-6001:0094": {
+   "palavras_por_minuto": 136.6,
+   "pausa_antes": 0.56,
+   "energia_db": -18.0
+  },
+  "fosdem25-6001:0095": {
+   "palavras_por_minuto": 154.2,
+   "pausa_antes": 0.0,
+   "energia_db": -16.4
+  },
+  "fosdem25-6001:0096": {
+   "palavras_por_minuto": 157.5,
+   "pausa_antes": 0.87,
+   "energia_db": -18.5
+  },
+  "fosdem25-6001:0097": {
+   "palavras_por_minuto": 150.5,
+   "pausa_antes": 0.85,
+   "energia_db": -18.8
+  },
+  "fosdem25-6001:0098": {
+   "palavras_por_minuto": 194.6,
+   "pausa_antes": 0.0,
+   "energia_db": -18.4
+  },
+  "fosdem25-6001:0099": {
+   "palavras_por_minuto": 126.6,
+   "pausa_antes": 1.89,
+   "energia_db": -17.3
+  },
+  "fosdem25-6001:0100": {
+   "palavras_por_minuto": 184.1,
+   "pausa_antes": 0.28,
+   "energia_db": -20.6
+  },
+  "fosdem25-6001:0101": {
+   "palavras_por_minuto": 212.7,
+   "pausa_antes": 0.38,
+   "energia_db": -13.7
+  },
+  "fosdem25-6001:0102": {
+   "palavras_por_minuto": 122.8,
+   "pausa_antes": 0.13,
+   "energia_db": -18.0
+  },
+  "fosdem25-6001:0103": {
+   "palavras_por_minuto": 225.2,
+   "pausa_antes": 0.72,
+   "energia_db": -19.8
+  },
+  "fosdem25-6001:0104": {
+   "palavras_por_minuto": 146.2,
+   "pausa_antes": 0.11,
+   "energia_db": -18.9
+  },
+  "fosdem25-6001:0105": {
+   "palavras_por_minuto": 197.4,
+   "pausa_antes": 1.57,
+   "energia_db": -19.9
+  },
+  "fosdem25-6001:0106": {
+   "palavras_por_minuto": 123.7,
+   "pausa_antes": 0.0,
+   "energia_db": -18.2
+  },
+  "fosdem25-6001:0107": {
+   "palavras_por_minuto": 172.2,
+   "pausa_antes": 0.17,
+   "energia_db": -15.2
+  },
+  "fosdem25-6001:0108": {
+   "palavras_por_minuto": 183.0,
+   "pausa_antes": 0.96,
+   "energia_db": -19.6
+  },
+  "fosdem25-6001:0109": {
+   "palavras_por_minuto": 128.7,
+   "pausa_antes": 1.42,
+   "energia_db": -20.6
+  },
+  "fosdem25-6001:0110": {
+   "palavras_por_minuto": 137.8,
+   "pausa_antes": 0.67,
+   "energia_db": -20.2
+  },
+  "fosdem25-6001:0111": {
+   "palavras_por_minuto": 107.7,
+   "pausa_antes": 0.26,
+   "energia_db": -18.3
+  },
+  "fosdem25-6001:0112": {
+   "palavras_por_minuto": 96.9,
+   "pausa_antes": 0.73,
+   "energia_db": -23.1
+  },
+  "fosdem25-6001:0113": {
+   "palavras_por_minuto": 131.1,
+   "pausa_antes": 0.41,
+   "energia_db": -23.2
+  },
+  "fosdem25-6001:0114": {
+   "palavras_por_minuto": 146.3,
+   "pausa_antes": 0.59,
+   "energia_db": -20.6
+  },
+  "fosdem25-6001:0115": {
+   "palavras_por_minuto": 109.7,
+   "pausa_antes": 0.14,
+   "energia_db": -22.4
+  },
+  "fosdem25-6001:0116": {
+   "palavras_por_minuto": 131.7,
+   "pausa_antes": 0.8,
+   "energia_db": -18.2
+  },
+  "fosdem25-6001:0117": {
+   "palavras_por_minuto": 235.8,
+   "pausa_antes": 0.0,
+   "energia_db": -15.8
+  },
+  "fosdem25-6001:0118": {
+   "palavras_por_minuto": 171.3,
+   "pausa_antes": 0.24,
+   "energia_db": -21.0
+  },
+  "fosdem25-6001:0119": {
+   "palavras_por_minuto": 143.2,
+   "pausa_antes": 0.21,
+   "energia_db": -19.1
+  },
+  "fosdem25-6001:0120": {
+   "palavras_por_minuto": 136.8,
+   "pausa_antes": 0.06,
+   "energia_db": -18.5
+  },
+  "fosdem25-6001:0121": {
+   "palavras_por_minuto": 182.9,
+   "pausa_antes": 0.0,
+   "energia_db": -13.8
+  },
+  "fosdem25-6001:0122": {
+   "palavras_por_minuto": 155.0,
+   "pausa_antes": 0.03,
+   "energia_db": -19.5
+  },
+  "fosdem25-6001:0123": {
+   "palavras_por_minuto": 167.2,
+   "pausa_antes": 0.62,
+   "energia_db": -17.2
+  },
+  "fosdem25-6001:0124": {
+   "palavras_por_minuto": 156.0,
+   "pausa_antes": 0.08,
+   "energia_db": -19.7
+  },
+  "fosdem25-6001:0125": {
+   "palavras_por_minuto": 155.6,
+   "pausa_antes": 0.12,
+   "energia_db": -19.7
+  },
+  "fosdem25-6001:0126": {
+   "palavras_por_minuto": 155.7,
+   "pausa_antes": 0.2,
+   "energia_db": -18.8
+  },
+  "fosdem25-6001:0127": {
+   "palavras_por_minuto": 151.2,
+   "pausa_antes": 0.0,
+   "energia_db": -19.1
+  },
+  "fosdem25-6001:0128": {
+   "palavras_por_minuto": 144.5,
+   "pausa_antes": 0.58,
+   "energia_db": -17.7
+  },
+  "fosdem25-6001:0129": {
+   "palavras_por_minuto": 139.1,
+   "pausa_antes": 0.03,
+   "energia_db": -18.9
+  },
+  "fosdem25-6001:0130": {
+   "palavras_por_minuto": 174.2,
+   "pausa_antes": 0.8,
+   "energia_db": -15.6
+  },
+  "fosdem25-6001:0131": {
+   "palavras_por_minuto": 190.4,
+   "pausa_antes": 0.26,
+   "energia_db": -14.8
+  },
+  "fosdem25-6001:0132": {
+   "palavras_por_minuto": 151.5,
+   "pausa_antes": 0.0,
+   "energia_db": -19.0
+  },
+  "fosdem25-6001:0133": {
+   "palavras_por_minuto": 161.3,
+   "pausa_antes": 1.2,
+   "energia_db": -19.9
+  },
+  "fosdem25-6001:0134": {
+   "palavras_por_minuto": 133.9,
+   "pausa_antes": 0.01,
+   "energia_db": -18.4
+  },
+  "fosdem25-6001:0135": {
+   "palavras_por_minuto": 153.0,
+   "pausa_antes": 0.24,
+   "energia_db": -20.6
+  },
+  "fosdem25-6001:0136": {
+   "palavras_por_minuto": 126.8,
+   "pausa_antes": 0.62,
+   "energia_db": -18.1
+  },
+  "fosdem25-6001:0137": {
+   "palavras_por_minuto": 132.4,
+   "pausa_antes": 0.0,
+   "energia_db": -17.7
+  },
+  "fosdem25-6001:0138": {
+   "palavras_por_minuto": 178.8,
+   "pausa_antes": 0.69,
+   "energia_db": -16.3
+  },
+  "fosdem25-6001:0139": {
+   "palavras_por_minuto": 136.2,
+   "pausa_antes": 0.0,
+   "energia_db": -21.6
+  },
+  "fosdem25-6001:0140": {
+   "palavras_por_minuto": 121.3,
+   "pausa_antes": 1.55,
+   "energia_db": -15.4
+  },
+  "fosdem25-6001:0141": {
+   "palavras_por_minuto": 150.7,
+   "pausa_antes": 0.2,
+   "energia_db": -15.0
+  },
+  "fosdem25-6001:0142": {
+   "palavras_por_minuto": 159.2,
+   "pausa_antes": 0.16,
+   "energia_db": -15.3
+  },
+  "fosdem25-6001:0143": {
+   "palavras_por_minuto": 228.6,
+   "pausa_antes": 0.98,
+   "energia_db": -16.0
+  },
+  "fosdem25-6001:0144": {
+   "palavras_por_minuto": 174.0,
+   "pausa_antes": 0.34,
+   "energia_db": -18.0
+  },
+  "fosdem25-6001:0145": {
+   "palavras_por_minuto": 205.8,
+   "pausa_antes": 0.23,
+   "energia_db": -12.7
+  },
+  "fosdem25-6001:0146": {
+   "palavras_por_minuto": 196.0,
+   "pausa_antes": 0.28,
+   "energia_db": -14.2
+  },
+  "fosdem25-6001:0147": {
+   "palavras_por_minuto": 348.8,
+   "pausa_antes": 0.26,
+   "energia_db": -17.2
+  },
+  "fosdem25-5810:0000": {
+   "palavras_por_minuto": 155.8,
+   "pausa_antes": null,
+   "energia_db": -15.3
+  },
+  "fosdem25-5810:0001": {
+   "palavras_por_minuto": 192.8,
+   "pausa_antes": 0.18,
+   "energia_db": -16.7
+  },
+  "fosdem25-5810:0002": {
+   "palavras_por_minuto": 280.7,
+   "pausa_antes": 0.04,
+   "energia_db": -9.5
+  },
+  "fosdem25-5810:0003": {
+   "palavras_por_minuto": 184.8,
+   "pausa_antes": 0.01,
+   "energia_db": -17.9
+  },
+  "fosdem25-5810:0004": {
+   "palavras_por_minuto": 164.1,
+   "pausa_antes": 0.09,
+   "energia_db": -17.0
+  },
+  "fosdem25-5810:0005": {
+   "palavras_por_minuto": 180.5,
+   "pausa_antes": 0.02,
+   "energia_db": -17.5
+  },
+  "fosdem25-5810:0006": {
+   "palavras_por_minuto": 153.2,
+   "pausa_antes": 0.0,
+   "energia_db": -14.0
+  },
+  "fosdem25-5810:0007": {
+   "palavras_por_minuto": 181.8,
+   "pausa_antes": 0.0,
+   "energia_db": -17.8
+  },
+  "fosdem25-5810:0008": {
+   "palavras_por_minuto": 186.8,
+   "pausa_antes": 0.4,
+   "energia_db": -16.2
+  },
+  "fosdem25-5810:0009": {
+   "palavras_por_minuto": 228.6,
+   "pausa_antes": 0.08,
+   "energia_db": -12.8
+  },
+  "fosdem25-5810:0010": {
+   "palavras_por_minuto": 197.1,
+   "pausa_antes": 0.0,
+   "energia_db": -15.0
+  },
+  "fosdem25-5810:0011": {
+   "palavras_por_minuto": 284.9,
+   "pausa_antes": 0.1,
+   "energia_db": -15.3
+  },
+  "fosdem25-5810:0012": {
+   "palavras_por_minuto": 204.1,
+   "pausa_antes": 0.02,
+   "energia_db": -16.2
+  },
+  "fosdem25-5810:0013": {
+   "palavras_por_minuto": 209.0,
+   "pausa_antes": 0.07,
+   "energia_db": -14.9
+  },
+  "fosdem25-5810:0014": {
+   "palavras_por_minuto": 157.0,
+   "pausa_antes": 0.06,
+   "energia_db": -20.2
+  },
+  "fosdem25-5810:0015": {
+   "palavras_por_minuto": 192.3,
+   "pausa_antes": 0.23,
+   "energia_db": -18.3
+  },
+  "fosdem25-5810:0016": {
+   "palavras_por_minuto": 227.3,
+   "pausa_antes": 0.37,
+   "energia_db": -15.9
+  },
+  "fosdem25-5810:0017": {
+   "palavras_por_minuto": 204.2,
+   "pausa_antes": 0.02,
+   "energia_db": -15.1
+  },
+  "fosdem25-5810:0018": {
+   "palavras_por_minuto": 206.1,
+   "pausa_antes": 0.0,
+   "energia_db": -17.4
+  },
+  "fosdem25-5810:0019": {
+   "palavras_por_minuto": 187.5,
+   "pausa_antes": 0.51,
+   "energia_db": -14.2
+  },
+  "fosdem25-5810:0020": {
+   "palavras_por_minuto": 201.0,
+   "pausa_antes": 0.13,
+   "energia_db": -17.5
+  },
+  "fosdem25-5810:0021": {
+   "palavras_por_minuto": 233.5,
+   "pausa_antes": 0.51,
+   "energia_db": -17.0
+  },
+  "fosdem25-5810:0022": {
+   "palavras_por_minuto": 175.4,
+   "pausa_antes": 0.27,
+   "energia_db": -17.8
+  },
+  "fosdem25-5810:0023": {
+   "palavras_por_minuto": 210.0,
+   "pausa_antes": 0.31,
+   "energia_db": -16.5
+  },
+  "fosdem25-5810:0024": {
+   "palavras_por_minuto": 170.7,
+   "pausa_antes": 0.04,
+   "energia_db": -15.3
+  },
+  "fosdem25-5810:0025": {
+   "palavras_por_minuto": 237.3,
+   "pausa_antes": 0.12,
+   "energia_db": -13.8
+  },
+  "fosdem25-5810:0026": {
+   "palavras_por_minuto": 124.2,
+   "pausa_antes": 0.31,
+   "energia_db": -19.6
+  },
+  "fosdem25-5810:0027": {
+   "palavras_por_minuto": 115.1,
+   "pausa_antes": 0.03,
+   "energia_db": -17.9
+  },
+  "fosdem25-5810:0028": {
+   "palavras_por_minuto": 267.3,
+   "pausa_antes": 0.58,
+   "energia_db": -18.0
+  },
+  "fosdem25-5810:0029": {
+   "palavras_por_minuto": 166.1,
+   "pausa_antes": 0.0,
+   "energia_db": -17.3
+  },
+  "fosdem25-5810:0030": {
+   "palavras_por_minuto": 105.3,
+   "pausa_antes": 0.0,
+   "energia_db": -21.5
+  },
+  "fosdem25-5810:0031": {
+   "palavras_por_minuto": 208.3,
+   "pausa_antes": 0.07,
+   "energia_db": -14.9
+  },
+  "fosdem25-5810:0032": {
+   "palavras_por_minuto": 310.3,
+   "pausa_antes": 0.01,
+   "energia_db": -17.8
+  },
+  "fosdem25-5810:0033": {
+   "palavras_por_minuto": 266.0,
+   "pausa_antes": 0.11,
+   "energia_db": -16.7
+  },
+  "fosdem25-5810:0034": {
+   "palavras_por_minuto": 255.1,
+   "pausa_antes": 0.06,
+   "energia_db": -19.5
+  },
+  "fosdem25-5810:0035": {
+   "palavras_por_minuto": 173.3,
+   "pausa_antes": 0.01,
+   "energia_db": -17.7
+  },
+  "fosdem25-5810:0036": {
+   "palavras_por_minuto": 294.8,
+   "pausa_antes": 0.58,
+   "energia_db": -19.0
+  },
+  "fosdem25-5810:0037": {
+   "palavras_por_minuto": 185.0,
+   "pausa_antes": 0.29,
+   "energia_db": -15.7
+  },
+  "fosdem25-5810:0038": {
+   "palavras_por_minuto": 161.8,
+   "pausa_antes": 0.14,
+   "energia_db": -20.5
+  },
+  "fosdem25-5810:0039": {
+   "palavras_por_minuto": 156.7,
+   "pausa_antes": 0.18,
+   "energia_db": -17.1
+  },
+  "fosdem25-5810:0040": {
+   "palavras_por_minuto": 192.9,
+   "pausa_antes": 0.43,
+   "energia_db": -17.9
+  },
+  "fosdem25-5810:0041": {
+   "palavras_por_minuto": 162.9,
+   "pausa_antes": 0.0,
+   "energia_db": -18.8
+  },
+  "fosdem25-5810:0042": {
+   "palavras_por_minuto": 239.5,
+   "pausa_antes": 0.0,
+   "energia_db": -17.1
+  },
+  "fosdem25-5810:0043": {
+   "palavras_por_minuto": 237.6,
+   "pausa_antes": 0.42,
+   "energia_db": -18.4
+  },
+  "fosdem25-5810:0044": {
+   "palavras_por_minuto": 230.8,
+   "pausa_antes": 0.63,
+   "energia_db": -15.7
+  },
+  "fosdem25-5810:0045": {
+   "palavras_por_minuto": 186.3,
+   "pausa_antes": 0.05,
+   "energia_db": -17.2
+  },
+  "fosdem25-5810:0046": {
+   "palavras_por_minuto": 206.9,
+   "pausa_antes": 0.14,
+   "energia_db": -15.8
+  },
+  "fosdem25-5810:0047": {
+   "palavras_por_minuto": 182.3,
+   "pausa_antes": 1.07,
+   "energia_db": -17.6
+  },
+  "fosdem25-5810:0048": {
+   "palavras_por_minuto": 194.9,
+   "pausa_antes": 0.24,
+   "energia_db": -21.1
+  },
+  "fosdem25-5810:0049": {
+   "palavras_por_minuto": 103.7,
+   "pausa_antes": 0.5,
+   "energia_db": -21.7
+  },
+  "fosdem25-5810:0050": {
+   "palavras_por_minuto": 262.5,
+   "pausa_antes": 0.13,
+   "energia_db": -19.5
+  },
+  "fosdem25-5810:0051": {
+   "palavras_por_minuto": 136.4,
+   "pausa_antes": 0.21,
+   "energia_db": -17.2
+  },
+  "fosdem25-5810:0052": {
+   "palavras_por_minuto": 171.4,
+   "pausa_antes": 0.21,
+   "energia_db": -20.0
+  },
+  "fosdem25-5810:0053": {
+   "palavras_por_minuto": 173.1,
+   "pausa_antes": 0.28,
+   "energia_db": -19.4
+  },
+  "fosdem25-5810:0054": {
+   "palavras_por_minuto": 149.0,
+   "pausa_antes": 0.3,
+   "energia_db": -17.0
+  },
+  "fosdem25-5810:0055": {
+   "palavras_por_minuto": 278.4,
+   "pausa_antes": 0.0,
+   "energia_db": -13.7
+  },
+  "fosdem25-5810:0056": {
+   "palavras_por_minuto": 230.8,
+   "pausa_antes": 0.1,
+   "energia_db": -17.7
+  },
+  "fosdem25-5810:0057": {
+   "palavras_por_minuto": 144.8,
+   "pausa_antes": 0.12,
+   "energia_db": -21.0
+  },
+  "fosdem25-5810:0058": {
+   "palavras_por_minuto": 173.1,
+   "pausa_antes": 0.08,
+   "energia_db": -16.4
+  },
+  "fosdem25-5810:0059": {
+   "palavras_por_minuto": 152.9,
+   "pausa_antes": 0.46,
+   "energia_db": -15.6
+  },
+  "fosdem25-5810:0060": {
+   "palavras_por_minuto": 160.4,
+   "pausa_antes": 0.08,
+   "energia_db": -17.2
+  },
+  "fosdem25-5810:0061": {
+   "palavras_por_minuto": 165.5,
+   "pausa_antes": 0.15,
+   "energia_db": -14.9
+  },
+  "fosdem25-5810:0062": {
+   "palavras_por_minuto": 112.9,
+   "pausa_antes": 0.05,
+   "energia_db": -19.0
+  },
+  "fosdem25-5810:0063": {
+   "palavras_por_minuto": 225.8,
+   "pausa_antes": 0.07,
+   "energia_db": -15.9
+  },
+  "fosdem25-5810:0064": {
+   "palavras_por_minuto": 170.5,
+   "pausa_antes": 0.1,
+   "energia_db": -19.4
+  },
+  "fosdem25-5810:0065": {
+   "palavras_por_minuto": 157.1,
+   "pausa_antes": 0.06,
+   "energia_db": -21.4
+  },
+  "fosdem25-5810:0066": {
+   "palavras_por_minuto": 226.1,
+   "pausa_antes": 0.0,
+   "energia_db": -16.6
+  },
+  "fosdem25-5810:0067": {
+   "palavras_por_minuto": 162.2,
+   "pausa_antes": 0.07,
+   "energia_db": -19.3
+  },
+  "fosdem25-5810:0068": {
+   "palavras_por_minuto": 212.9,
+   "pausa_antes": 0.05,
+   "energia_db": -21.1
+  },
+  "fosdem25-5810:0069": {
+   "palavras_por_minuto": 272.7,
+   "pausa_antes": 0.34,
+   "energia_db": -11.9
+  },
+  "fosdem25-5810:0070": {
+   "palavras_por_minuto": 253.7,
+   "pausa_antes": 0.26,
+   "energia_db": -15.0
+  },
+  "fosdem25-5810:0071": {
+   "palavras_por_minuto": 285.7,
+   "pausa_antes": 0.0,
+   "energia_db": -19.4
+  },
+  "fosdem25-5810:0072": {
+   "palavras_por_minuto": 174.2,
+   "pausa_antes": 0.3,
+   "energia_db": -13.9
+  },
+  "fosdem25-5810:0073": {
+   "palavras_por_minuto": 156.1,
+   "pausa_antes": 0.0,
+   "energia_db": -16.3
+  },
+  "fosdem25-5810:0074": {
+   "palavras_por_minuto": 188.4,
+   "pausa_antes": 0.29,
+   "energia_db": -18.9
+  },
+  "fosdem25-5810:0075": {
+   "palavras_por_minuto": 236.8,
+   "pausa_antes": 0.17,
+   "energia_db": -16.8
+  },
+  "fosdem25-5810:0076": {
+   "palavras_por_minuto": 164.4,
+   "pausa_antes": 0.06,
+   "energia_db": -23.4
+  },
+  "fosdem25-5810:0077": {
+   "palavras_por_minuto": 224.4,
+   "pausa_antes": 0.0,
+   "energia_db": -15.6
+  },
+  "fosdem25-5810:0078": {
+   "palavras_por_minuto": 197.0,
+   "pausa_antes": 0.11,
+   "energia_db": -19.3
+  },
+  "fosdem25-5810:0079": {
+   "palavras_por_minuto": 263.2,
+   "pausa_antes": 0.52,
+   "energia_db": -10.4
+  },
+  "fosdem25-5810:0080": {
+   "palavras_por_minuto": 165.7,
+   "pausa_antes": 0.23,
+   "energia_db": -21.6
+  },
+  "fosdem25-5810:0081": {
+   "palavras_por_minuto": 209.0,
+   "pausa_antes": 0.0,
+   "energia_db": -19.4
+  },
+  "fosdem25-5810:0082": {
+   "palavras_por_minuto": 189.3,
+   "pausa_antes": 0.06,
+   "energia_db": -18.9
+  },
+  "fosdem25-5810:0083": {
+   "palavras_por_minuto": 294.1,
+   "pausa_antes": 0.09,
+   "energia_db": -17.8
+  },
+  "fosdem25-5810:0084": {
+   "palavras_por_minuto": 319.1,
+   "pausa_antes": 0.16,
+   "energia_db": -18.2
+  },
+  "fosdem25-5810:0085": {
+   "palavras_por_minuto": 136.4,
+   "pausa_antes": 0.7,
+   "energia_db": -24.3
+  },
+  "fosdem25-5810:0086": {
+   "palavras_por_minuto": 225.8,
+   "pausa_antes": 0.0,
+   "energia_db": -14.9
+  },
+  "fosdem25-5810:0087": {
+   "palavras_por_minuto": 223.4,
+   "pausa_antes": 0.01,
+   "energia_db": -16.4
+  },
+  "fosdem25-5810:0088": {
+   "palavras_por_minuto": 141.1,
+   "pausa_antes": 0.0,
+   "energia_db": -21.1
+  },
+  "fosdem25-5810:0089": {
+   "palavras_por_minuto": 224.6,
+   "pausa_antes": 1.62,
+   "energia_db": -12.5
+  },
+  "fosdem25-5810:0090": {
+   "palavras_por_minuto": 150.3,
+   "pausa_antes": 0.15,
+   "energia_db": -19.1
+  },
+  "fosdem25-5810:0091": {
+   "palavras_por_minuto": 152.9,
+   "pausa_antes": 0.0,
+   "energia_db": -20.1
+  },
+  "fosdem25-5810:0092": {
+   "palavras_por_minuto": 166.1,
+   "pausa_antes": 0.02,
+   "energia_db": -16.7
+  },
+  "fosdem25-5810:0093": {
+   "palavras_por_minuto": 185.6,
+   "pausa_antes": 0.22,
+   "energia_db": -16.3
+  },
+  "fosdem25-5810:0094": {
+   "palavras_por_minuto": 162.9,
+   "pausa_antes": 0.16,
+   "energia_db": -20.0
+  },
+  "fosdem25-5810:0095": {
+   "palavras_por_minuto": 92.7,
+   "pausa_antes": 0.01,
+   "energia_db": -26.8
+  },
+  "fosdem25-5810:0096": {
+   "palavras_por_minuto": 190.5,
+   "pausa_antes": 0.14,
+   "energia_db": -15.9
+  },
+  "fosdem25-5810:0097": {
+   "palavras_por_minuto": 150.8,
+   "pausa_antes": 0.03,
+   "energia_db": -18.6
+  },
+  "fosdem25-5810:0098": {
+   "palavras_por_minuto": 229.6,
+   "pausa_antes": 0.23,
+   "energia_db": -15.0
+  },
+  "fosdem25-5810:0099": {
+   "palavras_por_minuto": 240.6,
+   "pausa_antes": 1.23,
+   "energia_db": -16.5
+  },
+  "fosdem25-5810:0100": {
+   "palavras_por_minuto": 167.3,
+   "pausa_antes": 0.02,
+   "energia_db": -19.1
+  },
+  "fosdem25-5810:0101": {
+   "palavras_por_minuto": 220.6,
+   "pausa_antes": 0.07,
+   "energia_db": -14.5
+  },
+  "fosdem25-5810:0102": {
+   "palavras_por_minuto": 159.3,
+   "pausa_antes": 0.06,
+   "energia_db": -18.0
+  },
+  "fosdem25-5810:0103": {
+   "palavras_por_minuto": 223.0,
+   "pausa_antes": 0.02,
+   "energia_db": -14.7
+  },
+  "fosdem25-5810:0104": {
+   "palavras_por_minuto": 199.1,
+   "pausa_antes": 0.1,
+   "energia_db": -19.0
+  },
+  "fosdem25-5810:0105": {
+   "palavras_por_minuto": 204.5,
+   "pausa_antes": 0.81,
+   "energia_db": -15.3
+  },
+  "fosdem25-5810:0106": {
+   "palavras_por_minuto": 208.8,
+   "pausa_antes": 0.21,
+   "energia_db": -14.8
+  },
+  "fosdem25-5810:0107": {
+   "palavras_por_minuto": 193.5,
+   "pausa_antes": 0.5,
+   "energia_db": -15.9
+  },
+  "fosdem25-5810:0108": {
+   "palavras_por_minuto": 218.4,
+   "pausa_antes": 0.02,
+   "energia_db": -16.7
+  },
+  "fosdem25-5810:0109": {
+   "palavras_por_minuto": 183.9,
+   "pausa_antes": 0.0,
+   "energia_db": -17.6
+  },
+  "fosdem25-5810:0110": {
+   "palavras_por_minuto": 240.4,
+   "pausa_antes": 0.07,
+   "energia_db": -14.2
+  },
+  "fosdem25-5810:0111": {
+   "palavras_por_minuto": 192.7,
+   "pausa_antes": 0.03,
+   "energia_db": -15.5
+  },
+  "fosdem25-5810:0112": {
+   "palavras_por_minuto": 247.7,
+   "pausa_antes": 0.02,
+   "energia_db": -18.6
+  },
+  "fosdem25-5810:0113": {
+   "palavras_por_minuto": 217.7,
+   "pausa_antes": 0.0,
+   "energia_db": -24.1
+  },
+  "fosdem25-5810:0114": {
+   "palavras_por_minuto": 164.0,
+   "pausa_antes": 0.46,
+   "energia_db": -22.7
+  },
+  "fosdem25-5810:0115": {
+   "palavras_por_minuto": 149.7,
+   "pausa_antes": 0.05,
+   "energia_db": -20.0
+  },
+  "fosdem25-5810:0116": {
+   "palavras_por_minuto": 145.2,
+   "pausa_antes": 0.0,
+   "energia_db": -19.4
+  },
+  "fosdem25-5810:0117": {
+   "palavras_por_minuto": 246.8,
+   "pausa_antes": 0.14,
+   "energia_db": -17.1
+  },
+  "fosdem25-5810:0118": {
+   "palavras_por_minuto": 192.8,
+   "pausa_antes": 0.71,
+   "energia_db": -20.0
+  },
+  "fosdem25-5810:0119": {
+   "palavras_por_minuto": 229.8,
+   "pausa_antes": 0.92,
+   "energia_db": -18.9
+  },
+  "fosdem25-5810:0120": {
+   "palavras_por_minuto": 152.9,
+   "pausa_antes": 1.27,
+   "energia_db": -22.8
+  },
+  "fosdem25-5810:0121": {
+   "palavras_por_minuto": 133.3,
+   "pausa_antes": 0.15,
+   "energia_db": -29.1
+  },
+  "fosdem25-5810:0122": {
+   "palavras_por_minuto": 222.7,
+   "pausa_antes": 0.39,
+   "energia_db": -18.2
+  },
+  "fosdem25-5810:0123": {
+   "palavras_por_minuto": 226.9,
+   "pausa_antes": 0.05,
+   "energia_db": -18.7
+  },
+  "fosdem25-5810:0124": {
+   "palavras_por_minuto": 206.9,
+   "pausa_antes": 0.2,
+   "energia_db": -14.8
+  },
+  "fosdem25-5810:0125": {
+   "palavras_por_minuto": 222.6,
+   "pausa_antes": 0.26,
+   "energia_db": -14.5
+  },
+  "fosdem25-5810:0126": {
+   "palavras_por_minuto": 198.8,
+   "pausa_antes": 0.55,
+   "energia_db": -20.2
+  },
+  "fosdem25-5810:0127": {
+   "palavras_por_minuto": 161.3,
+   "pausa_antes": 0.48,
+   "energia_db": -18.6
+  },
+  "fosdem25-5810:0128": {
+   "palavras_por_minuto": 168.2,
+   "pausa_antes": 0.54,
+   "energia_db": -18.5
+  },
+  "fosdem25-5810:0129": {
+   "palavras_por_minuto": 181.4,
+   "pausa_antes": 0.24,
+   "energia_db": -23.6
+  },
+  "fosdem25-5810:0130": {
+   "palavras_por_minuto": 193.3,
+   "pausa_antes": 0.51,
+   "energia_db": -18.6
+  },
+  "fosdem25-5810:0131": {
+   "palavras_por_minuto": 175.0,
+   "pausa_antes": 0.06,
+   "energia_db": -20.6
+  },
+  "fosdem25-5810:0132": {
+   "palavras_por_minuto": 166.0,
+   "pausa_antes": 0.92,
+   "energia_db": -20.8
+  },
+  "fosdem25-5810:0133": {
+   "palavras_por_minuto": 149.4,
+   "pausa_antes": 0.04,
+   "energia_db": -18.6
+  },
+  "fosdem25-5810:0134": {
+   "palavras_por_minuto": 181.6,
+   "pausa_antes": 0.34,
+   "energia_db": -20.8
+  },
+  "fosdem25-5810:0135": {
+   "palavras_por_minuto": 234.4,
+   "pausa_antes": 1.01,
+   "energia_db": -15.7
+  },
+  "fosdem25-5810:0136": {
+   "palavras_por_minuto": 168.5,
+   "pausa_antes": 0.0,
+   "energia_db": -20.6
+  },
+  "fosdem25-5810:0137": {
+   "palavras_por_minuto": 198.2,
+   "pausa_antes": 0.0,
+   "energia_db": -18.3
+  },
+  "fosdem25-5810:0138": {
+   "palavras_por_minuto": 224.0,
+   "pausa_antes": 0.03,
+   "energia_db": -19.7
+  },
+  "fosdem25-5810:0139": {
+   "palavras_por_minuto": 221.9,
+   "pausa_antes": 0.17,
+   "energia_db": -18.6
+  },
+  "fosdem25-5810:0140": {
+   "palavras_por_minuto": 155.0,
+   "pausa_antes": 2.17,
+   "energia_db": -18.1
+  },
+  "fosdem25-5810:0141": {
+   "palavras_por_minuto": 188.1,
+   "pausa_antes": 0.0,
+   "energia_db": -19.4
+  },
+  "fosdem25-5810:0142": {
+   "palavras_por_minuto": 137.3,
+   "pausa_antes": 0.38,
+   "energia_db": -19.5
+  },
+  "fosdem25-5810:0143": {
+   "palavras_por_minuto": 166.7,
+   "pausa_antes": 1.21,
+   "energia_db": -18.0
+  },
+  "fosdem25-5810:0144": {
+   "palavras_por_minuto": 218.1,
+   "pausa_antes": 0.16,
+   "energia_db": -16.1
+  },
+  "fosdem25-5810:0145": {
+   "palavras_por_minuto": 198.4,
+   "pausa_antes": 0.24,
+   "energia_db": -17.0
+  },
+  "fosdem25-5810:0146": {
+   "palavras_por_minuto": 204.5,
+   "pausa_antes": 0.2,
+   "energia_db": -20.5
+  },
+  "fosdem25-5810:0147": {
+   "palavras_por_minuto": 209.8,
+   "pausa_antes": 0.0,
+   "energia_db": -19.0
+  },
+  "fosdem25-5810:0148": {
+   "palavras_por_minuto": 177.4,
+   "pausa_antes": 0.56,
+   "energia_db": -16.4
+  },
+  "fosdem25-5810:0149": {
+   "palavras_por_minuto": 186.7,
+   "pausa_antes": 0.01,
+   "energia_db": -18.7
+  },
+  "fosdem25-5810:0150": {
+   "palavras_por_minuto": 202.0,
+   "pausa_antes": 0.15,
+   "energia_db": -16.4
+  },
+  "fosdem25-5810:0151": {
+   "palavras_por_minuto": 151.2,
+   "pausa_antes": 0.07,
+   "energia_db": -19.6
+  },
+  "fosdem25-5810:0152": {
+   "palavras_por_minuto": 174.9,
+   "pausa_antes": 0.24,
+   "energia_db": -14.7
+  },
+  "fosdem25-5810:0153": {
+   "palavras_por_minuto": 156.2,
+   "pausa_antes": 0.0,
+   "energia_db": -17.6
+  },
+  "fosdem25-5810:0154": {
+   "palavras_por_minuto": 172.3,
+   "pausa_antes": 0.1,
+   "energia_db": -17.9
+  },
+  "fosdem25-5810:0155": {
+   "palavras_por_minuto": 153.2,
+   "pausa_antes": 0.64,
+   "energia_db": -18.5
+  },
+  "fosdem25-5810:0156": {
+   "palavras_por_minuto": 137.7,
+   "pausa_antes": 0.08,
+   "energia_db": -15.7
+  },
+  "fosdem25-5810:0157": {
+   "palavras_por_minuto": 158.1,
+   "pausa_antes": 0.57,
+   "energia_db": -20.0
+  },
+  "fosdem25-5810:0158": {
+   "palavras_por_minuto": 184.3,
+   "pausa_antes": 0.72,
+   "energia_db": -18.2
+  },
+  "fosdem25-5810:0159": {
+   "palavras_por_minuto": 188.8,
+   "pausa_antes": 0.03,
+   "energia_db": -18.3
+  },
+  "fosdem25-5810:0160": {
+   "palavras_por_minuto": 187.5,
+   "pausa_antes": 0.7,
+   "energia_db": -18.8
+  },
+  "fosdem25-5810:0161": {
+   "palavras_por_minuto": 226.8,
+   "pausa_antes": 0.08,
+   "energia_db": -17.9
+  },
+  "fosdem25-5810:0162": {
+   "palavras_por_minuto": 215.7,
+   "pausa_antes": 0.06,
+   "energia_db": -19.0
+  },
+  "fosdem25-5810:0163": {
+   "palavras_por_minuto": 200.0,
+   "pausa_antes": 0.08,
+   "energia_db": -12.7
+  },
+  "fosdem25-5810:0164": {
+   "palavras_por_minuto": 165.5,
+   "pausa_antes": 0.36,
+   "energia_db": -13.1
+  },
+  "fosdem25-5810:0165": {
+   "palavras_por_minuto": 157.9,
+   "pausa_antes": 0.89,
+   "energia_db": -20.0
+  },
+  "fosdem25-5810:0166": {
+   "palavras_por_minuto": 250.0,
+   "pausa_antes": 0.1,
+   "energia_db": -13.9
+  },
+  "fosdem25-5810:0167": {
+   "palavras_por_minuto": 213.3,
+   "pausa_antes": 0.24,
+   "energia_db": -15.8
+  },
+  "fosdem25-5810:0168": {
+   "palavras_por_minuto": 137.0,
+   "pausa_antes": 0.0,
+   "energia_db": -14.9
+  },
+  "fosdem25-5810:0169": {
+   "palavras_por_minuto": 200.0,
+   "pausa_antes": 0.0,
+   "energia_db": -18.7
+  },
+  "fosdem25-5810:0170": {
+   "palavras_por_minuto": 298.2,
+   "pausa_antes": 0.56,
+   "energia_db": -13.8
+  },
+  "fosdem25-5810:0171": {
+   "palavras_por_minuto": 207.2,
+   "pausa_antes": 0.29,
+   "energia_db": -19.9
+  },
+  "fosdem25-5810:0172": {
+   "palavras_por_minuto": 172.3,
+   "pausa_antes": 0.0,
+   "energia_db": -17.5
+  },
+  "fosdem25-5810:0173": {
+   "palavras_por_minuto": 127.1,
+   "pausa_antes": 0.04,
+   "energia_db": -19.1
+  },
+  "fosdem25-5810:0174": {
+   "palavras_por_minuto": 187.5,
+   "pausa_antes": 0.29,
+   "energia_db": -16.9
+  },
+  "fosdem25-5810:0175": {
+   "palavras_por_minuto": 277.8,
+   "pausa_antes": 0.6,
+   "energia_db": -16.8
+  },
+  "fosdem25-5810:0176": {
+   "palavras_por_minuto": 285.7,
+   "pausa_antes": 0.24,
+   "energia_db": -14.9
+  },
+  "fosdem25-5810:0177": {
+   "palavras_por_minuto": 138.5,
+   "pausa_antes": 0.2,
+   "energia_db": -16.5
+  },
+  "fosdem25-5810:0178": {
+   "palavras_por_minuto": 300.0,
+   "pausa_antes": 0.6,
+   "energia_db": -23.7
+  },
+  "fosdem25-5810:0179": {
+   "palavras_por_minuto": 194.5,
+   "pausa_antes": 0.6,
+   "energia_db": -14.8
+  },
+  "fosdem25-5810:0180": {
+   "palavras_por_minuto": 200.0,
+   "pausa_antes": 0.13,
+   "energia_db": -15.6
+  },
+  "fosdem25-5810:0181": {
+   "palavras_por_minuto": 266.7,
+   "pausa_antes": 0.11,
+   "energia_db": -13.1
+  },
+  "fosdem25-5810:0182": {
+   "palavras_por_minuto": 192.1,
+   "pausa_antes": 0.14,
+   "energia_db": -13.3
+  },
+  "fosdem25-5810:0183": {
+   "palavras_por_minuto": 168.7,
+   "pausa_antes": 0.16,
+   "energia_db": -18.9
+  },
+  "fosdem25-5810:0184": {
+   "palavras_por_minuto": 163.3,
+   "pausa_antes": 0.04,
+   "energia_db": -19.6
+  },
+  "fosdem25-5810:0185": {
+   "palavras_por_minuto": 157.9,
+   "pausa_antes": 0.44,
+   "energia_db": -16.9
+  },
+  "fosdem25-5810:0186": {
+   "palavras_por_minuto": 209.0,
+   "pausa_antes": 0.15,
+   "energia_db": -11.9
+  },
+  "fosdem25-5810:0187": {
+   "palavras_por_minuto": 176.5,
+   "pausa_antes": 0.46,
+   "energia_db": -19.2
+  },
+  "fosdem25-5810:0188": {
+   "palavras_por_minuto": 91.7,
+   "pausa_antes": 0.0,
+   "energia_db": -20.0
+  },
+  "fosdem25-5810:0189": {
+   "palavras_por_minuto": 142.4,
+   "pausa_antes": 0.0,
+   "energia_db": -16.2
+  },
+  "fosdem25-5810:0190": {
+   "palavras_por_minuto": 210.3,
+   "pausa_antes": 0.41,
+   "energia_db": -17.9
+  },
+  "fosdem25-5810:0191": {
+   "palavras_por_minuto": 246.6,
+   "pausa_antes": 0.25,
+   "energia_db": -11.9
+  },
+  "fosdem25-5810:0192": {
+   "palavras_por_minuto": 300.0,
+   "pausa_antes": 0.2,
+   "energia_db": -16.5
+  },
+  "fosdem25-5810:0193": {
+   "palavras_por_minuto": 127.5,
+   "pausa_antes": 0.57,
+   "energia_db": -21.1
+  },
+  "fosdem25-5810:0194": {
+   "palavras_por_minuto": 148.3,
+   "pausa_antes": 0.01,
+   "energia_db": -16.8
+  },
+  "fosdem25-5810:0195": {
+   "palavras_por_minuto": 309.3,
+   "pausa_antes": 0.16,
+   "energia_db": -15.6
+  },
+  "fosdem25-5810:0196": {
+   "palavras_por_minuto": 232.6,
+   "pausa_antes": 0.34,
+   "energia_db": -15.0
+  },
+  "fosdem25-5810:0197": {
+   "palavras_por_minuto": 153.8,
+   "pausa_antes": 0.37,
+   "energia_db": -16.7
+  },
+  "fosdem25-5810:0198": {
+   "palavras_por_minuto": 181.2,
+   "pausa_antes": 0.41,
+   "energia_db": -17.7
+  },
+  "fosdem25-5810:0199": {
+   "palavras_por_minuto": 169.5,
+   "pausa_antes": 0.36,
+   "energia_db": -16.5
+  },
+  "fosdem25-5810:0200": {
+   "palavras_por_minuto": 232.6,
+   "pausa_antes": 0.08,
+   "energia_db": -16.3
+  },
+  "fosdem25-5810:0201": {
+   "palavras_por_minuto": 205.0,
+   "pausa_antes": 0.05,
+   "energia_db": -17.0
+  },
+  "fosdem25-5810:0202": {
+   "palavras_por_minuto": 193.5,
+   "pausa_antes": 0.02,
+   "energia_db": -15.9
+  },
+  "fosdem25-5810:0203": {
+   "palavras_por_minuto": 233.5,
+   "pausa_antes": 0.19,
+   "energia_db": -17.3
+  },
+  "fosdem25-5810:0204": {
+   "palavras_por_minuto": 171.4,
+   "pausa_antes": 0.0,
+   "energia_db": -19.5
+  },
+  "fosdem25-5810:0205": {
+   "palavras_por_minuto": 136.4,
+   "pausa_antes": 0.86,
+   "energia_db": -19.8
+  },
+  "fosdem25-5810:0206": {
+   "palavras_por_minuto": 123.3,
+   "pausa_antes": 0.01,
+   "energia_db": -21.4
+  },
+  "fosdem25-5810:0207": {
+   "palavras_por_minuto": 223.6,
+   "pausa_antes": 0.41,
+   "energia_db": -15.5
+  },
+  "fosdem25-5810:0208": {
+   "palavras_por_minuto": 143.8,
+   "pausa_antes": 0.0,
+   "energia_db": -19.4
+  },
+  "fosdem25-5810:0209": {
+   "palavras_por_minuto": 199.3,
+   "pausa_antes": 0.01,
+   "energia_db": -18.8
+  },
+  "fosdem25-5810:0210": {
+   "palavras_por_minuto": 101.0,
+   "pausa_antes": 0.14,
+   "energia_db": -22.1
+  },
+  "fosdem25-5810:0211": {
+   "palavras_por_minuto": 180.3,
+   "pausa_antes": 0.41,
+   "energia_db": -21.9
+  },
+  "fosdem25-5810:0212": {
+   "palavras_por_minuto": 230.8,
+   "pausa_antes": 0.28,
+   "energia_db": -17.5
+  },
+  "fosdem25-5810:0213": {
+   "palavras_por_minuto": 185.7,
+   "pausa_antes": 0.06,
+   "energia_db": -15.8
+  },
+  "fosdem25-5810:0214": {
+   "palavras_por_minuto": 172.2,
+   "pausa_antes": 0.26,
+   "energia_db": -15.2
+  },
+  "fosdem25-5810:0215": {
+   "palavras_por_minuto": 151.1,
+   "pausa_antes": 0.03,
+   "energia_db": -20.6
+  },
+  "fosdem25-5810:0216": {
+   "palavras_por_minuto": 159.4,
+   "pausa_antes": 0.3,
+   "energia_db": -19.6
+  },
+  "fosdem25-5810:0217": {
+   "palavras_por_minuto": 247.4,
+   "pausa_antes": 0.3,
+   "energia_db": -12.8
+  },
+  "fosdem25-5810:0218": {
+   "palavras_por_minuto": 215.1,
+   "pausa_antes": 0.3,
+   "energia_db": -16.7
+  },
+  "fosdem25-5810:0219": {
+   "palavras_por_minuto": 183.3,
+   "pausa_antes": 0.09,
+   "energia_db": -17.2
+  },
+  "fosdem25-5810:0220": {
+   "palavras_por_minuto": 171.4,
+   "pausa_antes": 0.11,
+   "energia_db": -23.0
+  },
+  "fosdem25-5810:0221": {
+   "palavras_por_minuto": 206.0,
+   "pausa_antes": 0.03,
+   "energia_db": -16.6
+  },
+  "fosdem25-5810:0222": {
+   "palavras_por_minuto": 187.5,
+   "pausa_antes": 0.29,
+   "energia_db": -20.8
+  },
+  "fosdem25-5810:0223": {
+   "palavras_por_minuto": 141.7,
+   "pausa_antes": 0.61,
+   "energia_db": -22.5
+  },
+  "fosdem25-5810:0224": {
+   "palavras_por_minuto": 80.0,
+   "pausa_antes": 0.99,
+   "energia_db": -29.4
+  },
+  "fosdem25-5810:0225": {
+   "palavras_por_minuto": 194.8,
+   "pausa_antes": 0.06,
+   "energia_db": -20.0
+  },
+  "fosdem25-5810:0226": {
+   "palavras_por_minuto": 105.9,
+   "pausa_antes": 0.02,
+   "energia_db": -19.8
+  },
+  "fosdem25-5810:0227": {
+   "palavras_por_minuto": 159.3,
+   "pausa_antes": 0.0,
+   "energia_db": -22.0
+  },
+  "fosdem25-5810:0228": {
+   "palavras_por_minuto": 144.1,
+   "pausa_antes": 0.0,
+   "energia_db": -12.5
+  },
+  "fosdem25-5810:0229": {
+   "palavras_por_minuto": 184.7,
+   "pausa_antes": 0.0,
+   "energia_db": -11.4
+  },
+  "fosdem25-5810:0230": {
+   "palavras_por_minuto": 210.7,
+   "pausa_antes": 0.0,
+   "energia_db": -12.1
+  },
+  "fosdem25-5810:0231": {
+   "palavras_por_minuto": 214.3,
+   "pausa_antes": 0.0,
+   "energia_db": -13.0
+  },
+  "fosdem25-5810:0232": {
+   "palavras_por_minuto": 205.7,
+   "pausa_antes": 0.16,
+   "energia_db": -12.9
+  },
+  "fosdem25-5810:0233": {
+   "palavras_por_minuto": 117.8,
+   "pausa_antes": 0.0,
+   "energia_db": -23.1
+  },
+  "fosdem25-5810:0234": {
+   "palavras_por_minuto": 115.4,
+   "pausa_antes": 0.0,
+   "energia_db": -15.9
+  },
+  "fosdem25-5810:0235": {
+   "palavras_por_minuto": 29.2,
+   "pausa_antes": 0.0,
+   "energia_db": -24.9
+  },
+  "fosdem25-5810:0236": {
+   "palavras_por_minuto": 283.0,
+   "pausa_antes": 0.0,
+   "energia_db": -12.2
+  },
+  "fosdem25-5810:0237": {
+   "palavras_por_minuto": 193.5,
+   "pausa_antes": 0.0,
+   "energia_db": -18.6
+  }
+ }
+}

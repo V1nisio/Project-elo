@@ -50,3 +50,30 @@ apresentacao/
 # Etapa 2: MP3 dos podcasts e transcrições (direito autoral e tamanho). Só o manifesto sobe.
 dados/audio/
 dados/transcricoes/
+
+# Etapa 3: nada de vídeo, áudio, slides ou guia de estudo no GitHub.
+# Os vídeos da FOSDEM e o som extraído, o vídeo sintético (refeito por
+# `python elo.py sintetico-video`), os quadros-chave e o texto lido das palestras.
+dados/video/
+dados/telas/
+dados/demo_*.json
+*.mp4
+*.webm
+*.mkv
+*.avi
+*.mov
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.opus
+*.m4a
+# Os FLAC do sintético falado da etapa 2 já estavam no repositório antes desta regra:
+# o .gitignore não tira do git o que já é rastreado.
+*.pptx
+*.ppt
+*.odp
+*.key
+guia_de_estudo*
+entrega/
+slides/

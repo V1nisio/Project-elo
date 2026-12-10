@@ -1,0 +1,32 @@
+{
+ "fosdem25-5233": {
+  "duracao": 1511.5,
+  "amostras": 3023,
+  "trocas": 36,
+  "tipos": {
+   "slide": 0.778,
+   "codigo": 0.0,
+   "palestrante": 0.222
+  }
+ },
+ "fosdem25-6001": {
+  "duracao": 1182.0,
+  "amostras": 2364,
+  "trocas": 60,
+  "tipos": {
+   "slide": 0.024,
+   "codigo": 0.948,
+   "palestrante": 0.029
+  }
+ },
+ "fosdem25-5810": {
+  "duracao": 1602.0,
+  "amostras": 3204,
+  "trocas": 63,
+  "tipos": {
+   "slide": 0.16,
+   "codigo": 0.596,
+   "palestrante": 0.244
+  }
+ }
+}
