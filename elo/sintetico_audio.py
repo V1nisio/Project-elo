@@ -41,6 +41,17 @@ FRASES = [
 ]
 
 
+def voz_instalada():
+    """O id da voz Zira, ou None. No Linux o pyttsx3 abre o eSpeak, que não tem a Zira: regravar
+    com outra voz mudaria os números da etapa 2, então lá valem os arquivos gravados no Windows."""
+    try:
+        import pyttsx3
+        motor = pyttsx3.init()
+        return next((v.id for v in motor.getProperty("voices") if VOZ in (v.name or "")), None)
+    except Exception:                       # nenhum motor de voz (eSpeak ausente, por exemplo)
+        return None
+
+
 def falar(frase):
     """Uma frase em onda mono de 16 kHz, sem o silêncio que a voz põe nas pontas."""
     import librosa

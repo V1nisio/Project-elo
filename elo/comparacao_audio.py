@@ -93,7 +93,7 @@ def grafico_tres(tabela, rhos, caminho):
     plt.close(fig)
 
 
-def grafico_ritmo(segmentos, resultado, caminho):
+def grafico_ritmo(segmentos, resultado, caminho, titulo="A fala muda quando o assunto é falha? (segmentos da transcrição)"):
     """Distribuição de cada medida nos segmentos com falha e sem falha."""
     df = pd.DataFrame(segmentos)
     df["falha"] = df.categorias.map(bool)
@@ -109,7 +109,7 @@ def grafico_ritmo(segmentos, resultado, caminho):
         eixo.set_title(rotulo, fontsize=14)
         eixo.set_xlabel(f"{texto_p(linha.p)}; r = {br(linha.efeito_r, 2)}", fontsize=12)
         eixo.spines[["top", "right"]].set_visible(False)
-    fig.suptitle("A fala muda quando o assunto é falha? (segmentos da transcrição)", x=0.01, ha="left", fontsize=17)
+    fig.suptitle(titulo, x=0.01, ha="left", fontsize=17)
     fig.tight_layout()
     fig.savefig(caminho, dpi=200)
     plt.close(fig)

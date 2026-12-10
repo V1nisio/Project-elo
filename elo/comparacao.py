@@ -17,13 +17,17 @@ import matplotlib
 matplotlib.use("Agg")                    # gera PNG sem abrir janela
 import matplotlib.pyplot as plt
 import pandas as pd
+from matplotlib import font_manager
 
 from .categorias import ORDEM, ROTULOS
 
 TIPOS_SEGUROS = ["http", "erro_plataforma", "erro_oauth", "campo_custom", "excecao", "paginacao", "identificador"]
 COR = {"comunidade": "#3d4a8f", "campo": "#0d6a78", "logs": "#a8371f"}
 FUNDO = "#f8fafa"                         # o papel da proposta: os PNG entram direto nos slides
-plt.rcParams.update({"font.family": ["Segoe UI", "DejaVu Sans"], "font.size": 15, "axes.titlesize": 18,
+# Segoe UI no Windows; no Linux ela não existe e o matplotlib reclamaria a cada texto: fica a DejaVu.
+INSTALADAS = {f.name for f in font_manager.fontManager.ttflist}
+plt.rcParams.update({"font.family": [f for f in ("Segoe UI", "DejaVu Sans") if f in INSTALADAS] or ["sans-serif"],
+                     "font.size": 15, "axes.titlesize": 18,
                      "figure.facecolor": FUNDO, "axes.facecolor": FUNDO, "savefig.facecolor": FUNDO})
 
 

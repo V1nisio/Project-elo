@@ -1,0 +1,161 @@
+{
+ "video": "sintetico.mp4",
+ "largura": 1280,
+ "altura": 720,
+ "fps": 10,
+ "duracao": 66.67,
+ "audio": "dados/sintetico_falado/limpo.flac",
+ "trocas": [
+  2.0,
+  6.65,
+  9.95,
+  13.78,
+  19.62,
+  26.83,
+  32.99,
+  36.54,
+  40.0,
+  43.0,
+  46.55,
+  54.75,
+  61.24,
+  64.54
+ ],
+ "cenas": [
+  {
+   "id": "cena-01",
+   "inicio": 0.0,
+   "tipo": "palestrante",
+   "categoria": null,
+   "frase": "fala-01",
+   "texto": "",
+   "fim": 2.0
+  },
+  {
+   "id": "cena-02",
+   "inicio": 2.0,
+   "tipo": "slide",
+   "categoria": "autenticacao",
+   "frase": "fala-01",
+   "texto": "After the deploy: 401 everywhere\nUnauthorized on every request\nthe access token had expired\nrefresh token never requested\nElo synthetic talk | systems integration",
+   "fim": 6.65
+  },
+  {
+   "id": "cena-03",
+   "inicio": 6.65,
+   "tipo": "slide",
+   "categoria": "limite_taxa",
+   "frase": "fala-02",
+   "texto": "The nightly sync and the rate limit\nHTTP 429 Too Many Requests\ndaily quota of API calls\nthrottle the batch\nElo synthetic talk | systems integration",
+   "fim": 9.95
+  },
+  {
+   "id": "cena-04",
+   "inicio": 9.95,
+   "tipo": "codigo",
+   "categoria": "limite_taxa",
+   "frase": "fala-02",
+   "texto": "for batch in batches:\n    r = session.post(url, json=batch)\n    if r.status_code == 429:  # rate limit\n        throttle(r.headers['X-RateLimit-Reset'])\nElo synthetic talk | systems integration",
+   "fim": 13.78
+  },
+  {
+   "id": "cena-05",
+   "inicio": 13.78,
+   "tipo": "slide",
+   "categoria": "paginacao",
+   "frase": "fala-03",
+   "texto": "Reading accounts with offset pagination\ntwo pages came back swapped\nuse a cursor instead\nkeep a fixed page size\nElo synthetic talk | systems integration",
+   "fim": 19.62
+  },
+  {
+   "id": "cena-06",
+   "inicio": 19.62,
+   "tipo": "codigo",
+   "categoria": "duplicidade",
+   "frase": "fala-04",
+   "texto": "# upsert by external id, never insert\nsf.Account.upsert(\n    'ERP_Id__c/' + customer.erp_id,\n    {'Name': customer.name})\n# no external id: duplicate account\nElo synthetic talk | systems integration",
+   "fim": 26.83
+  },
+  {
+   "id": "cena-07",
+   "inicio": 26.83,
+   "tipo": "slide",
+   "categoria": "mapeamento",
+   "frase": "fala-05",
+   "texto": "The field mapping kept the old name\ncustom field renamed in the CRM\nthe old field name was still sent\ncheck the schema first\nElo synthetic talk | systems integration",
+   "fim": 32.99
+  },
+  {
+   "id": "cena-08",
+   "inicio": 32.99,
+   "tipo": "slide",
+   "categoria": "formato",
+   "frase": "fala-06",
+   "texto": "Day, month, year?\nthe date format differs\n02/03 is March 2 or February 3\nalways send ISO 8601 in UTC\nElo synthetic talk | systems integration",
+   "fim": 36.54
+  },
+  {
+   "id": "cena-09",
+   "inicio": 36.54,
+   "tipo": "codigo",
+   "categoria": "formato",
+   "frase": "fala-06",
+   "texto": "from datetime import datetime\n# the ERP sends 02/03/2026, day first\nd = datetime.strptime(raw, '%d/%m/%Y')\npayload['Birthdate'] = d.date().isoformat()\nElo synthetic talk | systems integration",
+   "fim": 40.0
+  },
+  {
+   "id": "cena-10",
+   "inicio": 40.0,
+   "tipo": "palestrante",
+   "categoria": null,
+   "frase": "fala-07",
+   "texto": "",
+   "fim": 43.0
+  },
+  {
+   "id": "cena-11",
+   "inicio": 43.0,
+   "tipo": "slide",
+   "categoria": "ordem",
+   "frase": "fala-07",
+   "texto": "Child before parent\nthe opportunity came before its parent account\na race condition between parallel jobs\nput the child record in a queue\nElo synthetic talk | systems integration",
+   "fim": 46.55
+  },
+  {
+   "id": "cena-12",
+   "inicio": 46.55,
+   "tipo": "slide",
+   "categoria": "silenciosa",
+   "frase": "fala-08",
+   "texto": "Success, but nothing arrived\nthe job returned 200 OK\nthe records were lost silently\nno error at all in the logs\nElo synthetic talk | systems integration",
+   "fim": 54.75
+  },
+  {
+   "id": "cena-13",
+   "inicio": 54.75,
+   "tipo": "codigo",
+   "categoria": "rede",
+   "frase": "fala-09",
+   "texto": "try:\n    r = requests.post(url, json=data, timeout=10)\nexcept requests.Timeout:\n    log.warning('503 Service Unavailable, retry later')\nElo synthetic talk | systems integration",
+   "fim": 61.24
+  },
+  {
+   "id": "cena-14",
+   "inicio": 61.24,
+   "tipo": "slide",
+   "categoria": "ambiente",
+   "frase": "fala-10",
+   "texto": "It worked in the sandbox\nproduction had another configuration\nsame variable, other environment\ncompare the config before go-live\nElo synthetic talk | systems integration",
+   "fim": 64.54
+  },
+  {
+   "id": "cena-15",
+   "inicio": 64.54,
+   "tipo": "palestrante",
+   "categoria": null,
+   "frase": "fala-10",
+   "texto": "",
+   "fim": 66.67
+  }
+ ]
+}

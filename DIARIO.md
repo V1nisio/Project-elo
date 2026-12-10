@@ -77,3 +77,45 @@ Erros reais da sondagem dos feeds e da implementação, de 12/11/2026.
 | O small levaria 6 h para o corpus | 2,3x o tempo real na CPU, sem placa de vídeo | Medido em 60 s reais: tiny 11,2x, base 6,4x, small 2,3x, com o mesmo texto no trecho. Escolhido o base |
 | "upsert" virou "absurd" e "sync" virou "sink" | O jargão de integração é raro no treino do Whisper | WER registrado (6,6% no tiny, voz limpa); a categoria ainda é achada em 10 de 10 frases |
 | Clipping e ruído pioram a transcrição; estéreo e volume baixo não | A carga converte para mono 16 kHz, e o modelo é robusto a volume | WER por versão no `transcrever --corpus sintetico-falado`: 6,6% limpo, 9,0% clipping, 9,6% ruído |
+
+# Diário de bordo da etapa 3 (vídeo)
+
+Erros reais da implementação, de 09/12/2026, no notebook com Linux (as etapas 1 e 2
+foram feitas no Windows).
+
+## Flasio Vinicius (coleta das palestras e dashboard)
+
+| sintoma | causa | conserto |
+|---|---|---|
+| A busca por "integration" no título da agenda trouxe testes de integração e CI (Nix, systemd, Dapr) | Na FOSDEM, "integration" quase sempre é "integration testing" ou "continuous integration" | Fonte por sistema, como nas etapas 1 e 2: a trilha inteira de APIs (GraphQL, OpenAPI, AsyncAPI), que é sobre sistemas conversando |
+| O MP4 de uma palestra de 25 min tinha 580 MB, com 9,8 GB livres no disco | A FOSDEM publica o mesmo vídeo em MP4 (H.264) e em WebM (AV1) | O AV1: 88 MB para a mesma palestra. O OpenCV e o PyAV decodificam (libdav1d) |
+| `TypeError: open() got an unexpected keyword argument 'metadata_errors'` ao tirar o som do vídeo | O `decode_audio` do faster-whisper 1.2.1 passa um argumento que o PyAV 19 não aceita mais | Decodificação própria com `av.AudioResampler` (mono, 16 kHz) e gravação em FLAC |
+
+## Theo Haiek (vídeo sintético e quadros)
+
+| sintoma | causa | conserto |
+|---|---|---|
+| Os pares "antes e depois" de cada troca saíam iguais na conferência | O `set(CAP_PROP_POS_MSEC)` do OpenCV diz que pulou para 93,0 s, mas no webm AV1 entrega o quadro do keyframe anterior (brilho médio 210,29 contra 215,29 na leitura em sequência) | Nada de seek: o quadro-chave de cada cena é guardado durante a própria leitura sequencial (a última amostra antes da troca) |
+| A câmera do sintético saía como código | A parede lisa e a lousa davam 46% dos pixels no tom mais comum (faixa de ±12 níveis) | Primeiro, faixa de ±4 níveis; depois a regra inteira mudou (linha abaixo) |
+| Numa palestra, 93% dos quadros eram "código"; noutra, 84% eram "palestrante" | Slide de tema escuro passava por código; fundo em degradê roxo não tem um tom dominante e passava por câmera | Câmera × tela pela fração de pixels lisos (laplaciano ≤ 2): câmera de 0,50 a 0,60, tela de 0,64 a 0,93 em 48 quadros conferidos a olho. Código × slide passou para o OCR, pelo texto |
+
+## Belarmino Neto (OCR e comparação)
+
+| sintoma | causa | conserto |
+|---|---|---|
+| WER da tela de 24% no primeiro teste do sintético | O rodapé "Elo synthetic talk" estava desenhado na tela, mas não no gabarito: 5 palavras "inventadas" por cena | O gabarito passou a ter o texto exato da tela, rodapé incluído: WER de 0,6% |
+| "API" lido como "APl" e "timeout=10" como "timeout=l0"; na FOSDEM, "OpenAPl" | O modelo de reconhecimento confunde I maiúsculo e 1 com l minúsculo | `corrigir()`: l depois de duas maiúsculas vira I; l colado em dígito vira 1. WER de 0,0% no sintético |
+| Trocas de cena sem troca de slide nas palestras | A FOSDEM alterna três layouts (slide grande, câmera grande, slide em tela cheia): o mesmo slide em outra escala parece outra cena | Duas cenas vizinhas do mesmo tipo com Jaccard ≥ 0,6 entre as palavras lidas viram uma: 32 trocas de layout juntadas nas 3 palestras |
+
+## Equipe
+
+| sintoma | causa | conserto |
+|---|---|---|
+| Ao rodar o menu da etapa 1 no Linux, `saida/campo_estatisticas.json` e `achados_campo.json` viraram zeros, e o `relatorio.md` perdeu o registro da coleta | O corpus de campo e a coleta bruta do GitHub não estão neste notebook; o programa lia zero arquivos e gravava por cima dos números reais | `exigir_campo()`: sem a pasta da integração, `campo` e `--corpus campo` param com aviso e não gravam nada; sem `dados/comunidade.json`, o relatório mantém o registro da coleta anterior. Os arquivos foram restaurados da versão do git |
+| O item 8 do menu da etapa 2 (`transcrever --corpus podcasts --trecho 30`) parava com `LibsndfileError: Error opening 'salesforce-5feead.mp3'` | Os 746 MB de MP3 dos podcasts ficaram no notebook do Windows | `mp3()`: sem o arquivo, o comando para com aviso e diz como baixar; os números da etapa 2 em `saida/` continuam valendo |
+| `sintetico-audio` parava no Linux com `RuntimeError` | O pyttsx3 abre o eSpeak, que não tem a voz Zira do Windows | Sem a Zira, o comando mostra os arquivos gravados no Windows e não regrava: os números da etapa 2 dependem deles |
+| `comparar-video` parou com `ImportError: Import tabulate failed` ao gravar o relatório com o teste da fala | `DataFrame.to_markdown()` do pandas depende do pacote `tabulate`, que o projeto não instala | A tabela do relatório é montada à mão, em markdown, sem dependência nova |
+| O item 5 da etapa 2 (Whisper tiny) ficou 15 min parado e caiu no limite de tempo | O download do modelo pelo `huggingface_hub` parou com 0 bytes; o mesmo arquivo baixava pelo curl, devagar | Baixado com curl, conferido pelo SHA-256 do nome do arquivo e posto no cache do Hugging Face |
+| Com o mesmo `ruido.flac`, o tiny deu WER de 9,0% no Linux e 9,6% no Windows (as outras 4 versões deram igual) | O Whisper na CPU não dá o mesmo resultado bit a bit em máquinas diferentes | Mantidos os números da etapa 2, medidos no Windows; a diferença fica registrada aqui |
+| `findfont: Font family 'Segoe UI' not found` a cada texto de gráfico | A fonte dos gráficos era a do Windows | Só entram na lista as fontes instaladas; no Linux fica a DejaVu Sans |
+| O notebook Linux não tinha spaCy, faster-whisper nem OpenCV | O ambiente das etapas 1 e 2 ficou no Windows | `.venv` novo com o `requirements.txt`, mais `opencv-python-headless`, `rapidocr_onnxruntime` e `python-pptx` |

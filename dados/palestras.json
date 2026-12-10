@@ -1,0 +1,79 @@
+{
+ "coletado_em": "2026-12-10T02:05:21+00:00",
+ "agenda": "https://fosdem.org/2025/schedule/xml",
+ "trilha": "APIs",
+ "palestras": [
+  {
+   "id": "fosdem25-5233",
+   "titulo": "The OpenAPI Standards Landscape: A Year of Innovation",
+   "autores": [
+    "Lorna Mitchell"
+   ],
+   "trilha": "APIs: GraphQL, OpenAPI, AsyncAPI, and friends",
+   "data": "2025-02-02",
+   "duracao_agenda": 1500,
+   "url_evento": "https://fosdem.org/2025/schedule/event/fosdem-2025-5233-the-openapi-standards-landscape-a-year-of-innovation/",
+   "url_video": "https://video.fosdem.org/2025/k4201/fosdem-2025-5233-the-openapi-standards-landscape-a-year-of-innovation.av1.webm",
+   "licenca": "Creative Commons Attribution 2.0 Belgium Licence",
+   "regiao": [
+    0.012,
+    0.022,
+    0.805,
+    0.775
+   ],
+   "bytes": 88498285,
+   "duracao": 1512.5,
+   "fim_decodifica": true,
+   "confere": true,
+   "arquivo": "fosdem25-5233.webm"
+  },
+  {
+   "id": "fosdem25-6001",
+   "titulo": "Harmonizing APIs: a comparison of OpenAPI and GraphQL using the Spotify schema",
+   "autores": [
+    "Martin Bonnin"
+   ],
+   "trilha": "APIs: GraphQL, OpenAPI, AsyncAPI, and friends",
+   "data": "2025-02-02",
+   "duracao_agenda": 1500,
+   "url_evento": "https://fosdem.org/2025/schedule/event/fosdem-2025-6001-harmonizing-apis-a-comparison-of-openapi-and-graphql-using-the-spotify-schema/",
+   "url_video": "https://video.fosdem.org/2025/k4201/fosdem-2025-6001-harmonizing-apis-a-comparison-of-openapi-and-graphql-using-the-spotify-schema.av1.webm",
+   "licenca": "Creative Commons Attribution 2.0 Belgium Licence",
+   "regiao": [
+    0.012,
+    0.022,
+    0.805,
+    0.775
+   ],
+   "bytes": 50453585,
+   "duracao": 1182.7,
+   "fim_decodifica": true,
+   "confere": true,
+   "arquivo": "fosdem25-6001.webm"
+  },
+  {
+   "id": "fosdem25-5810",
+   "titulo": "AsyncAPI for Event-Driven World 101",
+   "autores": [
+    "Lukasz Gornicki"
+   ],
+   "trilha": "APIs: GraphQL, OpenAPI, AsyncAPI, and friends",
+   "data": "2025-02-02",
+   "duracao_agenda": 1500,
+   "url_evento": "https://fosdem.org/2025/schedule/event/fosdem-2025-5810-asyncapi-for-event-driven-world-101/",
+   "url_video": "https://video.fosdem.org/2025/k4201/fosdem-2025-5810-asyncapi-for-event-driven-world-101.av1.webm",
+   "licenca": "Creative Commons Attribution 2.0 Belgium Licence",
+   "regiao": [
+    0.012,
+    0.022,
+    0.805,
+    0.775
+   ],
+   "bytes": 106494215,
+   "duracao": 1603.5,
+   "fim_decodifica": true,
+   "confere": true,
+   "arquivo": "fosdem25-5810.webm"
+  }
+ ]
+}

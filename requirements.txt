@@ -12,6 +12,11 @@ soundfile>=0.13
 scipy>=1.13
 pyttsx3>=2.98
 
+# etapa 3 (vídeo): OpenCV sem janela (roda em servidor e no Linux), OCR em ONNX, slides
+opencv-python-headless>=4.10
+rapidocr_onnxruntime>=1.4
+python-pptx>=1.0
+
 # modelos do spaCy (os mesmos usados no projeto, versão 3.8.0)
 en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
 pt_core_news_sm @ https://github.com/explosion/spacy-models/releases/download/pt_core_news_sm-3.8.0/pt_core_news_sm-3.8.0-py3-none-any.whl

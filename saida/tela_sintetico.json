@@ -1,0 +1,121 @@
+{
+ "wer": {
+  "wer": 0.0,
+  "palavras": 314,
+  "por_cena": [
+   {
+    "cena": "cena-002",
+    "gabarito": "cena-02",
+    "tipo": "slide",
+    "wer": 0.0,
+    "palavras": 23,
+    "lidas": 23
+   },
+   {
+    "cena": "cena-003",
+    "gabarito": "cena-03",
+    "tipo": "slide",
+    "wer": 0.0,
+    "palavras": 25,
+    "lidas": 25
+   },
+   {
+    "cena": "cena-004",
+    "gabarito": "cena-04",
+    "tipo": "codigo",
+    "wer": 0.0,
+    "palavras": 28,
+    "lidas": 28
+   },
+   {
+    "cena": "cena-005",
+    "gabarito": "cena-05",
+    "tipo": "slide",
+    "wer": 0.0,
+    "palavras": 24,
+    "lidas": 24
+   },
+   {
+    "cena": "cena-006",
+    "gabarito": "cena-06",
+    "tipo": "codigo",
+    "wer": 0.0,
+    "palavras": 28,
+    "lidas": 28
+   },
+   {
+    "cena": "cena-007",
+    "gabarito": "cena-07",
+    "tipo": "slide",
+    "wer": 0.0,
+    "palavras": 29,
+    "lidas": 29
+   },
+   {
+    "cena": "cena-008",
+    "gabarito": "cena-08",
+    "tipo": "slide",
+    "wer": 0.0,
+    "palavras": 26,
+    "lidas": 26
+   },
+   {
+    "cena": "cena-009",
+    "gabarito": "cena-09",
+    "tipo": "codigo",
+    "wer": 0.0,
+    "palavras": 29,
+    "lidas": 29
+   },
+   {
+    "cena": "cena-011",
+    "gabarito": "cena-11",
+    "tipo": "slide",
+    "wer": 0.0,
+    "palavras": 28,
+    "lidas": 28
+   },
+   {
+    "cena": "cena-012",
+    "gabarito": "cena-12",
+    "tipo": "slide",
+    "wer": 0.0,
+    "palavras": 26,
+    "lidas": 26
+   },
+   {
+    "cena": "cena-013",
+    "gabarito": "cena-13",
+    "tipo": "codigo",
+    "wer": 0.0,
+    "palavras": 24,
+    "lidas": 24
+   },
+   {
+    "cena": "cena-014",
+    "gabarito": "cena-14",
+    "tipo": "slide",
+    "wer": 0.0,
+    "palavras": 24,
+    "lidas": 24
+   }
+  ]
+ },
+ "tipo_certo": 15,
+ "cenas": 15,
+ "categoria_achada": 12,
+ "telas_com_texto": 12,
+ "trocas_depois_de_juntar": 14,
+ "analise": {
+  "autenticacao": 1,
+  "limite_taxa": 2,
+  "paginacao": 1,
+  "duplicidade": 1,
+  "mapeamento": 1,
+  "formato": 2,
+  "ordem": 1,
+  "silenciosa": 1,
+  "rede": 1,
+  "ambiente": 1
+ }
+}

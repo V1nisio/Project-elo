@@ -1,4 +1,5 @@
-"""Elo: o que quebra entre dois sistemas. Etapa 1 lida em texto; etapa 2 ouvida em áudio.
+"""Elo: o que quebra entre dois sistemas. Etapa 1 lida em texto; etapa 2 ouvida em áudio;
+etapa 3 vista em vídeo.
 
 Cada subcomando chama o módulo de um integrante. Etapa 1:
   coletar    Flasio Vinicius   issues do GitHub pela API REST              elo/coleta.py
@@ -14,6 +15,13 @@ Etapa 2:
   sinal            Theo Haiek        energia, silêncio, pausas, ritmo     elo/sinal.py
   transcrever      Belarmino Neto    faster-whisper e WER                 elo/transcricao.py
   comparar-audio   Belarmino Neto    fala x escrita x campo; a fala muda? elo/comparacao_audio.py
+Etapa 3:
+  palestras        Flasio Vinicius   agenda da FOSDEM, vídeo e licença    elo/coleta_video.py
+  dashboard        Flasio Vinicius   texto, áudio e vídeo num HTML        elo/dashboard.py
+  sintetico-video  Theo Haiek        palestra sintética com gabarito      elo/sintetico_video.py
+  quadros          Theo Haiek        troca de slide e tipo do quadro      elo/quadros.py
+  ocr              Belarmino Neto    texto da tela e acerto do OCR        elo/ocr.py
+  comparar-video   Belarmino Neto    tela x fala x escrita x campo        elo/comparacao_video.py
 """
 import argparse
 import json
@@ -45,6 +53,8 @@ def salvar(nome, dados):
 def carregar(nome, args):
     """Documentos de um corpus. O de campo é lido na hora e nunca é gravado."""
     if nome == "comunidade":
+        if not (DADOS / "comunidade.json").exists():   # a coleta bruta não vai para o git
+            raise SystemExit("falta dados/comunidade.json: rode uma vez python elo.py coletar (cerca de 2 min)")
         return coleta.carregar(DADOS / "comunidade.json", getattr(args, "limite", None))["documentos"]
     if nome == "sintetico":
         arquivo = DADOS / "sintetico.json"
@@ -53,19 +63,42 @@ def carregar(nome, args):
         return documentos_da_fala(getattr(args, "limite", None))
     if nome == "sintetico-falado":
         return documentos_do_sintetico_falado()
+    exigir_campo(args)
     documentos, _, _ = campo.ler_diario(args.origem)
     return documentos
+
+
+def exigir_campo(args):
+    """O diário e os logs só existem no notebook da integração. Sem eles, nada roda nem é gravado:
+    antes, o programa lia zero arquivos e sobrescrevia os números agregados de saida/ com zeros."""
+    if not Path(args.origem).is_dir():
+        raise SystemExit(f"o corpus de campo não está neste computador ({args.origem}); os números agregados "
+                         f"em saida/ (campo_estatisticas.json, analise_campo.json) continuam valendo. "
+                         f"Aponte a pasta com --origem ou ELO_CAMPO.")
 
 
 FALA = DADOS / "sintetico_falado"
 AUDIO = DADOS / "audio"
 TRANSCRICOES = DADOS / "transcricoes"
+VIDEO = DADOS / "video"                          # vídeos e o som deles: fora do git
+TELAS = DADOS / "telas"                          # quadros-chave e texto lido das palestras: fora do git
+GABARITO_VIDEO = DADOS / "sintetico_video" / "gabarito.json"
 
 
 def texto_da_fala(texto):
     """Toda fala passa pelo anonimizador e depois pelos números falados ("four twenty nine" -> 429)."""
     texto, _ = padroes.anonimizar(texto)
     return padroes.normalizar_numeros_falados(texto)[0]
+
+
+def mp3(ep):
+    """O MP3 de um episódio; sem ele (fora do git, 746 MB), para com aviso em vez de um erro do libsndfile."""
+    caminho = AUDIO / f"{ep['id']}.mp3"
+    if not caminho.exists():
+        raise SystemExit(f"o áudio dos podcasts não está neste computador ({caminho.name} em dados/audio/); "
+                         "os números da etapa 2 em saida/ continuam valendo. Para baixar: python elo.py podcasts "
+                         "(cerca de 746 MB).")
+    return caminho
 
 
 def episodios():
@@ -107,6 +140,7 @@ def cmd_coletar(args):
 
 
 def cmd_campo(args):
+    exigir_campo(args)
     documentos, mascaras, est = campo.ler_diario(args.origem)
     logs, mascaras_logs, est_logs = campo.ler_logs(args.origem)
     print(f"origem: {args.origem}")
@@ -257,6 +291,10 @@ def cmd_comparar(args):
         extras["coleta"] = f"{pacote['coletado_em']}, {pacote['chamadas']} chamadas à API"
         extras.update({f"conferência {k}": f"{v['unicos']}/{v['esperado']} ({'fecha' if v['fecha'] else 'NÃO FECHA'})"
                        for k, v in pacote["conferencias"].items()})
+    elif (SAIDA / "relatorio.md").exists():   # sem a coleta bruta (fica fora do git), vale o registro anterior
+        anterior = (SAIDA / "relatorio.md").read_text(encoding="utf-8").split("## Coleta e proteção")[-1]
+        extras.update(dict(linha[2:].split(": ", 1) for linha in anterior.splitlines()
+                           if linha.startswith(("- coleta: ", "- conferência "))))
     if (SAIDA / "campo_estatisticas.json").exists():
         extras["máscaras no campo"] = json.loads((SAIDA / "campo_estatisticas.json").read_text(encoding="utf-8"))["mascaras"]
     texto = comparacao.relatorio(tabela, rho, comunidade, de_campo, de_campo["logs"], extras)
@@ -291,7 +329,12 @@ def cmd_podcasts(args):
 
 def cmd_sintetico_audio(args):
     from elo import sintetico_audio
-    pacote = sintetico_audio.gerar(FALA)
+    if sintetico_audio.voz_instalada():
+        pacote = sintetico_audio.gerar(FALA)
+    else:                                      # Linux e macOS: sem a Zira, não regrava o que veio do Windows
+        print(f"a voz {sintetico_audio.VOZ} (Windows) não está neste sistema: os arquivos gravados com ela "
+              f"ficam como estão, e os números da etapa 2 continuam valendo\n")
+        pacote = sintetico_audio.carregar(FALA)
     for f in pacote["frases"]:
         print(f"{f['id']} {f['inicio']:6.2f} a {f['fim']:6.2f} s  [{f['categoria']}]  {f['texto']}")
     print(f"pausas inseridas: {', '.join(br(b - a, 1) for a, b in pacote['pausas'])} s")
@@ -319,11 +362,36 @@ def cmd_sinal(args):
                            "Sintético falado: a onda e a energia", 30)
         salvar("sinal_sintetico.json", resultado)
         return
+    if args.corpus == "palestras":            # etapa 3: o som das palestras, com as medidas da etapa 2
+        resultado = {"palestras": {}, "segmentos": {}}
+        escolhidas = palestras_escolhidas(args)
+        for p in escolhidas:
+            onda = carregar_onda(VIDEO / f"{p['id']}.flac")
+            m = sinal.medir(onda)
+            segmentos = ler_json(TRANSCRICOES / f"{p['id']}.json")["segmentos"]
+            palavras = sum(len(s["palavras"]) for s in segmentos)
+            m["palavras"] = palavras
+            m["palavras_por_minuto"] = round(60 * palavras / m["fala"], 1) if m["fala"] else None
+            resultado["palestras"][p["id"]] = m
+            for i, medidas in enumerate(sinal.medir_segmentos(onda, segmentos)):
+                resultado["segmentos"][f"{p['id']}:{i:04d}"] = medidas
+            print(f"{p['id']:14} {m['duracao'] / 60:5.1f} min  fala {100 * m['razao_de_fala']:3.0f}%  "
+                  f"{m['pausas_por_minuto']:5.1f} pausas/min (média {br(m['pausa_media'], 2)} s)  "
+                  f"{m['palavras_por_minuto']:5.0f} palavras/min  energia {br(m['energia_db_fala'])} dB")
+        if args.palestra:                     # demonstração: não substitui o arquivo completo
+            return
+        p = escolhidas[1] if len(escolhidas) > 1 else escolhidas[0]
+        sinal.grafico_onda(carregar_onda(VIDEO / f"{p['id']}.flac", 60, 60), SAIDA / "onda_palestra.png",
+                           f"Palestra real: 1 minuto de {p['titulo'].split(':')[0][:50]} ({', '.join(p['autores'])})")
+        salvar("sinal_palestras.json", resultado)
+        print(f"{len(resultado['segmentos'])} trechos medidos (ritmo, pausa antes, energia); "
+              "gravados em saida/sinal_palestras.json e saida/onda_palestra.png")
+        return
     eps = episodios()
     escolhidos = [eps[args.episodio - 1]] if args.episodio else eps
     resultado = {"episodios": {}, "segmentos": {}}
     for ep in escolhidos:
-        onda = carregar_onda(AUDIO / f"{ep['id']}.mp3")
+        onda = carregar_onda(mp3(ep))
         m = sinal.medir(onda)
         resultado["episodios"][ep["id"]] = {"fonte": ep["fonte"], **m}
         print(f"{ep['id']:18} {m['duracao'] / 60:5.1f} min  fala {100 * m['razao_de_fala']:3.0f}%  "
@@ -363,11 +431,24 @@ def cmd_transcrever(args):
         print(f"\nlimpo, como o modelo {args.modelo} ouviu:\n  " + " ".join(s["texto"] for s in limpo))
         salvar(f"wer_sintetico_{args.modelo}.json", resultado)
         return
+    if args.corpus == "palestras":            # etapa 3: a mesma transcrição, sobre o som do vídeo
+        if args.trecho:
+            p = palestras_escolhidas(args)[0]
+            inicio = time.time()
+            for s in transcricao.transcrever(carregar_onda(VIDEO / f"{p['id']}.flac", 60, args.trecho), args.modelo):
+                print(f"  [{s['inicio']:5.1f} s] {s['texto']}")
+            gasto = time.time() - inicio
+            print(f"{p['titulo'][:70]}: {args.trecho} s em {gasto:.1f} s ({args.trecho / gasto:.1f}x o tempo real)")
+            return
+        for p in palestras_escolhidas(args):
+            print(p["id"])
+            transcricao.transcrever_episodio(VIDEO / f"{p['id']}.flac", TRANSCRICOES, args.modelo)
+        return
     eps = episodios()
     if args.trecho:                           # demonstração: um pedaço real, transcrito ao vivo
         ep = eps[(args.episodio or 1) - 1]
         inicio = time.time()
-        onda = carregar_onda(AUDIO / f"{ep['id']}.mp3", 60, args.trecho)
+        onda = carregar_onda(mp3(ep), 60, args.trecho)
         for s in transcricao.transcrever(onda, args.modelo):
             print(f"  [{s['inicio']:5.1f} s] {s['texto']}")
         gasto = time.time() - inicio
@@ -411,6 +492,251 @@ def cmd_comparar_audio(args):
     print("gravados em saida/: comparacao_audio.csv, tres_corpus.png, ritmo.png, espectrograma.png, relatorio_audio.md")
 
 
+def palestras_escolhidas(args):
+    """As palestras do manifesto; com --palestra N, só a N-ésima."""
+    lista = json.loads((DADOS / "palestras.json").read_text(encoding="utf-8"))["palestras"]
+    return [lista[args.palestra - 1]] if getattr(args, "palestra", None) else lista
+
+
+def videos(args):
+    """(id, arquivo de vídeo, região) do que o comando vai olhar: o sintético ou as palestras."""
+    if args.video == "sintetico":
+        return [("sintetico", VIDEO / "sintetico.mp4", (0, 0, 1, 1))]
+    return [(p["id"], VIDEO / p["arquivo"], tuple(p["regiao"])) for p in palestras_escolhidas(args)]
+
+
+def ler_json(caminho):
+    return json.loads(caminho.read_text(encoding="utf-8"))
+
+
+def cmd_palestras(args):
+    from elo import coleta_video
+    destino = Path(args.destino)
+    if args.conferir:
+        pacote = coleta_video.reconferir(destino, VIDEO)
+    else:
+        pacote = coleta_video.coletar(destino, VIDEO, args.max, args.so_listar, args.offline)
+    lista = pacote["palestras"]
+    if "duracao" in lista[0]:
+        print(f"conferência: {sum(p.get('confere', False) for p in lista)} de {len(lista)} vídeos conferem; "
+              f"{br(sum(p['duracao'] for p in lista) / 60, 1)} min, {sum(p['bytes'] for p in lista) / 1e6:.0f} MB")
+    else:
+        print(f"{len(lista)} palestras escolhidas, {sum(p['duracao_agenda'] for p in lista) // 60} min na agenda; "
+              f"gravado em {destino}")
+
+
+def cmd_sintetico_video(args):
+    from elo import sintetico_video
+    if not (FALA / "limpo.flac").exists():
+        raise SystemExit("falta dados/sintetico_falado/limpo.flac (python elo.py etapa2, item 3)")
+    pacote = sintetico_video.gerar(FALA, VIDEO / "sintetico.mp4", GABARITO_VIDEO)
+    for c in pacote["cenas"]:
+        print(f"{c['id']}  {c['inicio']:6.2f} a {c['fim']:6.2f} s  {c['tipo']:11} {c['categoria'] or '':13} "
+              f"{c['texto'].split(chr(10))[0][:50]}")
+    print(f"{len(pacote['cenas'])} cenas, {len(pacote['trocas'])} trocas, {br(pacote['duracao'])} s; "
+          f"vídeo em dados/video/sintetico.mp4 (fora do git), gabarito em dados/sintetico_video/gabarito.json")
+
+
+def cmd_quadros(args):
+    from collections import Counter
+    from elo import comparacao_video as cv, quadros
+    resumo = {}
+    for vid, caminho, regiao in videos(args):
+        inicio = time.time()
+        resultado, chaves = quadros.analisar(quadros.amostrar(caminho, regiao=regiao, ate=args.ate))
+        amostras, trocas = resultado["amostras"], resultado["trocas"]
+        duracao = amostras[-1]["t"] + quadros.PASSO
+        tipos = Counter(m["tipo"] for m in amostras)
+        print(f"{vid}: {len(amostras)} amostras ({br(duracao / 60, 1)} min) em {time.time() - inicio:.0f} s; "
+              f"{len(trocas)} trocas ({br(60 * len(trocas) / duracao, 2)} por minuto); "
+              + ", ".join(f"{t} {100 * tipos[t] / len(amostras):.0f}%" for t in quadros.TIPOS))
+        if args.ate:                           # demonstração: mostra e não grava
+            for c in resultado["cenas"]:
+                print(f"  {c['id']} {c['inicio']:6.1f} a {c['fim']:6.1f} s  {c['tipo']}")
+            continue
+        quadros.gravar_chaves(chaves, TELAS / vid)
+        (TELAS / f"{vid}_quadros.json").write_text(json.dumps(resultado, ensure_ascii=False), encoding="utf-8")
+        resumo[vid] = {"duracao": round(duracao, 1), "amostras": len(amostras), "trocas": len(trocas),
+                       "tipos": {t: round(tipos[t] / len(amostras), 3) for t in quadros.TIPOS}}
+        if vid == "sintetico":
+            gabarito = ler_json(GABARITO_VIDEO)
+            nota = quadros.avaliar(resultado, gabarito)
+            print(f"contra o gabarito: {nota['certas']} de {nota['trocas_verdadeiras']} trocas achadas "
+                  f"({nota['trocas_achadas']} apontadas; precisão {br(nota['precisao'], 2)}, revocação "
+                  f"{br(nota['revocacao'], 2)}, F1 {br(nota['f1'], 2)}); tipo certo em "
+                  f"{br(100 * nota['acerto_tipo'])}% de {nota['amostras_avaliadas']} amostras")
+            print("confusão (linha = gabarito, coluna = achado):")
+            for real, linha in nota["confusao"].items():
+                print(f"  {real:12} " + "  ".join(f"{k} {v:3}" for k, v in linha.items()))
+            salvar("quadros_sintetico.json", {**resultado, "avaliacao": nota})
+            intervalos = lambda lista: [(c["inicio"], c["fim"], c["tipo"]) for c in lista]   # noqa: E731
+            cv.grafico_linha_do_tempo([("gabarito", intervalos(gabarito["cenas"])), ("achado", intervalos(resultado["cenas"]))],
+                                      [("trocas do gabarito", gabarito["trocas"]), ("trocas achadas", trocas)],
+                                      SAIDA / "video_sintetico.png", "Vídeo sintético: o gabarito e o que o OpenCV achou")
+    if resumo and args.video == "palestras" and not args.palestra:
+        salvar("quadros_palestras.json", resumo)
+
+
+def cmd_ocr(args):
+    from elo import ocr
+    for vid, _, _ in videos(args):
+        arquivo = TELAS / f"{vid}_quadros.json"
+        if not arquivo.exists():
+            raise SystemExit(f"rode antes: python elo.py quadros --video {args.video}")
+        cenas = ler_json(arquivo)["cenas"][:args.limite]
+        inicio = time.time()
+        print(f"{vid}: lendo {sum(c['tipo'] != 'palestrante' for c in cenas)} quadros-chave")
+        lidas = ocr.ler_cenas(TELAS / vid, cenas)
+        juntas = ocr.juntar_iguais(lidas)
+        corrigidas = sum("tipo_pela_imagem" in c for c in lidas)
+        print(f"{time.time() - inicio:.0f} s; {corrigidas} telas mudaram de tipo pelo texto (código ou slide); "
+              f"{len(lidas) - len(juntas)} trocas de layout juntadas (mesmo texto): {len(juntas) - 1} trocas de tela")
+        if args.limite:                        # demonstração: mostra e não grava
+            continue
+        pacote = {"cenas": juntas, "trocas": [c["inicio"] for c in juntas[1:]], "lidas": len(lidas)}
+        (TELAS / f"{vid}_tela.json").write_text(json.dumps(pacote, ensure_ascii=False), encoding="utf-8")
+        if vid == "sintetico":
+            avaliar_ocr_sintetico(lidas, juntas)
+
+
+def avaliar_ocr_sintetico(lidas, juntas):
+    """WER do OCR, tipo depois do OCR e categoria achada no texto lido, contra o gabarito."""
+    from elo import ocr
+    from elo.analisador import Analisador
+    from elo.comparacao import agregar
+    gabarito = ler_json(GABARITO_VIDEO)
+    nota = ocr.avaliar(lidas, gabarito["cenas"])
+    print(f"\nWER da tela: {br(100 * nota['wer'])}% sobre {nota['palavras']} palavras do gabarito")
+    for linha in nota["por_cena"]:
+        if linha["wer"]:
+            print(f"  {linha['cena']} ({linha['tipo']}): WER {br(100 * linha['wer'])}%")
+    certas = [ocr.cena_do_gabarito(gabarito["cenas"], c["t_chave"]) for c in lidas]
+    tipo_certo = sum(c["tipo"] == g["tipo"] for c, g in zip(lidas, certas))
+    docs = [{"id": c["id"], "fonte": "sintetico", "prosa": padroes.anonimizar(c["texto"])[0], "codigo": ""}
+            for c in lidas if c["texto"]]
+    esperadas = {c["id"]: g["categoria"] for c, g in zip(lidas, certas)}
+    resumos = list(Analisador("en").analisar(docs))
+    achadas = sum(esperadas[r["id"]] in r["categorias"] for r in resumos)
+    print(f"tipo da cena depois do OCR: {tipo_certo} de {len(lidas)}; categoria do gabarito achada no texto lido: "
+          f"{achadas} de {len(resumos)} telas")
+    salvar("tela_sintetico.json", {"wer": nota, "tipo_certo": tipo_certo, "cenas": len(lidas),
+                                   "categoria_achada": achadas, "telas_com_texto": len(resumos),
+                                   "trocas_depois_de_juntar": len(juntas) - 1,
+                                   "analise": agregar(resumos)["categorias"]})
+
+
+def cmd_comparar_video(args):
+    from elo import comparacao_video as cv
+    from elo.analisador import Analisador
+    from elo.comparacao import agregar
+    tabelas_largas()
+    lista = palestras_escolhidas(args)
+    analisador = Analisador("en")
+    tela_docs, fala_docs, por_palestra = [], [], {}
+    for p in lista:
+        tela = ler_json(TELAS / f"{p['id']}_tela.json")
+        fala = ler_json(TRANSCRICOES / f"{p['id']}.json")["segmentos"]
+        tela_docs += cv.documentos_da_tela(tela["cenas"], p["id"], lambda t: padroes.anonimizar(t)[0])
+        fala_docs += [{"id": f"{p['id']}:{i:04d}", "fonte": p["id"], "data": None, "prosa": texto_da_fala(s["texto"]),
+                       "codigo": "", "inicio": s["inicio"], "fim": s["fim"]} for i, s in enumerate(fala)]
+        por_palestra[p["id"]] = tela
+    resumos = {"tela": list(analisador.analisar(tela_docs)), "fala": list(analisador.analisar(fala_docs))}
+    corpora = {nome: agregar(r) for nome, r in resumos.items()}
+    salvar("analise_palestras_tela.json", corpora["tela"])
+    salvar("analise_palestras_fala.json", corpora["fala"])
+    corpora["escrita"] = ler_json(SAIDA / "analise_comunidade.json")
+    corpora["campo"] = ler_json(SAIDA / "analise_campo.json")
+    tabela, rhos = cv.ordens(corpora)
+    print(tabela[["categoria", *[f"p_{k}" for k in corpora], *[f"posicao_{k}" for k in corpora]]].round(1).to_string(index=False))
+    for par, rho in rhos.items():
+        print(f"ρ {par:16} = {br(rho, 2)}")
+    # cada documento de volta ao seu tempo, agora com as categorias
+    com_tempo = {nome: [{**d, "categorias": r["categorias"]} for d, r in zip(docs, resumos[nome])]
+                 for nome, docs in (("tela", tela_docs), ("fala", fala_docs))}
+    juntos, linhas, resumo = {"cenas_com_categoria": 0, "fala_cita_a_mesma": 0}, [], {}
+    for p in lista:
+        cenas = [d for d in com_tempo["tela"] if d["fonte"] == p["id"]]
+        trechos = [d for d in com_tempo["fala"] if d["fonte"] == p["id"]]
+        c = cv.coincidencia(cenas, trechos)
+        juntos = {k: juntos[k] + c[k] for k in juntos}
+        amostras = ler_json(TELAS / f"{p['id']}_quadros.json")["amostras"]
+        tela = por_palestra[p["id"]]
+        tipos = {c["id"]: c["tipo"] for c in tela["cenas"]}
+        for m in amostras:                     # o tipo decidido pelo OCR vale para a cena inteira
+            cena = next((c for c in tela["cenas"] if c["inicio"] <= m["t"] < c["fim"]), None)
+            if cena and m["tipo"] != "palestrante":
+                m["tipo"] = tipos[cena["id"]]
+        linhas += cv.janelas(p["id"], amostras, tela["trocas"], trechos)
+        duracao = amostras[-1]["t"] + 0.5
+        resumo[p["id"]] = {"minutos": round(duracao / 60, 1), "trocas": len(tela["trocas"]),
+                           "trocas_por_minuto": round(60 * len(tela["trocas"]) / duracao, 2),
+                           **{t: round(sum(m["tipo"] == t for m in amostras) / len(amostras), 3)
+                              for t in ("slide", "codigo", "palestrante")},
+                           "telas_com_texto": len(cenas), "telas_com_categoria": c["cenas_com_categoria"]}
+        cv.grafico_linha_do_tempo([("tela", [(c["inicio"], c["fim"], c["tipo"]) for c in tela["cenas"]])],
+                                  [("trocas", tela["trocas"])], SAIDA / f"video_{p['id']}.png",
+                                  f"{p['titulo'].split(':')[0][:60]} ({', '.join(p['autores'])}, FOSDEM 2025, CC BY 2.0 BE)",
+                                  marcas=[(d["inicio"] + d["fim"]) / 2 for d in trechos if d["categorias"]])
+    for vid, r in resumo.items():
+        print(f"{vid}: {r['minutos']} min, {r['trocas']} trocas de tela ({br(r['trocas_por_minuto'], 2)}/min); "
+              f"slide {100 * r['slide']:.0f}%, código {100 * r['codigo']:.0f}%, câmera {100 * r['palestrante']:.0f}%")
+    juntos["fracao"] = round(juntos["fala_cita_a_mesma"] / max(juntos["cenas_com_categoria"], 1), 3)
+    print(f"\ncoincidência no tempo: das {juntos['cenas_com_categoria']} cenas cuja tela cita uma categoria, "
+          f"em {juntos['fala_cita_a_mesma']} a fala dita durante a cena cita a mesma ({br(100 * juntos['fracao'])}%)")
+    h2 = cv.tela_muda(linhas)
+    print(f"\nA tela muda quando a fala é de falha? (Mann-Whitney, {len(linhas)} janelas de {cv.JANELA:.0f} s)")
+    print(h2.round(3).to_string(index=False))
+    cv.grafico_ordens(tabela, rhos, SAIDA / "video_ordens.png")
+    cv.grafico_janelas(linhas, h2, SAIDA / "video_janelas.png")
+    fala_muda = audio_das_palestras(com_tempo["fala"])
+    extras = {"palestras": f"{len(lista)} da FOSDEM 2025, {br(sum(p['duracao'] for p in lista) / 60, 1)} min, CC BY 2.0 BE",
+              "tela": f"{len(tela_docs)} telas com texto", "fala": f"{len(fala_docs)} trechos transcritos",
+              "escrita": f"{corpora['escrita']['n_documentos']} issues", "campo": f"{corpora['campo']['n_documentos']} blocos do diário"}
+    salvar("comparacao_video.json", {"rho": rhos, "categorias": tabela.round(4).reset_index().to_dict("records"),
+                                     "coincidencia": juntos, "tela_muda": h2.to_dict("records"),
+                                     "janelas": len(linhas), "extras": extras, "por_palestra": resumo,
+                                     "fala_muda": fala_muda.to_dict("records") if fala_muda is not None else None,
+                                     "cobertura": {k: round(corpora[k]["cobertura"], 3) for k in ("tela", "fala")}})
+    relatorio = cv.relatorio(tabela, rhos, juntos, h2, extras)
+    if fala_muda is not None:
+        relatorio += ("\n## O som das palestras: a fala muda quando o assunto é falha?\n\n"
+                      "Mesmas medidas e mesmo teste da etapa 2 (sinal.py e comparacao_audio.py), "
+                      "por trecho da transcrição:\n\n| medida | mediana com falha | mediana no resto | trechos | p | r |\n"
+                      "|---|---|---|---|---|---|\n"
+                      + "".join(f"| {l.medida} | {br(l.mediana_com_falha, 2)} | {br(l.mediana_sem_falha, 2)} | "
+                                f"{l.n_com} / {l.n_sem} | {br(l.p, 3)} | {br(l.efeito_r, 2)} |\n"
+                                for l in fala_muda.itertuples()))
+    (SAIDA / "relatorio_video.md").write_text(relatorio, encoding="utf-8")
+    print("gravados em saida/: video_ordens.png, video_janelas.png, video_ritmo.png, video_<palestra>.png, "
+          "relatorio_video.md")
+
+
+def audio_das_palestras(trechos):
+    """Etapa 2 sobre o som do vídeo: ritmo, pausa antes e energia dos trechos que citam falha contra o resto."""
+    from elo import comparacao_audio as ca
+    arquivo = SAIDA / "sinal_palestras.json"
+    medidas = ler_json(arquivo)["segmentos"] if arquivo.exists() else {}
+    segmentos = [{"categorias": t["categorias"], **medidas[t["id"]]} for t in trechos if t["id"] in medidas]
+    if not segmentos:
+        print("\nsem saida/sinal_palestras.json com trechos: rode antes python elo.py sinal --corpus palestras")
+        return None
+    resultado = ca.fala_muda(segmentos)
+    print(f"\nA fala muda quando o assunto é falha? (Mann-Whitney, {len(segmentos)} trechos das palestras)")
+    print(resultado.round(3).to_string(index=False))
+    ca.grafico_ritmo(segmentos, resultado, SAIDA / "video_ritmo.png",
+                     "O som das palestras: a fala muda quando o assunto é falha? (trechos da transcrição)")
+    return resultado
+
+
+def cmd_dashboard(args):
+    from elo import dashboard
+    caminho = dashboard.gerar(SAIDA, DADOS, SAIDA / "dashboard.html")
+    print(f"dashboard em {caminho} ({caminho.stat().st_size / 1e6:.1f} MB, abre sem internet)")
+    if args.abrir:
+        import webbrowser
+        webbrowser.open(caminho.as_uri())
+
+
 MENU1 = [   # etapa 1 (python elo.py etapa1): o roteiro da demonstração
     ("coletar   coleta pequena ao vivo, 20 issues por fonte",
      ["coletar", "--max-por-fonte", "20", "--comentarios", "0", "--destino", "dados/demo.json"]),
@@ -422,7 +748,7 @@ MENU1 = [   # etapa 1 (python elo.py etapa1): o roteiro da demonstração
     ("analisar  spaCy em 100 issues da comunidade", ["analisar", "--corpus", "comunidade", "--limite", "100"]),
     ("comparar  comunidade x campo, gráficos e relatório", ["comparar"]),
 ]
-MENU = [   # etapa 2: o roteiro da demonstração, um número por comando
+MENU2 = [   # etapa 2 (python elo.py etapa2): o roteiro da demonstração
     ("podcasts      a API da Apple e o RSS ao vivo, sem baixar",
      ["podcasts", "--max-por-fonte", "2", "--so-listar", "--destino", "dados/demo_podcasts.json"]),
     ("podcasts      confere os 20 MP3 baixados", ["podcasts", "--conferir"]),
@@ -434,17 +760,34 @@ MENU = [   # etapa 2: o roteiro da demonstração, um número por comando
     ("transcrever   30 s reais de um podcast, ao vivo", ["transcrever", "--corpus", "podcasts", "--episodio", "1", "--trecho", "30"]),
     ("comparar      fala x escrita x campo; a fala muda?", ["comparar-audio"]),
 ]
+MENU = [   # etapa 3: o roteiro da demonstração, um número por comando
+    ("palestras       a agenda da FOSDEM ao vivo, sem baixar",
+     ["palestras", "--so-listar", "--destino", "dados/demo_palestras.json"]),
+    ("palestras       confere os vídeos baixados e a licença", ["palestras", "--conferir"]),
+    ("sintetico       gera a palestra sintética com gabarito", ["sintetico-video"]),
+    ("quadros         troca de slide e tipo do quadro no sintético", ["quadros", "--video", "sintetico"]),
+    ("ocr             texto da tela do sintético, com WER", ["ocr", "--video", "sintetico"]),
+    ("quadros         2 min de uma palestra real, ao vivo",
+     ["quadros", "--video", "palestras", "--palestra", "2", "--ate", "120"]),
+    ("ocr             as 6 primeiras telas da mesma palestra", ["ocr", "--video", "palestras", "--palestra", "2", "--limite", "6"]),
+    ("transcrever     30 s da fala da mesma palestra, ao vivo",
+     ["transcrever", "--corpus", "palestras", "--palestra", "2", "--trecho", "30"]),
+    ("sinal           pausas, ritmo e energia das 3 palestras", ["sinal", "--corpus", "palestras"]),
+    ("comparar        tela x fala x escrita x campo; a tela e a fala mudam?", ["comparar-video"]),
+    ("dashboard       texto, áudio e vídeo num HTML só", ["dashboard", "--abrir"]),
+]
+ETAPAS = {"etapa1": (MENU1, 1), "etapa2": (MENU2, 2)}
 
 
-def menu(escolha=None, itens=MENU, etapa=2):
-    """Sem comando, o Elo mostra o menu: `python elo.py` pergunta, `python elo.py 3` roda direto.
-    O roteiro da etapa 1 continua em `python elo.py etapa1`."""
+def menu(escolha=None, itens=MENU, etapa=3):
+    """Sem comando, o Elo mostra o menu da etapa 3: `python elo.py` pergunta, `python elo.py 3` roda direto.
+    Os roteiros anteriores continuam em `python elo.py etapa1` e `python elo.py etapa2`."""
     while True:
         if escolha is None:
             print(f"\nElo, etapa {etapa}. Escolha um número:")
             for i, (rotulo, _) in enumerate(itens, 1):
-                print(f"  {i}  {rotulo}")
-            print("  0  sair")
+                print(f"  {i:2}  {rotulo}")
+            print("   0  sair")
             escolha = input("> ").strip()
         if escolha in ("", "0"):
             return
@@ -461,11 +804,12 @@ def menu(escolha=None, itens=MENU, etapa=2):
 
 def main(argv=None):
     sys.stdout.reconfigure(encoding="utf-8", line_buffering=True)   # acento no Windows; log ao vivo
-    if argv is None and len(sys.argv) > 1 and sys.argv[1] == "etapa1":
-        return menu(sys.argv[2] if len(sys.argv) > 2 else None, MENU1, 1)
+    if argv is None and len(sys.argv) > 1 and sys.argv[1] in ETAPAS:
+        itens, etapa = ETAPAS[sys.argv[1]]
+        return menu(sys.argv[2] if len(sys.argv) > 2 else None, itens, etapa)
     if argv is None and (len(sys.argv) == 1 or sys.argv[1].isdigit()):
         return menu(sys.argv[1] if len(sys.argv) > 1 else None)
-    p = argparse.ArgumentParser(prog="elo", description="Elo: integração em texto (etapa 1) e em áudio (etapa 2).")
+    p = argparse.ArgumentParser(prog="elo", description="Elo: integração em texto (etapa 1), áudio (etapa 2) e vídeo (etapa 3).")
     p.add_argument("--origem", default=campo.ORIGEM_PADRAO, help="pasta da integração (corpus de campo)")
     sub = p.add_subparsers(dest="comando", required=True)
     s = sub.add_parser("coletar", help="issues do GitHub pela API REST")
@@ -488,7 +832,7 @@ def main(argv=None):
             s.add_argument("--doc", help="tabela token a token de um documento pelo id (ex.: sint-016)")
             s.add_argument("--limite", type=int, default=None, help="analisa só os N primeiros")
     sub.add_parser("comparar", help="comunidade x campo: tabela, ρ, gráficos, relatório")
-    s = sub.add_parser("tudo", help="a etapa inteira")
+    s = sub.add_parser("tudo", help="a etapa 1 inteira")
     s.add_argument("--offline", action="store_true", help="usa a coleta já gravada")
     s.add_argument("--max-por-fonte", type=int, default=300)
     s.add_argument("--comentarios", type=int, default=5)
@@ -502,20 +846,43 @@ def main(argv=None):
     s.add_argument("--offline", action="store_true", help="usa a cópia dos feeds gravada")
     s.add_argument("--destino", default=DADOS / "podcasts.json", help="manifesto (a demo usa dados/demo_podcasts.json)")
     sub.add_parser("sintetico-audio", help="etapa 2: falas sintéticas com pausas conhecidas e 4 defeitos")
-    for nome, ajuda in (("sinal", "etapa 2: energia, silêncio, pausas e ritmo"),
-                        ("transcrever", "etapa 2: faster-whisper e WER")):
+    for nome, ajuda in (("sinal", "etapas 2 e 3: energia, silêncio, pausas e ritmo"),
+                        ("transcrever", "etapas 2 e 3: faster-whisper e WER")):
         s = sub.add_parser(nome, help=ajuda)
-        s.add_argument("--corpus", choices=["podcasts", "sintetico-falado"], required=True)
+        s.add_argument("--corpus", choices=["podcasts", "sintetico-falado", "palestras"], required=True)
         s.add_argument("--episodio", type=int, help="só o episódio N do manifesto (demonstração)")
+        s.add_argument("--palestra", type=int, help="só a palestra N do manifesto (etapa 3)")
         if nome == "transcrever":
             s.add_argument("--modelo", default="base", choices=["tiny", "base", "small"])
             s.add_argument("--trecho", type=int, help="transcreve só N segundos, ao vivo")
     sub.add_parser("comparar-audio", help="etapa 2: fala x escrita x campo e a fala na falha")
+    s = sub.add_parser("palestras", help="etapa 3: palestras da FOSDEM (agenda, vídeo e licença), conferidas")
+    s.add_argument("--max", type=int, default=3, help="quantas palestras (poucas e curtas)")
+    s.add_argument("--so-listar", action="store_true", help="mostra a seleção sem baixar")
+    s.add_argument("--conferir", action="store_true", help="confere tamanho e o fim de cada vídeo já baixado")
+    s.add_argument("--offline", action="store_true", help="usa a cópia da agenda gravada")
+    s.add_argument("--destino", default=DADOS / "palestras.json", help="manifesto (a demo usa dados/demo_palestras.json)")
+    sub.add_parser("sintetico-video", help="etapa 3: palestra sintética com gabarito (usa a fala da etapa 2)")
+    for nome, ajuda in (("quadros", "etapa 3: troca de slide e tipo do quadro (OpenCV)"),
+                        ("ocr", "etapa 3: texto da tela (RapidOCR)")):
+        s = sub.add_parser(nome, help=ajuda)
+        s.add_argument("--video", choices=["sintetico", "palestras"], required=True)
+        s.add_argument("--palestra", type=int, help="só a palestra N do manifesto")
+        if nome == "quadros":
+            s.add_argument("--ate", type=float, help="só os primeiros N segundos, sem gravar (demonstração)")
+        else:
+            s.add_argument("--limite", type=int, help="só as N primeiras cenas, sem gravar (demonstração)")
+    s = sub.add_parser("comparar-video", help="etapa 3: tela x fala x escrita x campo, e a tela na falha")
+    s.add_argument("--palestra", type=int, help=argparse.SUPPRESS)
+    s = sub.add_parser("dashboard", help="etapa 3: as três modalidades num HTML que abre sem internet")
+    s.add_argument("--abrir", action="store_true", help="abre no navegador")
     args = p.parse_args(argv)
     {"coletar": cmd_coletar, "campo": cmd_campo, "sintetico": cmd_sintetico, "extrair": cmd_extrair,
      "analisar": cmd_analisar, "comparar": cmd_comparar, "tudo": cmd_tudo, "podcasts": cmd_podcasts,
      "sintetico-audio": cmd_sintetico_audio, "sinal": cmd_sinal, "transcrever": cmd_transcrever,
-     "comparar-audio": cmd_comparar_audio}[args.comando](args)
+     "comparar-audio": cmd_comparar_audio, "palestras": cmd_palestras, "sintetico-video": cmd_sintetico_video,
+     "quadros": cmd_quadros, "ocr": cmd_ocr, "comparar-video": cmd_comparar_video,
+     "dashboard": cmd_dashboard}[args.comando](args)
 
 
 if __name__ == "__main__":
